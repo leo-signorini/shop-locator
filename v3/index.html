@@ -223,8 +223,22 @@
       }
     }
 
+    // labels in Italian where the map data has an Italian name, otherwise the local name
++    const ITALIAN_LABEL = ["coalesce", ["get", "name:it"], ["get", "name"]];
++
++    function useItalianLabels(glMap) {
++      glMap.getStyle().layers.forEach(layer => {
++        const field = layer.layout && layer.layout["text-field"];
++        // only place/street name labels: house numbers and road numbers are left alone
++        if (layer.type === "symbol" && field && JSON.stringify(field).includes("name")) {
++          glMap.setLayoutProperty(layer.id, "text-field", ITALIAN_LABEL);
++        }
++      });
++    }
+
+    
     if (hasWebGL() && L.maplibreGL) {
-      L.maplibreGL({
+      const baseMap = L.maplibreGL({
         style: "https://tiles.openfreemap.org/styles/positron",
         // credit line shown bottom-right (required by OpenFreeMap / OpenStreetMap)
         attributionControl: {
@@ -233,6 +247,9 @@
             'Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
         }
       }).addTo(map);
+      const glMap = baseMap.getMaplibreMap();
++      if (glMap.isStyleLoaded()) useItalianLabels(glMap);
++      else glMap.once("load", () => useItalianLabels(glMap));
     } else {
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 19,
