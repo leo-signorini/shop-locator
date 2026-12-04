@@ -1,0 +1,6527 @@
+[
+  {
+    "id": "10.00005",
+    "name": "TUTTA NATURA di Berti Davide A., Berti Monica e Berti Daniela",
+    "address": "Via III Settembre, 122",
+    "city": "Dogana",
+    "postcode": "47891",
+    "lat": 43.976599,
+    "lng": 12.486948
+  },
+  {
+    "id": "10.00006",
+    "name": "ACQUARIO CLUB CESENATICO DI CASTAGNOLI S.E PIERP. SNC",
+    "address": "Viale Ciro Menotti, 6/8",
+    "city": "Cesenatico",
+    "postcode": "47042",
+    "lat": 44.204204,
+    "lng": 12.391074
+  },
+  {
+    "id": "10.00012",
+    "name": "ACQUARIO FOSSOLO 2 S.R.L.",
+    "address": "Via Bombicci, 6",
+    "city": "Bologna",
+    "postcode": "40139",
+    "lat": 44.481269,
+    "lng": 11.389573
+  },
+  {
+    "id": "10.00030",
+    "name": "TUMY S.A.S di MARTINELLO NADIA & C.",
+    "address": "Via Asolana, 2 - Galleria Famila",
+    "city": "Onè di Fonte",
+    "postcode": "31010",
+    "lat": 45.783856,
+    "lng": 11.872117
+  },
+  {
+    "id": "10.00045",
+    "name": "AQUARIUM CENTER S.A.S. DI MAZZOTTI LAURA & C.",
+    "address": "Via Le Corbusier, 11",
+    "city": "Ravenna",
+    "postcode": "48124",
+    "lat": 44.397697,
+    "lng": 12.189483
+  },
+  {
+    "id": "10.00064",
+    "name": "PANAQUE Srl",
+    "address": "Via Copenaghen, 40",
+    "city": "Roma",
+    "postcode": "00144",
+    "lat": 41.82302,
+    "lng": 12.452478
+  },
+  {
+    "id": "10.00065",
+    "name": "L'ORA DEGLI ANIMALI SRL",
+    "address": "Via Emilia, 71/B",
+    "city": "Anzola dell'Emilia",
+    "postcode": "40011",
+    "lat": 44.544133,
+    "lng": 11.199676
+  },
+  {
+    "id": "10.00066",
+    "name": "MILLEAMICI SNC DI CATTELAN Claudia & C.",
+    "address": "Via Don F. Tosatto, 87",
+    "city": "Mestre",
+    "postcode": "30175",
+    "lat": 45.510373,
+    "lng": 12.231149
+  },
+  {
+    "id": "10.00072",
+    "name": "OCEANO 2 DI MINI STEFANIA",
+    "address": "Via L. da Vinci, 8",
+    "city": "Golasecca",
+    "postcode": "21010",
+    "lat": 45.697999,
+    "lng": 8.663903
+  },
+  {
+    "id": "10.00101",
+    "name": "CENTROACQUARI DI NAVA MARCO E MARANTONIO RITA S.a.s.",
+    "address": "Viale Amendola, 458",
+    "city": "Modena",
+    "postcode": "41100",
+    "lat": 44.633026,
+    "lng": 10.915048
+  },
+  {
+    "id": "10.00134",
+    "name": "ZOO GARDEN S.R.L. DI EMANUELLI MARCELLO & C.",
+    "address": "Viale Italia, 10",
+    "city": "Rimini",
+    "postcode": "47921",
+    "lat": 44.06629,
+    "lng": 12.537747
+  },
+  {
+    "id": "10.00135",
+    "name": "ASM DI MARTINELLO RENZO",
+    "address": "Via XXIV Maggio, 34",
+    "city": "Lendinara",
+    "postcode": "45026",
+    "lat": 45.081444,
+    "lng": 11.60633
+  },
+  {
+    "id": "10.00140",
+    "name": "AQUARIA SNC di Gardini",
+    "address": "Via Baracca 17/G",
+    "city": "Firenze",
+    "postcode": "50121",
+    "lat": 43.790091,
+    "lng": 11.222544
+  },
+  {
+    "id": "10.00146",
+    "name": "MONDO SOMMERSO DI CORTESI CRISTIANO",
+    "address": "Via Ravegnana, 28",
+    "city": "Forlì",
+    "postcode": "47122",
+    "lat": 44.226143,
+    "lng": 12.0471
+  },
+  {
+    "id": "10.00161",
+    "name": "VILLAGGIO NATURA SRL",
+    "address": "Via Faentina Nord, 125/5",
+    "city": "Russi",
+    "postcode": "48026",
+    "lat": 44.383455,
+    "lng": 12.037539
+  },
+  {
+    "id": "10.00200",
+    "name": "SIMBA DI PLETTO GUIDO E C. SNC",
+    "address": "Via Circonvallazione Sacchetti, 33",
+    "city": "Cervia",
+    "postcode": "48015",
+    "lat": 44.26031,
+    "lng": 12.348345
+  },
+  {
+    "id": "10.00286",
+    "name": "IEMMI ERMANNO",
+    "address": "Strada Viazza, 120",
+    "city": "Ganaceto",
+    "postcode": "41123",
+    "lat": 44.706469,
+    "lng": 10.888298
+  },
+  {
+    "id": "10.00297",
+    "name": "DA ZERO A QUATTRO ZAMPE DI FIGHERA MARIO",
+    "address": "Piazza Minucci, 2",
+    "city": "Vittorio Veneto",
+    "postcode": "31029",
+    "lat": 45.998157,
+    "lng": 12.289743
+  },
+  {
+    "id": "10.00320",
+    "name": "TUTTO ZOO MAGASIN DI CAMILLINI VIRGILIO & LORIS SNC",
+    "address": "Via Cà Fabbri, 25",
+    "city": "Santarcangelo di Romagna",
+    "postcode": "47822",
+    "lat": 44.063375,
+    "lng": 12.455944
+  },
+  {
+    "id": "10.00344",
+    "name": "TUTTA NATURA srl",
+    "address": "Via Nomentana, 440",
+    "city": "Tor Lupara Roma",
+    "postcode": "00010",
+    "lat": 41.989815,
+    "lng": 12.618661
+  },
+  {
+    "id": "10.00366",
+    "name": "HABITAT ACQUARI DI RICCIONI RAFFAELE",
+    "address": "Via March, 14",
+    "city": "Livorno",
+    "postcode": "57127",
+    "lat": 43.563961,
+    "lng": 10.344442
+  },
+  {
+    "id": "10.00381",
+    "name": "GIGI ZOO SNC",
+    "address": "Via F. Ghinaglia, 92",
+    "city": "Cremona",
+    "postcode": "26100",
+    "lat": 45.142129,
+    "lng": 10.015268
+  },
+  {
+    "id": "10.00396",
+    "name": "OCEANO 3 DI MORENO BEDDINI",
+    "address": "Via Cacciatori delle Alpi, 1",
+    "city": "Spoleto",
+    "postcode": "06049",
+    "lat": 42.73922,
+    "lng": 12.739705
+  },
+  {
+    "id": "10.00419",
+    "name": "BALOO TUTTO PER GLI ANIMALI DI BARATTONI GIAMPAOLO",
+    "address": "Via San Donato, 51/D",
+    "city": "Bologna",
+    "postcode": "40127",
+    "lat": 44.503467,
+    "lng": 11.364394
+  },
+  {
+    "id": "10.00437",
+    "name": "VITA SOMMERSA di ROMAGNOLI DANIELA",
+    "address": "Via Sottorigossa, 16",
+    "city": "Gambettola",
+    "postcode": "47035",
+    "lat": 44.120006,
+    "lng": 12.339072
+  },
+  {
+    "id": "10.00461",
+    "name": "QUATTRO ZAMPE DI AZZOLINI SOFIA",
+    "address": "Via Mazzini, 12",
+    "city": "Bondeno",
+    "postcode": "44012",
+    "lat": 44.885323,
+    "lng": 11.415276
+  },
+  {
+    "id": "10.00467",
+    "name": "CENTRO ACQUARI DI TORELLI SILVIA",
+    "address": "Via Augusta Ghidiglia, 8/a",
+    "city": "Parma",
+    "postcode": "43100",
+    "lat": 44.827311,
+    "lng": 10.33691
+  },
+  {
+    "id": "10.00545",
+    "name": "LAGUNA BLU DI TIBERI DANIELE",
+    "address": "Via Rossini, 125",
+    "city": "Castelfidardo",
+    "postcode": "60022",
+    "lat": 43.469259,
+    "lng": 13.554927
+  },
+  {
+    "id": "10.00566",
+    "name": "CASTEL CANORO DI GIGLIOLI GIGLIOLA",
+    "address": "Via Serristori, 19",
+    "city": "Livorno",
+    "postcode": "57123",
+    "lat": 43.549556,
+    "lng": 10.31104
+  },
+  {
+    "id": "10.00597",
+    "name": "IGAPO' ACQUARI TROPICALI S.a.s. di ZANVERDIANI Gabriele & C.",
+    "address": "Via Milano, 13/B",
+    "city": "Mestre",
+    "postcode": "30172",
+    "lat": 45.486305,
+    "lng": 12.244887
+  },
+  {
+    "id": "10.00633",
+    "name": "AGRIZOO DI RENIERO DOTT. MAURO",
+    "address": "Via Enrico Fermi, 20",
+    "city": "Valdagno",
+    "postcode": "36078",
+    "lat": 45.63886,
+    "lng": 11.308303
+  },
+  {
+    "id": "10.00641",
+    "name": "NATURA AMICA VETERINARIA SNC di Bassi Aldo & C.",
+    "address": "Via Mogno, 36/38",
+    "city": "Camposampiero",
+    "postcode": "35012",
+    "lat": 45.568517,
+    "lng": 11.935486
+  },
+  {
+    "id": "10.00650",
+    "name": "HOBBY ACQUARIO DI CORTI ROBERTO",
+    "address": "Via San Gervasio, 53R",
+    "city": "Firenze",
+    "postcode": "50131",
+    "lat": 43.782575,
+    "lng": 11.282565
+  },
+  {
+    "id": "10.00654",
+    "name": "NATURA ACQUARIO S.a.s. di Avanzini D. e Baroni E.",
+    "address": "Via Emilia Ovest, 3/a",
+    "city": "Parma",
+    "postcode": "43126",
+    "lat": 44.807115,
+    "lng": 10.302352
+  },
+  {
+    "id": "10.00665",
+    "name": "ROI PIETRO",
+    "address": "Via Mazzini, 20",
+    "city": "Alfonsine",
+    "postcode": "48011",
+    "lat": 44.50489,
+    "lng": 12.042373
+  },
+  {
+    "id": "10.00669",
+    "name": "MONDO ANIMALE DI GEMMO GUGLIELMINA & C. Snc",
+    "address": "Via I Maggio, 77 a-B",
+    "city": "Copparo",
+    "postcode": "44034",
+    "lat": 44.893499,
+    "lng": 11.832024
+  },
+  {
+    "id": "10.00695",
+    "name": "MACARIO ANDREA STEFANO",
+    "address": "Via Mellana, 5",
+    "city": "Boves",
+    "postcode": "12012",
+    "lat": 44.336444,
+    "lng": 7.544515
+  },
+  {
+    "id": "10.00716",
+    "name": "CENTER ZOO LARIANO SAS MARANGONI & C",
+    "address": "Via Per Albese, 3",
+    "city": "Montorfano",
+    "postcode": "22030",
+    "lat": 45.785249,
+    "lng": 9.156544
+  },
+  {
+    "id": "10.00718",
+    "name": "DALMAR DI ROBERTO MARTUCCI",
+    "address": "Via S. Giovanni Bosco 35",
+    "city": "Racale",
+    "postcode": "73055",
+    "lat": 39.958985,
+    "lng": 18.08464
+  },
+  {
+    "id": "10.00734",
+    "name": "PIUBELLO S.R.L.",
+    "address": "Via Ritonda, 77",
+    "city": "San Bonifacio",
+    "postcode": "37047",
+    "lat": 45.395923,
+    "lng": 11.269923
+  },
+  {
+    "id": "10.00742",
+    "name": "CASA DEGLI UCCELLI SAS DI PASSERI FRANCO & C.",
+    "address": "Via Marconi, 37/39",
+    "city": "Pescara",
+    "postcode": "65126",
+    "lat": 42.462906,
+    "lng": 14.214725
+  },
+  {
+    "id": "10.00754",
+    "name": "OCEANO SNC DI CLAUDIO ANIBALDI E ALESSIA GASPERI",
+    "address": "V.le R. Margherita, 249/a",
+    "city": "Roma",
+    "postcode": "00198",
+    "lat": 41.914701,
+    "lng": 12.504501
+  },
+  {
+    "id": "10.00820",
+    "name": "NEW ADRIATIC SEA AQUARIUM Snc DI OTTAVIANI F.& ZANOTTI S.",
+    "address": "Via Circonvallazione, 28",
+    "city": "Riccione",
+    "postcode": "47838",
+    "lat": 43.994566,
+    "lng": 12.648617
+  },
+  {
+    "id": "10.00821",
+    "name": "ZOOGIARDINERIA Srl",
+    "address": "Via 63ma Brigata Bolero, 1",
+    "city": "Casalecchio di Reno",
+    "postcode": "40033",
+    "lat": 44.48298,
+    "lng": 11.276134
+  },
+  {
+    "id": "10.00823",
+    "name": "L'ALTRO MONDO DI QUARK SAS",
+    "address": "S.S. 11 c/o C.Comm.le Auchan - Loc. Ferlina",
+    "city": "Bussolengo",
+    "postcode": "37012",
+    "lat": 45.446203,
+    "lng": 10.859373
+  },
+  {
+    "id": "10.00869",
+    "name": "SEAWORLD AQUARIUM s.a.s. DI RANIERI ROBERTO & C.",
+    "address": "Via di Ripoli 81/R",
+    "city": "Firenze",
+    "postcode": "50126",
+    "lat": 43.756006,
+    "lng": 11.290172
+  },
+  {
+    "id": "10.00893",
+    "name": "BIANCHINI GIANCARLO & C. s.n.c.",
+    "address": "Via Brescia, 19 - Loc. Gambarara",
+    "city": "Mantova",
+    "postcode": "46100",
+    "lat": 45.176417,
+    "lng": 10.786267
+  },
+  {
+    "id": "10.00897",
+    "name": "NATURAMA DI OVANI MARCO",
+    "address": "Via Sotto La Rocchetta, 1",
+    "city": "Pesaro",
+    "postcode": "61121",
+    "lat": 43.914209,
+    "lng": 12.908325
+  },
+  {
+    "id": "10.00903",
+    "name": "NATURA CENTER di GIUSEPPE ANGELINI & C. snc",
+    "address": "Via Cesenatico, 293/a",
+    "city": "Villalta di Cesenatico",
+    "postcode": "47042",
+    "lat": 44.173886,
+    "lng": 12.367321
+  },
+  {
+    "id": "10.00908",
+    "name": "PAPPAGALLO SONIA - PICCOLO ZOO",
+    "address": "Via Pia, 13",
+    "city": "Velletri",
+    "postcode": "00049",
+    "lat": 41.691376,
+    "lng": 12.777865
+  },
+  {
+    "id": "10.00934",
+    "name": "ATLANTIDE DI LUPICA SALVATORE",
+    "address": "Strada Prov.le per San Gimignano, 1 - C.C. Pam (1° piano)",
+    "city": "Barberino Val d'Elsa",
+    "postcode": "50028",
+    "lat": 43.5405,
+    "lng": 11.189
+  },
+  {
+    "id": "10.00944",
+    "name": "LATTANZI MAURIZIO",
+    "address": "Via del Molino, 78",
+    "city": "Fabriano",
+    "postcode": "60044",
+    "lat": 43.341758,
+    "lng": 12.90669
+  },
+  {
+    "id": "10.00952",
+    "name": "ZOOLANDIA S.N.C. di ANDREA RAVAGNANI & C.",
+    "address": "Via Emilia Est, 1035",
+    "city": "San Cesario sul Panaro",
+    "postcode": "41018",
+    "lat": 44.623105,
+    "lng": 10.997647
+  },
+  {
+    "id": "10.00960",
+    "name": "DAM ACQUARI & PET S.a.s. di Vitadello C.& Co.",
+    "address": "Via Cesarotti, 12",
+    "city": "Selvazzano Dentro",
+    "postcode": "35030",
+    "lat": 45.394569,
+    "lng": 11.782697
+  },
+  {
+    "id": "10.00964",
+    "name": "ACQUARIOMANIA DI MARCHETTI MASSIMO",
+    "address": "Via Giovan Battista Velluti, 50/52",
+    "city": "Piediripa",
+    "postcode": "62010",
+    "lat": 43.277499,
+    "lng": 13.502864
+  },
+  {
+    "id": "10.00978",
+    "name": "SWEETLIFE DI LUSOLI A. & C. Snc",
+    "address": "Via Pradarena, 21",
+    "city": "Scandiano",
+    "postcode": "42019",
+    "lat": 44.591843,
+    "lng": 10.691591
+  },
+  {
+    "id": "10.00982",
+    "name": "CECCHINATO SNC DI CECCHINATO C-R-D",
+    "address": "Via Pacini, 71/73",
+    "city": "Bientina",
+    "postcode": "56031",
+    "lat": 43.716391,
+    "lng": 10.622736
+  },
+  {
+    "id": "10.01053",
+    "name": "AGRI IDEA SNC DI PATTUELLI MARIA ROSA & C.",
+    "address": "Via Piave, 6",
+    "city": "Lugo",
+    "postcode": "48022",
+    "lat": 44.413846,
+    "lng": 11.916851
+  },
+  {
+    "id": "10.01063",
+    "name": "ACQUARIO COLIZZI DI COLIZZI SEVERINO",
+    "address": "Via Gonzaga, 4",
+    "city": "Peschiera del Garda",
+    "postcode": "37019",
+    "lat": 45.439139,
+    "lng": 10.691941
+  },
+  {
+    "id": "10.01074",
+    "name": "FRIZZARIN MARCELLO & C. SNC - \"PET-FOOD\"",
+    "address": "Via Roma, 1/e",
+    "city": "Albignasego",
+    "postcode": "35020",
+    "lat": 45.352617,
+    "lng": 11.868797
+  },
+  {
+    "id": "10.01079",
+    "name": "OCEAN SAS DI BIANCHIN & CO.",
+    "address": "Via Nazionale, 10",
+    "city": "Spresiano",
+    "postcode": "31027",
+    "lat": 45.781444,
+    "lng": 12.259058
+  },
+  {
+    "id": "10.01099",
+    "name": "AQUARIUM DI TARTABINI CILIO",
+    "address": "Via Volte Sante, 12",
+    "city": "Corridonia",
+    "postcode": "62014",
+    "lat": 43.24853,
+    "lng": 13.522953
+  },
+  {
+    "id": "10.01117",
+    "name": "GIACOMUZZO SNC di GIACOMUZZO F.e M.",
+    "address": "Via Marconi, 2",
+    "city": "Montecchio Maggiore",
+    "postcode": "36075",
+    "lat": 45.495403,
+    "lng": 11.437176
+  },
+  {
+    "id": "10.01132",
+    "name": "LINEA FAUNA SAS DI MIOLO LUIGINO & C.",
+    "address": "Via A. Meucci, 30/36",
+    "city": "Motta di Costabissara",
+    "postcode": "36030",
+    "lat": 45.585449,
+    "lng": 11.487662
+  },
+  {
+    "id": "10.01148",
+    "name": "ALLARIA TIZIANO C/O TROPICAL REEF",
+    "address": "Via Pirinoli, 84",
+    "city": "Imperia",
+    "postcode": "18100",
+    "lat": 43.879469,
+    "lng": 8.018598
+  },
+  {
+    "id": "10.01211",
+    "name": "ACQUARIO G DI SEGATTA STEFANO",
+    "address": "Via Bruno De Finetti, 22",
+    "city": "Trento",
+    "postcode": "38100",
+    "lat": 46.049612,
+    "lng": 11.123399
+  },
+  {
+    "id": "10.01236",
+    "name": "BLU PET SNC DI CAMOZZO CORSINI & C.",
+    "address": "Via Unità d'Italia, 355/a",
+    "city": "Verona",
+    "postcode": "37132",
+    "lat": 45.431011,
+    "lng": 11.055813
+  },
+  {
+    "id": "10.01238",
+    "name": "ARCA DI NOE' DI TELLOLI ALESSANDRO",
+    "address": "Via Pomposa Nord, 14/int.7",
+    "city": "Codigoro",
+    "postcode": "44021",
+    "lat": 44.832833,
+    "lng": 12.112758
+  },
+  {
+    "id": "10.01273",
+    "name": "ANTILLE S.A.S. DI FABBRO GILBERTO & C.",
+    "address": "Via F.lli Cervi, 2",
+    "city": "Preganziol",
+    "postcode": "31022",
+    "lat": 45.606238,
+    "lng": 12.23751
+  },
+  {
+    "id": "10.01322",
+    "name": "AGRO-ZOO di Carlo Ciani e C. S.N.C.",
+    "address": "Via Largo De Gasperi, 27",
+    "city": "Bagnacavallo",
+    "postcode": "48012",
+    "lat": 44.416179,
+    "lng": 11.980733
+  },
+  {
+    "id": "10.01323",
+    "name": "BALDISSERRI P.A. CARLO",
+    "address": "Via Libertà, 28-C",
+    "city": "Medicina",
+    "postcode": "40059",
+    "lat": 44.477809,
+    "lng": 11.637695
+  },
+  {
+    "id": "10.01370",
+    "name": "AMICI MIEI DI DEBONA F. & C. SNC",
+    "address": "Viale Italia, 8",
+    "city": "Conegliano",
+    "postcode": "31015",
+    "lat": 45.875812,
+    "lng": 12.291995
+  },
+  {
+    "id": "10.01383",
+    "name": "MARIANI LUCIA SILVIA ACQUARIO ART",
+    "address": "P.ZA Garibaldi, 42/5",
+    "city": "Pescara",
+    "postcode": "65127",
+    "lat": 42.461087,
+    "lng": 14.211224
+  },
+  {
+    "id": "10.01384",
+    "name": "DI SARRA MAURIZIO",
+    "address": "Via Col di Lana, 24",
+    "city": "Monterotondo Scalo",
+    "postcode": "00016",
+    "lat": 42.062398,
+    "lng": 12.59078
+  },
+  {
+    "id": "10.01455",
+    "name": "L'ARCA DI MONICA BERNARDINI",
+    "address": "Via Cagliari, 57",
+    "city": "Carbonia",
+    "postcode": "09013",
+    "lat": 39.171051,
+    "lng": 8.52554
+  },
+  {
+    "id": "10.01477",
+    "name": "A.Z. Srl",
+    "address": "Via Nazionale, 351",
+    "city": "Pegola di Malalbergo",
+    "postcode": "40060",
+    "lat": 44.689494,
+    "lng": 11.501713
+  },
+  {
+    "id": "10.01492",
+    "name": "MONDI SOMMERSI DI PIANCASTELLI CLAUDIO",
+    "address": "Via Oberdan, 40",
+    "city": "Faenza",
+    "postcode": "48018",
+    "lat": 44.292115,
+    "lng": 11.867807
+  },
+  {
+    "id": "10.01493",
+    "name": "GREEN PET SRL",
+    "address": "Via G. Murari Brà, 55",
+    "city": "Verona",
+    "postcode": "37136",
+    "lat": 45.421024,
+    "lng": 10.976756
+  },
+  {
+    "id": "10.01518",
+    "name": "FLOVER Srl",
+    "address": "Via Pastrengo, 14",
+    "city": "Bussolengo",
+    "postcode": "37012",
+    "lat": 45.483215,
+    "lng": 10.815203
+  },
+  {
+    "id": "10.01519",
+    "name": "PET STORE DI BERTAZZI CRISTIAN",
+    "address": "Viale Ubertini, 3",
+    "city": "Castel Goffredo",
+    "postcode": "46042",
+    "lat": 45.281994,
+    "lng": 10.47698
+  },
+  {
+    "id": "10.01528",
+    "name": "SUPERMERCATO DEGLI ANIMALI Srl",
+    "address": "Via Pisana, 2960",
+    "city": "Fagnano",
+    "postcode": "55100",
+    "lat": 43.84159,
+    "lng": 10.483586
+  },
+  {
+    "id": "10.01694",
+    "name": "AQUARIUM SYSTEM SNC",
+    "address": "Via XXIV Maggio, 13/15",
+    "city": "La Spezia",
+    "postcode": "19124",
+    "lat": 44.110437,
+    "lng": 9.832805
+  },
+  {
+    "id": "10.01801",
+    "name": "AGRIPO' DI MAFFEZZOLI MATTEO",
+    "address": "Via Borgofreddo, 8",
+    "city": "Sabbioneta",
+    "postcode": "46018",
+    "lat": 44.990439,
+    "lng": 10.504176
+  },
+  {
+    "id": "10.01841",
+    "name": "L'ACQUARIO DI CERESA VLADIA",
+    "address": "Via Morin, 9/R",
+    "city": "Genova",
+    "postcode": "16129",
+    "lat": 44.396695,
+    "lng": 8.947582
+  },
+  {
+    "id": "10.01905",
+    "name": "ANIMALIMANIA DI PICCIOLI MARILENA & C. SNC",
+    "address": "Largo Ghibellini, 26",
+    "city": "Pavullo nel Frignano",
+    "postcode": "41026",
+    "lat": 44.336416,
+    "lng": 10.832625
+  },
+  {
+    "id": "10.02004",
+    "name": "ACQUARI E COLORI Sas DI TADEI",
+    "address": "Via dei Faggi, 28",
+    "city": "Samarate",
+    "postcode": "21017",
+    "lat": 45.621755,
+    "lng": 8.78857
+  },
+  {
+    "id": "10.02006",
+    "name": "HOBBY FAUNA DI SIVIERI ROBERTO",
+    "address": "Via Martiri della Libertà, 12/14",
+    "city": "Laveno Mombello",
+    "postcode": "21014",
+    "lat": 45.906323,
+    "lng": 8.622267
+  },
+  {
+    "id": "10.02014",
+    "name": "TOM E JERRY DI PROVINI CLAUDIO",
+    "address": "Via Matteotti, 55",
+    "city": "Arcisate",
+    "postcode": "21051",
+    "lat": 45.858956,
+    "lng": 8.856097
+  },
+  {
+    "id": "10.02018",
+    "name": "SEMENTI BASSI & C. SNC",
+    "address": "Via Fasoli, 13",
+    "city": "Bagnolo Mella",
+    "postcode": "25021",
+    "lat": 45.429021,
+    "lng": 10.17928
+  },
+  {
+    "id": "10.02019",
+    "name": "ANIMALIA SNC",
+    "address": "Via Borgo Palazzo, 219",
+    "city": "Bergamo",
+    "postcode": "24125",
+    "lat": 45.687655,
+    "lng": 9.711123
+  },
+  {
+    "id": "10.02027",
+    "name": "ACQUARIO DI BERGAMO di Tartari Danilo e C. s.n.c.",
+    "address": "Via G.B. Moroni, 143",
+    "city": "Bergamo",
+    "postcode": "24122",
+    "lat": 45.689707,
+    "lng": 9.661497
+  },
+  {
+    "id": "10.02032",
+    "name": "AGRISAR DI FIORESE MARGHERITA & C. S.N.C.",
+    "address": "Via Rassica, 22",
+    "city": "Lonato del Garda",
+    "postcode": "25017",
+    "lat": 45.453721,
+    "lng": 10.482278
+  },
+  {
+    "id": "10.02037",
+    "name": "ANIMAL CENTER S.N.C. DI FALCONI & C.",
+    "address": "Via Roma, 46/a",
+    "city": "Albino",
+    "postcode": "24021",
+    "lat": 45.761416,
+    "lng": 9.798958
+  },
+  {
+    "id": "10.02041",
+    "name": "AQUARIUM DI GHIROLDI TIZIANA",
+    "address": "Via Cofere, 14",
+    "city": "Piancogno",
+    "postcode": "25050",
+    "lat": 45.91921,
+    "lng": 10.225453
+  },
+  {
+    "id": "10.02049",
+    "name": "CENTRO VERDE S.R.L.",
+    "address": "Via Treviglio, snc",
+    "city": "Caravaggio",
+    "postcode": "24043",
+    "lat": 45.500992,
+    "lng": 9.632012
+  },
+  {
+    "id": "10.02059",
+    "name": "IL NUOVO CUCCIOLO S.R.L.",
+    "address": "Via Mulini, 5/a",
+    "city": "Travagliato",
+    "postcode": "25039",
+    "lat": 45.528635,
+    "lng": 10.07788
+  },
+  {
+    "id": "10.02063",
+    "name": "MOMBELLI S.R.L.",
+    "address": "Via Rudiano, 29",
+    "city": "Chiari",
+    "postcode": "25032",
+    "lat": 45.517321,
+    "lng": 9.914066
+  },
+  {
+    "id": "10.02114",
+    "name": "BARRIERA CORALLINA SRL",
+    "address": "Via F.lli Cairoli, 17",
+    "city": "Lissone",
+    "postcode": "20035",
+    "lat": 45.60678,
+    "lng": 9.242147
+  },
+  {
+    "id": "10.02123",
+    "name": "BRIANZOO DI VILLA DANIELA E LAURA S.A.S.",
+    "address": "Via Antonio Pacinotti, 23",
+    "city": "Pessano con Bornago",
+    "postcode": "20060",
+    "lat": 45.554632,
+    "lng": 9.391808
+  },
+  {
+    "id": "10.02146",
+    "name": "I COLORI DEL BLU SNC DI CASTELLAZZI MARIO &C.",
+    "address": "Via Pertini, 3",
+    "city": "Solaro",
+    "postcode": "20033",
+    "lat": 45.617268,
+    "lng": 9.078562
+  },
+  {
+    "id": "10.02147",
+    "name": "IA IA O SRL",
+    "address": "Via Borgomanero, 52",
+    "city": "Paruzzaro",
+    "postcode": "28040",
+    "lat": 45.72806,
+    "lng": 8.496306
+  },
+  {
+    "id": "10.02163",
+    "name": "NETTUNO DI BORRONI MARILENA",
+    "address": "Via Montenero, 116",
+    "city": "Garbagnate Milanese",
+    "postcode": "20024",
+    "lat": 45.575607,
+    "lng": 9.077487
+  },
+  {
+    "id": "10.02167",
+    "name": "PARADISO PICCOLI AMICI DI SCRIGNARI ROBERTO",
+    "address": "Via Bertola, 4",
+    "city": "Novate Milanese",
+    "postcode": "20026",
+    "lat": 45.531969,
+    "lng": 9.137329
+  },
+  {
+    "id": "10.02187",
+    "name": "ACQUARIUM POINT SRL",
+    "address": "Via Sebino, 19",
+    "city": "Milano",
+    "postcode": "20137",
+    "lat": 45.450776,
+    "lng": 9.220794
+  },
+  {
+    "id": "10.02205",
+    "name": "I CUCCIOLI DELLA GRANDE LUNA Sas di BENGASI ANGELO",
+    "address": "Galleria Buenos Aires, 8",
+    "city": "Milano",
+    "postcode": "20124",
+    "lat": 45.47929,
+    "lng": 9.21051
+  },
+  {
+    "id": "10.02240",
+    "name": "NATURAMA SAS DI BERTINI MONICA",
+    "address": "Viale Coni Zugna, 55",
+    "city": "Milano",
+    "postcode": "20144",
+    "lat": 45.456753,
+    "lng": 9.170142
+  },
+  {
+    "id": "10.02267",
+    "name": "YATO ACQUARI SAS DI PAOLO ANGIOLINI E C.",
+    "address": "Viale Monza, 345",
+    "city": "Milano",
+    "postcode": "20126",
+    "lat": 45.520135,
+    "lng": 9.22674
+  },
+  {
+    "id": "10.02271",
+    "name": "ZOO MINI MARKET SRL",
+    "address": "Via Sirtori, 28/C",
+    "city": "Casatenovo",
+    "postcode": "23880",
+    "lat": 45.701385,
+    "lng": 9.312205
+  },
+  {
+    "id": "10.02287",
+    "name": "FISHES and SPORTS di Marchetti Simona e Francesco s.a.s.",
+    "address": "Via Marengo, 75/Bis",
+    "city": "Alessandria",
+    "postcode": "15121",
+    "lat": 44.910598,
+    "lng": 8.628228
+  },
+  {
+    "id": "10.02289",
+    "name": "MARIN GARDEN SAS DI RUSCONI ROBERTO E FABIO & C.",
+    "address": "Via Unione, 13",
+    "city": "Lurate Caccivio",
+    "postcode": "22075",
+    "lat": 45.770246,
+    "lng": 9.004835
+  },
+  {
+    "id": "10.02293",
+    "name": "META Srl",
+    "address": "Via Santuario, 23",
+    "city": "Cavenago d'Adda",
+    "postcode": "26824",
+    "lat": 45.283054,
+    "lng": 9.60264
+  },
+  {
+    "id": "10.02299",
+    "name": "CENTRO GIARDINAGGIO S.FRUTTUOSO AZIENDA AGRICOLA S.R.L.",
+    "address": "Via Monteverdi, 18",
+    "city": "Milano",
+    "postcode": "20131",
+    "lat": 45.483646,
+    "lng": 9.214802
+  },
+  {
+    "id": "10.02308",
+    "name": "ANIMAL'S CLUB DI CHELATTINI VITTORIO",
+    "address": "Corso Alessandro De Stefanis, 56 Rosso",
+    "city": "Genova",
+    "postcode": "16142",
+    "lat": 44.421718,
+    "lng": 8.948434
+  },
+  {
+    "id": "10.02318",
+    "name": "CINO SERVICE DI SERRELI GABRIELE",
+    "address": "Via Vittorio Veneto, 128",
+    "city": "Olbia",
+    "postcode": "07026",
+    "lat": 40.922789,
+    "lng": 9.490984
+  },
+  {
+    "id": "10.02322",
+    "name": "EMIL ZOO 90 DI FARIELLO MARIA GRAZIA",
+    "address": "Via Salerno, 3/D",
+    "city": "Rubiera",
+    "postcode": "42048",
+    "lat": 44.655109,
+    "lng": 10.7745
+  },
+  {
+    "id": "10.02685",
+    "name": "PROXIMA SRL",
+    "address": "Via Salaiola Sud, 68",
+    "city": "La Rosa di Terricciola",
+    "postcode": "56030",
+    "lat": 43.524639,
+    "lng": 10.676038
+  },
+  {
+    "id": "10.02708",
+    "name": "AGRI MOIE S.R.L.",
+    "address": "Viale del Lavoro, 4 - Fraz. Scorcelletti",
+    "city": "Castelbellino",
+    "postcode": "60030",
+    "lat": 43.504912,
+    "lng": 13.165089
+  },
+  {
+    "id": "10.02711",
+    "name": "PADOVANA MACINAZIONE S.R.L.",
+    "address": "Viale dell'Industria, 72 INT.1",
+    "city": "Padova - Zona Ind.le",
+    "postcode": "35129",
+    "lat": 45.413362,
+    "lng": 11.91506
+  },
+  {
+    "id": "10.02721",
+    "name": "AGRARIA COMAND s.r.l.",
+    "address": "Via Udine, 75/77",
+    "city": "Mortegliano",
+    "postcode": "33050",
+    "lat": 45.946271,
+    "lng": 13.175525
+  },
+  {
+    "id": "10.02722",
+    "name": "ARCA DI NOE' s.a.s. di ALTOMARE L. & C.",
+    "address": "Via IX Giugno, 35/a",
+    "city": "Monfalcone",
+    "postcode": "34074",
+    "lat": 45.807056,
+    "lng": 13.530211
+  },
+  {
+    "id": "10.02755",
+    "name": "AQUAPLANET di Chiappini Paolo",
+    "address": "Via Leonardo da Vinci, 273",
+    "city": "Alassio",
+    "postcode": "17021",
+    "lat": 44.00322,
+    "lng": 8.167342
+  },
+  {
+    "id": "10.02756",
+    "name": "A.S.B. di Armondi M., Salandini C. & C. sas",
+    "address": "Via Oriana Fallaci, 12",
+    "city": "Castel Mella",
+    "postcode": "25030",
+    "lat": 45.518535,
+    "lng": 10.14514
+  },
+  {
+    "id": "10.02767",
+    "name": "HABITAT ZOO S.R.L.",
+    "address": "S.S. 18, km 83 - Loc. Papa Leone di S. Cecilia",
+    "city": "Eboli",
+    "postcode": "84025",
+    "lat": 40.585147,
+    "lng": 14.984331
+  },
+  {
+    "id": "10.02779",
+    "name": "F.LLI RICHIARDI SNC",
+    "address": "Via Volpiano, 66",
+    "city": "Leinì",
+    "postcode": "10040",
+    "lat": 45.184917,
+    "lng": 7.718577
+  },
+  {
+    "id": "10.02796",
+    "name": "ZOO GREEN SRL",
+    "address": "Via Piacenza, 48",
+    "city": "Crema",
+    "postcode": "26013",
+    "lat": 45.35389,
+    "lng": 9.686937
+  },
+  {
+    "id": "10.02813",
+    "name": "B.C.F. SRL",
+    "address": "Via Antonio Bardelli, 22",
+    "city": "Torreano di Martignacco",
+    "postcode": "33035",
+    "lat": 46.086864,
+    "lng": 13.164999
+  },
+  {
+    "id": "10.02874",
+    "name": "OLIVO MICHELE",
+    "address": "Viale Volontari della Libertà, 16/F",
+    "city": "Udine",
+    "postcode": "33100",
+    "lat": 46.073055,
+    "lng": 13.234511
+  },
+  {
+    "id": "10.02876",
+    "name": "ANIMAL HOUSE DI MICHINI SIMONE",
+    "address": "Via Galilei, 144",
+    "city": "Giulianova",
+    "postcode": "64021",
+    "lat": 42.755066,
+    "lng": 13.963056
+  },
+  {
+    "id": "10.02881",
+    "name": "ANIMAL HOUSE SNC di Bonfiglioli E. e Folegani S.",
+    "address": "Via M. Plattis, 2/5",
+    "city": "Ferrara",
+    "postcode": "44100",
+    "lat": 44.815328,
+    "lng": 11.619119
+  },
+  {
+    "id": "10.02893",
+    "name": "CREOLA GIUSEPPE & C. s.a.s.",
+    "address": "Via Borgomanero, 8",
+    "city": "Briga Novarese",
+    "postcode": "28010",
+    "lat": 45.722015,
+    "lng": 8.447825
+  },
+  {
+    "id": "10.02913",
+    "name": "THE ANIMAL PLANET DI PAVENTA MICHELE",
+    "address": "Contrada Maglianello, snc",
+    "city": "Atena Lucana",
+    "postcode": "84030",
+    "lat": 40.454639,
+    "lng": 15.558159
+  },
+  {
+    "id": "10.02921",
+    "name": "MARIN LIFE ACQUARIO SAS",
+    "address": "Corso Unione Sovietica, 439",
+    "city": "Torino",
+    "postcode": "10135",
+    "lat": 45.021529,
+    "lng": 7.634669
+  },
+  {
+    "id": "10.02927",
+    "name": "DOLCE VITA . . . DA CANI Snc",
+    "address": "Via Chiffi, 19",
+    "city": "Carmagnola",
+    "postcode": "10022",
+    "lat": 44.846059,
+    "lng": 7.725426
+  },
+  {
+    "id": "10.02945",
+    "name": "TORINO ACQUARI s.a.s. di Fantino Liliana",
+    "address": "Via Pastrone, 2",
+    "city": "Torino",
+    "postcode": "10154",
+    "lat": 45.094826,
+    "lng": 7.70287
+  },
+  {
+    "id": "10.02954",
+    "name": "ANIMALIA SAS DI NASSI MIRKO & C.",
+    "address": "Via Vizzotto, 65",
+    "city": "San Donà di Piave",
+    "postcode": "30027",
+    "lat": 45.63074,
+    "lng": 12.579464
+  },
+  {
+    "id": "10.02966",
+    "name": "GIARDINERIA SRL",
+    "address": "Corso Europa km 116, 80",
+    "city": "Magenta",
+    "postcode": "20013",
+    "lat": 45.476748,
+    "lng": 8.877233
+  },
+  {
+    "id": "10.02972",
+    "name": "ACQUARISSIMA 2000 DI SCOPELLITI MARCO",
+    "address": "Via De Sanctis, 94/B",
+    "city": "Torino",
+    "postcode": "10142",
+    "lat": 45.066982,
+    "lng": 7.620921
+  },
+  {
+    "id": "10.02980",
+    "name": "LA TANA DELLE MERAVIGLIE DI GHIRETTI SIMONE",
+    "address": "Via Albert Bruce Sabin, 1/D",
+    "city": "Parma - Pilastrello",
+    "postcode": "43123",
+    "lat": 44.730827,
+    "lng": 10.37493
+  },
+  {
+    "id": "10.02986",
+    "name": "PUNTO VERDE SRL",
+    "address": "Via Liguria, 42",
+    "city": "Riccione",
+    "postcode": "47838",
+    "lat": 44.009617,
+    "lng": 12.636165
+  },
+  {
+    "id": "10.03005",
+    "name": "HOBBY ZOO DI DAL ZOTTO CLAUDIO",
+    "address": "Via Thiene, 86",
+    "city": "Piovene Rocchette",
+    "postcode": "36013",
+    "lat": 45.750696,
+    "lng": 11.429021
+  },
+  {
+    "id": "10.03006",
+    "name": "COMMERCIALE AGR. MENGARDO SNC DI MENGARDO GILBERTO & C.",
+    "address": "Via Ospitale, 1-5-7",
+    "city": "Brugine",
+    "postcode": "35020",
+    "lat": 45.291766,
+    "lng": 11.998383
+  },
+  {
+    "id": "10.03007",
+    "name": "YUKO DI MARIO VISALLI",
+    "address": "Via Consolare Valeria, 53",
+    "city": "Gazzi",
+    "postcode": "98124",
+    "lat": 38.162113,
+    "lng": 15.537724
+  },
+  {
+    "id": "10.03021",
+    "name": "HOBBY ZOO DI DRIULINI ARMIDA",
+    "address": "Via Montereale, 7",
+    "city": "Pordenone",
+    "postcode": "33170",
+    "lat": 45.963605,
+    "lng": 12.654333
+  },
+  {
+    "id": "10.03023",
+    "name": "LITTLE ZOO SRL",
+    "address": "Via Cenisio, 47",
+    "city": "Milano",
+    "postcode": "20154",
+    "lat": 45.487504,
+    "lng": 9.164267
+  },
+  {
+    "id": "10.03027",
+    "name": "IL GRANDE BLU di SAVIOLI ROBERTO",
+    "address": "Via Aldo Moro, 96/H",
+    "city": "Aprilia",
+    "postcode": "04011",
+    "lat": 41.583795,
+    "lng": 12.649975
+  },
+  {
+    "id": "10.03031",
+    "name": "GIROZOO FRIULANO DI MEAZZA ANDREA",
+    "address": "Viale delle Ferriere, 31",
+    "city": "Udine",
+    "postcode": "33100",
+    "lat": 46.055255,
+    "lng": 13.230474
+  },
+  {
+    "id": "10.03034",
+    "name": "LAUDI s.r.l.",
+    "address": "Via Trieste, 31",
+    "city": "Biandronno",
+    "postcode": "21024",
+    "lat": 45.805607,
+    "lng": 8.705156
+  },
+  {
+    "id": "10.03062",
+    "name": "MONDO ANIMALE DI SIMONCINI TERESA",
+    "address": "Via Medaglie d'Oro, 11",
+    "city": "Pizzighettone",
+    "postcode": "26026",
+    "lat": 45.192298,
+    "lng": 9.791398
+  },
+  {
+    "id": "10.03064",
+    "name": "ANIMALI AMICI S.R.L.",
+    "address": "Via Armando Diaz, 5",
+    "city": "Arzignano",
+    "postcode": "36071",
+    "lat": 45.521043,
+    "lng": 11.332274
+  },
+  {
+    "id": "10.03082",
+    "name": "ACQUARIOMANIA DI PANCALDI CORRADO",
+    "address": "Via Roma, 12/a",
+    "city": "Chieri",
+    "postcode": "10023",
+    "lat": 45.00589,
+    "lng": 7.821043
+  },
+  {
+    "id": "10.03093",
+    "name": "AQUARIUM DI RIZZITANO ROBERTO",
+    "address": "Via Lequio Clemente, 66",
+    "city": "Pinerolo",
+    "postcode": "10064",
+    "lat": 44.884906,
+    "lng": 7.330225
+  },
+  {
+    "id": "10.03136",
+    "name": "BARILLI & BIAGI SRL",
+    "address": "Via Galliera 42",
+    "city": "Funo di Argelato",
+    "postcode": "40050",
+    "lat": 44.584318,
+    "lng": 11.368569
+  },
+  {
+    "id": "10.03149",
+    "name": "OCEANO DI MINI MARCO",
+    "address": "Viale Belforte, 229",
+    "city": "Varese",
+    "postcode": "21100",
+    "lat": 45.812235,
+    "lng": 8.853232
+  },
+  {
+    "id": "10.03157",
+    "name": "AQUARIUM DI TRONCALE MASSIMILIANO",
+    "address": "Via Turri, 68/B",
+    "city": "Scandicci",
+    "postcode": "50018",
+    "lat": 43.758946,
+    "lng": 11.184499
+  },
+  {
+    "id": "10.03190",
+    "name": "AGR.IN.AR.MARKET DI MAGGIOLI DANIELE",
+    "address": "Via Marecchia, 25",
+    "city": "Novafeltria",
+    "postcode": "47863",
+    "lat": 43.900233,
+    "lng": 12.292698
+  },
+  {
+    "id": "10.03220",
+    "name": "JUNGLEGian s.a.s. DI BRUSEGAN GIANLUCA & C.",
+    "address": "Via Cavin di Sala, 167/C",
+    "city": "Mirano",
+    "postcode": "30035",
+    "lat": 45.49447,
+    "lng": 12.081394
+  },
+  {
+    "id": "10.03255",
+    "name": "SUPER ZOO SUPERUGIA SRL",
+    "address": "Via Caprera, 42",
+    "city": "Corciano",
+    "postcode": "06073",
+    "lat": 43.063951,
+    "lng": 12.298677
+  },
+  {
+    "id": "10.03274",
+    "name": "NATI CON LA CODA DI VANNI GABRIELE",
+    "address": "Via Tosco Romagnola Ovest, 183",
+    "city": "Pontedera",
+    "postcode": "56025",
+    "lat": 43.666698,
+    "lng": 10.641694
+  },
+  {
+    "id": "10.03275",
+    "name": "HOBBY ZOO SRL",
+    "address": "Via Feltre, 57",
+    "city": "Sedico",
+    "postcode": "32036",
+    "lat": 46.108253,
+    "lng": 12.097388
+  },
+  {
+    "id": "10.03276",
+    "name": "ATOLLO UNO SERVICE DI RICCARDO BALDO",
+    "address": "Rione Goller, 3/C",
+    "city": "Bronzolo",
+    "postcode": "39051",
+    "lat": 46.401465,
+    "lng": 11.318677
+  },
+  {
+    "id": "10.03278",
+    "name": "NEMO S.A.S DI DI PASQUALE ROSARIO & C.",
+    "address": "Via Achille Grandi c/o C.C.le Masserie",
+    "city": "Ragusa",
+    "postcode": "97100",
+    "lat": 36.903173,
+    "lng": 14.717004
+  },
+  {
+    "id": "10.03279",
+    "name": "AMICO MIO DI CALDARELLA KATIA",
+    "address": "Via Colombo, 33",
+    "city": "Avola",
+    "postcode": "96012",
+    "lat": 36.912458,
+    "lng": 15.131612
+  },
+  {
+    "id": "10.03290",
+    "name": "NATURA VIVA di FALSAPERLA SIMONE & C. s.a.s.",
+    "address": "Via S. Quasimodo, snc c/o C.C. Katanè",
+    "city": "Gravina di Catania",
+    "postcode": "95030",
+    "lat": 37.551842,
+    "lng": 15.068566
+  },
+  {
+    "id": "10.03291",
+    "name": "ACQUARIO DI TREVISO DI BAGGIO FABIO",
+    "address": "Piazza San Francesco, 10",
+    "city": "Treviso",
+    "postcode": "31100",
+    "lat": 45.66793,
+    "lng": 12.247475
+  },
+  {
+    "id": "10.03298",
+    "name": "ACQUARIO CROCE COPERTA sas DI MATTEO GOTTARDI & C.",
+    "address": "Via di Corticella, 185/5",
+    "city": "Bologna",
+    "postcode": "40128",
+    "lat": 44.530539,
+    "lng": 11.352654
+  },
+  {
+    "id": "10.03309",
+    "name": "LA BOTTEGA DI PERDIPU DI VECCHIO MARZIA",
+    "address": "Via San Giovanni, 123",
+    "city": "Oleggio",
+    "postcode": "28047",
+    "lat": 45.592321,
+    "lng": 8.641931
+  },
+  {
+    "id": "10.03323",
+    "name": "CASA DEL CANARINO SAS di LO CRICCHIO MORENO & C.",
+    "address": "Corso Belgio, 90",
+    "city": "Torino",
+    "postcode": "10153",
+    "lat": 45.073564,
+    "lng": 7.717625
+  },
+  {
+    "id": "10.03328",
+    "name": "ANIMAL FRIENDS sas di Marco Mazzocchi",
+    "address": "Via Luigi Rigoli, 47",
+    "city": "Piacenza",
+    "postcode": "29122",
+    "lat": 45.051935,
+    "lng": 9.692633
+  },
+  {
+    "id": "10.03348",
+    "name": "CORAL BAY SRL",
+    "address": "Via Angelo Emo, 52/54",
+    "city": "Roma",
+    "postcode": "00136",
+    "lat": 41.907018,
+    "lng": 12.449459
+  },
+  {
+    "id": "10.03362",
+    "name": "PIANETA MARE DI DE RENZI DAVID",
+    "address": "Via Cogoleto, 95",
+    "city": "Roma",
+    "postcode": "00168",
+    "lat": 41.927632,
+    "lng": 12.423312
+  },
+  {
+    "id": "10.03376",
+    "name": "NUOVO CENTRO GIARDINAGGIO SRL - SOC.UNIPERSONALE",
+    "address": "Via Per Binzago, 50",
+    "city": "Desio",
+    "postcode": "20832",
+    "lat": 45.623641,
+    "lng": 9.189753
+  },
+  {
+    "id": "10.03384",
+    "name": "ROSETTI S.R.L.",
+    "address": "Via Monda, 40/C",
+    "city": "Forlì",
+    "postcode": "47121",
+    "lat": 44.181373,
+    "lng": 12.037908
+  },
+  {
+    "id": "10.03388",
+    "name": "ZOONOVE SRL",
+    "address": "Via Augusto Righi, 20",
+    "city": "Pisa",
+    "postcode": "56121",
+    "lat": 43.676024,
+    "lng": 10.433357
+  },
+  {
+    "id": "10.03407",
+    "name": "HOBBY GARDEN ZOO DI CERCHI ALESSIO",
+    "address": "Via Manzoni, 32",
+    "city": "Cerveteri",
+    "postcode": "00052",
+    "lat": 41.996823,
+    "lng": 12.095665
+  },
+  {
+    "id": "10.03416",
+    "name": "IL PELLICANO s.a.s. di AGHILAR L. & C.",
+    "address": "Via Pinerolo, 163",
+    "city": "Piossasco",
+    "postcode": "10045",
+    "lat": 44.983839,
+    "lng": 7.458163
+  },
+  {
+    "id": "10.03421",
+    "name": "IL PINGUINO di MACCHIONI DANIELE",
+    "address": "Via A. Cecchi, 68",
+    "city": "Torino",
+    "postcode": "10152",
+    "lat": 45.089222,
+    "lng": 7.679117
+  },
+  {
+    "id": "10.03429",
+    "name": "FILIPPINI UMBERTO & C. SNC",
+    "address": "Via Chiesa, 45",
+    "city": "Correzzo di Gazzo Veronese",
+    "postcode": "37060",
+    "lat": 45.162128,
+    "lng": 11.0996
+  },
+  {
+    "id": "10.03434",
+    "name": "GARDEN VICENZA VERDE SRL",
+    "address": "Strada di Saviabona, 72",
+    "city": "Vicenza",
+    "postcode": "36100",
+    "lat": 45.568816,
+    "lng": 11.558747
+  },
+  {
+    "id": "10.03437",
+    "name": "ZOOLANDIA AGRICOLA S.R.L.",
+    "address": "C.SO Canale, 20/a",
+    "city": "Guarene - Fraz. Racca",
+    "postcode": "12050",
+    "lat": 44.729732,
+    "lng": 8.008864
+  },
+  {
+    "id": "10.03441",
+    "name": "L'ARCA DI NOE' DI MARCANTONIO ALESSANDRA",
+    "address": "S.S. 17 Est km 41700",
+    "city": "Bazzano",
+    "postcode": "67100",
+    "lat": 42.335806,
+    "lng": 13.448861
+  },
+  {
+    "id": "10.03445",
+    "name": "NATURALANDIA SRL",
+    "address": "Viale Postumia, 22/B",
+    "city": "Villafranca di Verona",
+    "postcode": "37069",
+    "lat": 45.361764,
+    "lng": 10.857575
+  },
+  {
+    "id": "10.03448",
+    "name": "COMMERCIALE VILFLORA di Tubia Fabrizio ed Emanuele & C. SNC",
+    "address": "S.S. Trossi, 138",
+    "city": "Verrone",
+    "postcode": "13871",
+    "lat": 45.507181,
+    "lng": 8.118174
+  },
+  {
+    "id": "10.03449",
+    "name": "CA.BER s.a.s. di DALLA LIBERA ROBERTO E MARCO",
+    "address": "Via Mazzini, 71",
+    "city": "Alpignano",
+    "postcode": "10091",
+    "lat": 45.094905,
+    "lng": 7.523308
+  },
+  {
+    "id": "10.03458",
+    "name": "HOBBY ZOO SNC",
+    "address": "C.DA Pieve, 6/G",
+    "city": "Macerata",
+    "postcode": "62100",
+    "lat": 43.282191,
+    "lng": 13.432784
+  },
+  {
+    "id": "10.03462",
+    "name": "ANIMAL GARDEN DI BIDOGGIA STEFANO",
+    "address": "Via Venini, 61",
+    "city": "Milano",
+    "postcode": "20127",
+    "lat": 45.491963,
+    "lng": 9.216025
+  },
+  {
+    "id": "10.03478",
+    "name": "BONACINI S.R.L.",
+    "address": "Via XX Settembre, 116",
+    "city": "Calcinato",
+    "postcode": "25011",
+    "lat": 45.456291,
+    "lng": 10.417693
+  },
+  {
+    "id": "10.03481",
+    "name": "ANIMALI FELICI DI CHIARA SGARBOZZA",
+    "address": "Viale Venezia, 20",
+    "city": "Cassola",
+    "postcode": "36022",
+    "lat": 45.770182,
+    "lng": 11.752125
+  },
+  {
+    "id": "10.03483",
+    "name": "MOLINO GALLI srl",
+    "address": "Via delle Industrie, 2/B",
+    "city": "Romanengo",
+    "postcode": "26014",
+    "lat": 45.375701,
+    "lng": 9.795785
+  },
+  {
+    "id": "10.03486",
+    "name": "CARRIER SRL",
+    "address": "Via Aspromonte, 4",
+    "city": "Carate Brianza",
+    "postcode": "20841",
+    "lat": 45.671669,
+    "lng": 9.225416
+  },
+  {
+    "id": "10.03493",
+    "name": "ZOO MARKET DI AGRESTI ANDREA",
+    "address": "Via Stazione, 208/210",
+    "city": "Fondi",
+    "postcode": "04022",
+    "lat": 41.347216,
+    "lng": 13.427635
+  },
+  {
+    "id": "10.03499",
+    "name": "VANILLE SRL",
+    "address": "Via Mura di Porta Saragozza, 4",
+    "city": "Bologna",
+    "postcode": "40138",
+    "lat": 44.491272,
+    "lng": 11.330556
+  },
+  {
+    "id": "10.03501",
+    "name": "AGRI BRIANZA SRL",
+    "address": "Via Dante, 191",
+    "city": "Concorezzo",
+    "postcode": "20863",
+    "lat": 45.596046,
+    "lng": 9.339902
+  },
+  {
+    "id": "10.03502",
+    "name": "GRIPPA MASSIMO",
+    "address": "Via Trento, 4",
+    "city": "Piario",
+    "postcode": "24020",
+    "lat": 45.895796,
+    "lng": 9.925582
+  },
+  {
+    "id": "10.03527",
+    "name": "ZOO GARDEN SRL",
+    "address": "Piazzale Rovigno, 4",
+    "city": "Adria",
+    "postcode": "45011",
+    "lat": 45.045888,
+    "lng": 12.056954
+  },
+  {
+    "id": "10.03549",
+    "name": "ACQUARIOMANIA S.N.C.",
+    "address": "Via E. Agnelli, 1/a",
+    "city": "Pinerolo",
+    "postcode": "10064",
+    "lat": 44.884581,
+    "lng": 7.319924
+  },
+  {
+    "id": "10.03556",
+    "name": "L'ARCA DI NOE' SRL",
+    "address": "Viale Milano, 10",
+    "city": "Lodi",
+    "postcode": "26900",
+    "lat": 45.31844,
+    "lng": 9.497517
+  },
+  {
+    "id": "10.03564",
+    "name": "ACCESSORI E MANGIMI PER ANIMALI DI GAZZANIGA MARIANGELA",
+    "address": "Via G. Macchi, 55",
+    "city": "Varese",
+    "postcode": "21100",
+    "lat": 45.807312,
+    "lng": 8.788908
+  },
+  {
+    "id": "10.03569",
+    "name": "ZORZELLA S.R.L.",
+    "address": "Via Vittorio Veneto, 3",
+    "city": "Cerea",
+    "postcode": "37053",
+    "lat": 45.188083,
+    "lng": 11.220614
+  },
+  {
+    "id": "10.03572",
+    "name": "ANIMAL HOUSE DI VINAI MANUELA",
+    "address": "Via Garessio, 4",
+    "city": "Ceva",
+    "postcode": "12073",
+    "lat": 44.37606,
+    "lng": 8.040373
+  },
+  {
+    "id": "10.03580",
+    "name": "LEVI SEMENTI DI LEVI LUCA",
+    "address": "Piazzale Mangeri, 1",
+    "city": "Asola",
+    "postcode": "46041",
+    "lat": 45.221513,
+    "lng": 10.410529
+  },
+  {
+    "id": "10.03589",
+    "name": "ANIMAL CITY srl",
+    "address": "Via Casilina Sud, km 141",
+    "city": "Cassino",
+    "postcode": "03043",
+    "lat": 41.490038,
+    "lng": 13.838846
+  },
+  {
+    "id": "10.03596",
+    "name": "AQUARIUM VANITY S.A.S. DI BASAGLIA PAOLO & C.",
+    "address": "Via Genova 81/D",
+    "city": "Torino",
+    "postcode": "10126",
+    "lat": 45.03159,
+    "lng": 7.669365
+  },
+  {
+    "id": "10.03597",
+    "name": "GEO di GIACOMO ROMILDE",
+    "address": "Via Nazionale Sud, 534",
+    "city": "Roseto degli Abruzzi",
+    "postcode": "64026",
+    "lat": 42.688809,
+    "lng": 14.006093
+  },
+  {
+    "id": "10.03610",
+    "name": "BALDISERRA ALLER",
+    "address": "Via Pablo Neruda, 15",
+    "city": "Coriano",
+    "postcode": "47853",
+    "lat": 43.966522,
+    "lng": 12.600324
+  },
+  {
+    "id": "10.03611",
+    "name": "AQUARIUM LAB SRL",
+    "address": "Via Papa Giovanni XXIII, 138",
+    "city": "Carpi",
+    "postcode": "41012",
+    "lat": 44.782479,
+    "lng": 10.885263
+  },
+  {
+    "id": "10.03618",
+    "name": "AQUARIUM STYLE DI LUSKAVAC JELENA SNC & C.",
+    "address": "Via Castel San Giovanni, 51/e",
+    "city": "Borgonovo V.T.",
+    "postcode": "29011",
+    "lat": 45.018036,
+    "lng": 9.446859
+  },
+  {
+    "id": "10.03646",
+    "name": "AQUARIUMLINE SRL",
+    "address": "Strada Provinciale Terlizzi Mariotto 49",
+    "city": "Terlizzi",
+    "postcode": "70038",
+    "lat": 41.110238,
+    "lng": 16.556922
+  },
+  {
+    "id": "10.03648",
+    "name": "M.D. DOGS srl",
+    "address": "Via del Mare km 18,600",
+    "city": "Pomezia",
+    "postcode": "00071",
+    "lat": 41.673311,
+    "lng": 12.49641
+  },
+  {
+    "id": "10.03667",
+    "name": "IL GATTO CON GLI STIVALI DI NAGLIA GIULIA",
+    "address": "Via P. Canneti, 2",
+    "city": "Ravenna",
+    "postcode": "48121",
+    "lat": 44.415141,
+    "lng": 12.198271
+  },
+  {
+    "id": "10.03684",
+    "name": "AQUARIUM DI CALARESE AMELIA",
+    "address": "Via Gramsci snc",
+    "city": "Carlentini",
+    "postcode": "96013",
+    "lat": 37.296914,
+    "lng": 15.007946
+  },
+  {
+    "id": "10.03696",
+    "name": "HOBBY ZOO DI ZANGLA VENERA",
+    "address": "Via Marconi, 8/10",
+    "city": "Barcellona Pozzo di Gotto",
+    "postcode": "98051",
+    "lat": 38.146195,
+    "lng": 15.210526
+  },
+  {
+    "id": "10.03702",
+    "name": "ACUNAMATATA DI BORGIATTINO BARBARA",
+    "address": "Via Breglio, 34/C",
+    "city": "Torino",
+    "postcode": "10147",
+    "lat": 45.098888,
+    "lng": 7.681405
+  },
+  {
+    "id": "10.03711",
+    "name": "AQUAPLANTARUM DI FABIO RASA",
+    "address": "Via Paolo Gaidano, 57/a",
+    "city": "Torino",
+    "postcode": "10137",
+    "lat": 45.039688,
+    "lng": 7.626188
+  },
+  {
+    "id": "10.03729",
+    "name": "NON SOLO VERDE DI ZACCARIA GIOVANNI",
+    "address": "Via Cesare Battisti, 155",
+    "city": "Alberobello",
+    "postcode": "70011",
+    "lat": 40.785554,
+    "lng": 17.235124
+  },
+  {
+    "id": "10.03731",
+    "name": "LITTLE ZOO DI LAURORA ALESSANDRA",
+    "address": "Viale Commenda, 52",
+    "city": "Brindisi",
+    "postcode": "72100",
+    "lat": 40.631735,
+    "lng": 17.936791
+  },
+  {
+    "id": "10.03736",
+    "name": "DA 0 A 4 ZAMPE DI PISANELLO PIERPAOLO",
+    "address": "Via Calò, 75/a",
+    "city": "Grottaglie",
+    "postcode": "74023",
+    "lat": 40.535133,
+    "lng": 17.435298
+  },
+  {
+    "id": "10.03737",
+    "name": "AQUA DI LAMORTE MARIA",
+    "address": "Via San Donato, 46/H",
+    "city": "Torino",
+    "postcode": "10144",
+    "lat": 45.080664,
+    "lng": 7.663897
+  },
+  {
+    "id": "10.03744",
+    "name": "M.D. PETS SRL",
+    "address": "Via del Mare km 18,600",
+    "city": "Pomezia",
+    "postcode": "00071",
+    "lat": 41.673311,
+    "lng": 12.49641
+  },
+  {
+    "id": "10.03765",
+    "name": "LA TANA DI GIO' DI GIORGIO FABBIANO",
+    "address": "Corso Vittorio Emanuele, 175",
+    "city": "Talsano",
+    "postcode": "74122",
+    "lat": 40.411017,
+    "lng": 17.273457
+  },
+  {
+    "id": "10.03766",
+    "name": "QUA LA ZAMPA DI ROSANNA ANNESE",
+    "address": "Via Vittorio Veneto 94",
+    "city": "Monopoli",
+    "postcode": "70043",
+    "lat": 40.959075,
+    "lng": 17.286127
+  },
+  {
+    "id": "10.03774",
+    "name": "MONDOBESTIA DI DE LAZZARI GIULIA",
+    "address": "Viale Sanremo, 22",
+    "city": "Spinea",
+    "postcode": "30038",
+    "lat": 45.493564,
+    "lng": 12.154677
+  },
+  {
+    "id": "10.03780",
+    "name": "CUCCIOLANDIA DI ALBINO MALENA",
+    "address": "Via Casamassima, 7/B",
+    "city": "Turi",
+    "postcode": "70010",
+    "lat": 40.922578,
+    "lng": 17.006375
+  },
+  {
+    "id": "10.03790",
+    "name": "RADICYMATY SRL",
+    "address": "Via Clauzetto, 7",
+    "city": "San Vito al Tagliamento",
+    "postcode": "33078",
+    "lat": 45.949144,
+    "lng": 12.880551
+  },
+  {
+    "id": "10.03814",
+    "name": "RE LEONE DI PIERO CARUCCI",
+    "address": "Via Mignozzi, 4/6",
+    "city": "Fasano",
+    "postcode": "72015",
+    "lat": 40.837989,
+    "lng": 17.357334
+  },
+  {
+    "id": "10.03822",
+    "name": "IL FURETTO & CO.",
+    "address": "Via C. Colombo, 65/a",
+    "city": "Torino",
+    "postcode": "10129",
+    "lat": 45.05912,
+    "lng": 7.657364
+  },
+  {
+    "id": "10.03836",
+    "name": "ANIMAL WILD DI COCOROCCHIA MAURO",
+    "address": "Via Casilina snc",
+    "city": "Piedimonte San Germano",
+    "postcode": "03030",
+    "lat": 41.494203,
+    "lng": 13.762703
+  },
+  {
+    "id": "10.03841",
+    "name": "ISOLA PET'S POINT S.R.L.",
+    "address": "Via degli Emili, 2/a",
+    "city": "Isola della Scala",
+    "postcode": "37063",
+    "lat": 45.274918,
+    "lng": 11.00087
+  },
+  {
+    "id": "10.03879",
+    "name": "FLORA E FAUNA DI MONTANARO GIAMBATTISTA",
+    "address": "Via De Pretis, 4",
+    "city": "Noci",
+    "postcode": "70015",
+    "lat": 40.79765,
+    "lng": 17.121517
+  },
+  {
+    "id": "10.03881",
+    "name": "ACQUARIUM HOBBY ZOO DI PASSUELLO SUSANNA",
+    "address": "Viale Trieste, 27/26",
+    "city": "Termoli",
+    "postcode": "86039",
+    "lat": 41.999353,
+    "lng": 14.993426
+  },
+  {
+    "id": "10.03910",
+    "name": "VIVA IL LUPO DOTT.SSA BISCACCIA AMBRA",
+    "address": "Via Guido Poli, 46R",
+    "city": "Pontedecimo",
+    "postcode": "16164",
+    "lat": 44.496304,
+    "lng": 8.904164
+  },
+  {
+    "id": "10.03913",
+    "name": "SELL PET S.R.L.S.",
+    "address": "Via Giulio Aristide Sartorio, 36/38",
+    "city": "Roma",
+    "postcode": "00147",
+    "lat": 41.853902,
+    "lng": 12.507717
+  },
+  {
+    "id": "10.03921",
+    "name": "ZOOEXPERT SRL",
+    "address": "Via Federico II di Svevia, 2297-2299",
+    "city": "Gioia del Colle",
+    "postcode": "70023",
+    "lat": 40.807124,
+    "lng": 16.924349
+  },
+  {
+    "id": "10.03929",
+    "name": "IL SERRAGLIO STREGATO DI LORENZO DAMICO",
+    "address": "Via Piacenza, 69",
+    "city": "Chiavari",
+    "postcode": "16043",
+    "lat": 44.316738,
+    "lng": 9.334679
+  },
+  {
+    "id": "10.03939",
+    "name": "TITANIC DI RUSSO MARGHERITA",
+    "address": "Viale Papa Paolo VI, 109",
+    "city": "Floridia",
+    "postcode": "96014",
+    "lat": 37.087605,
+    "lng": 15.160827
+  },
+  {
+    "id": "10.03944",
+    "name": "M.D. POINT 1 SRL",
+    "address": "Viale Volsci, 30 (Ex Via Monti Lepini)",
+    "city": "Frosinone",
+    "postcode": "03100",
+    "lat": 41.612489,
+    "lng": 13.303143
+  },
+  {
+    "id": "10.03954",
+    "name": "TROPICAL ZOO DI GALLESSI QUARANTOTTO ANDREA",
+    "address": "Piazza Puercher, 8/B",
+    "city": "Trieste",
+    "postcode": "34137",
+    "lat": 45.649435,
+    "lng": 13.768137
+  },
+  {
+    "id": "10.03959",
+    "name": "MOBY DICK XL Srl",
+    "address": "Via del Mare km 18,600 c/o C.C. 16 Pini",
+    "city": "Pomezia",
+    "postcode": "00071",
+    "lat": 41.673311,
+    "lng": 12.49641
+  },
+  {
+    "id": "10.03960",
+    "name": "ARCA S.N.C. TOELETTATURA ANIMALI",
+    "address": "Via Pegli, 36 R.",
+    "city": "Genova",
+    "postcode": "16156",
+    "lat": 44.424274,
+    "lng": 8.811462
+  },
+  {
+    "id": "10.03963",
+    "name": "SANTACROCE GIORGIO",
+    "address": "Via S. Olivieri, 16",
+    "city": "Chieti",
+    "postcode": "66100",
+    "lat": 42.355137,
+    "lng": 14.167874
+  },
+  {
+    "id": "10.03976",
+    "name": "FOLLIE D'ACQUA DI ROSOLINI NICOLA",
+    "address": "Via San Donato, 186",
+    "city": "Bologna",
+    "postcode": "40100",
+    "lat": 44.517811,
+    "lng": 11.395609
+  },
+  {
+    "id": "10.03988",
+    "name": "PUTTINI ENRICO",
+    "address": "Via Crevalcore, 28",
+    "city": "San Giovanni in Persiceto",
+    "postcode": "40017",
+    "lat": 44.643723,
+    "lng": 11.184644
+  },
+  {
+    "id": "10.04029",
+    "name": "ZAVAROBY PET STATION DI ZAVARONE DAVIDE CIRO",
+    "address": "Via Dante Alighieri, 34-36",
+    "city": "Giugliano in Campania",
+    "postcode": "80014",
+    "lat": 40.923929,
+    "lng": 14.205433
+  },
+  {
+    "id": "10.04032",
+    "name": "2 G S.N.C. DI GIORGIA DIOGUARDI & GIOVANNI PAGANE",
+    "address": "Via Volta, 22",
+    "city": "Trento",
+    "postcode": "38123",
+    "lat": 46.048308,
+    "lng": 11.123753
+  },
+  {
+    "id": "10.04043",
+    "name": "GEMMY SRL C/O IO & LORO",
+    "address": "Via P. Toscanelli, 24/R",
+    "city": "Genova",
+    "postcode": "16154",
+    "lat": 44.432045,
+    "lng": 8.847032
+  },
+  {
+    "id": "10.04049",
+    "name": "GREEN CENTER snc",
+    "address": "Via Radicofani, 1",
+    "city": "San Cesario",
+    "postcode": "00030",
+    "lat": 41.825289,
+    "lng": 12.775134
+  },
+  {
+    "id": "10.04054",
+    "name": "LA VOLIERA UCCELLERIA - ACQUARIO di MARCOCCIO CARMINA",
+    "address": "Via Francesco Evangelista, 93",
+    "city": "Marcianise",
+    "postcode": "81025",
+    "lat": 41.035545,
+    "lng": 14.299453
+  },
+  {
+    "id": "10.04055",
+    "name": "MIOLO S.R.L.",
+    "address": "Via Diviglio, 24",
+    "city": "Caldogno",
+    "postcode": "36030",
+    "lat": 45.599528,
+    "lng": 11.52817
+  },
+  {
+    "id": "10.04067",
+    "name": "PETMARK SRL",
+    "address": "Via Manzoni, 38",
+    "city": "Milano",
+    "postcode": "20121",
+    "lat": 45.467807,
+    "lng": 9.192079
+  },
+  {
+    "id": "10.04077",
+    "name": "COMPAGNIA DEI TROPICI SNC DI TUNINETTI GIORGIA & C.",
+    "address": "Viale Cherasca, 29/a",
+    "city": "Alba",
+    "postcode": "12051",
+    "lat": 44.699461,
+    "lng": 8.043551
+  },
+  {
+    "id": "10.04088",
+    "name": "IACOVINO MARIO",
+    "address": "Via Sergio Leone, 10 (ex Via Federico Fellini snc)",
+    "city": "Policoro",
+    "postcode": "75025",
+    "lat": 40.199323,
+    "lng": 16.661851
+  },
+  {
+    "id": "10.04092",
+    "name": "IL CUCCIOLO SNC DI ALESSANDRO ASCHERI & DARIO COREA",
+    "address": "Via Macedonia, 34",
+    "city": "Roma",
+    "postcode": "00179",
+    "lat": 41.870964,
+    "lng": 12.513725
+  },
+  {
+    "id": "10.04098",
+    "name": "CUCCIOLANDIA SOCIETA' COOPERATIVA",
+    "address": "Via Pistoiese, 387/G",
+    "city": "Firenze",
+    "postcode": "50145",
+    "lat": 43.792678,
+    "lng": 11.1683
+  },
+  {
+    "id": "10.04105",
+    "name": "PEREZZANI PATRIZIO & C. SRL Societa' Unipersonale",
+    "address": "Via Crosare, 12/a",
+    "city": "Bovolone",
+    "postcode": "37051",
+    "lat": 45.25447,
+    "lng": 11.115575
+  },
+  {
+    "id": "10.05000",
+    "name": "AQUARIUM LIFE DI RIDULFO MARIO",
+    "address": "Via Venaria, 102/G",
+    "city": "Torino",
+    "postcode": "10148",
+    "lat": 45.112603,
+    "lng": 7.65712
+  },
+  {
+    "id": "10.05011",
+    "name": "NATURA AMICA SAS DI BRUSCHINI MAURO",
+    "address": "Via Tigrè, 26",
+    "city": "Roma",
+    "postcode": "00199",
+    "lat": 41.930615,
+    "lng": 12.520336
+  },
+  {
+    "id": "10.05018",
+    "name": "AGRIPUNTO DEI F.LLI SCAPIN DI SCAPIN LUIGI & EMANUELE SNC",
+    "address": "Via Colloredo, 7",
+    "city": "Sossano",
+    "postcode": "36040",
+    "lat": 45.326747,
+    "lng": 11.507077
+  },
+  {
+    "id": "10.05026",
+    "name": "M.D. POINT 2 SRL",
+    "address": "Via della Primavera, 182 - c/o C.C. Primavera",
+    "city": "Roma",
+    "postcode": "00172",
+    "lat": 41.876096,
+    "lng": 12.557514
+  },
+  {
+    "id": "10.05029",
+    "name": "L'ARCA DI NOE' DI FALETTI VALERIA",
+    "address": "Via Silvio Morandi, 15",
+    "city": "Asti",
+    "postcode": "14100",
+    "lat": 44.899129,
+    "lng": 8.204143
+  },
+  {
+    "id": "10.05033",
+    "name": "LA TANA INCANTATA DI SARAGO LISA",
+    "address": "Largo dei Claudiani, 19E",
+    "city": "Roma",
+    "postcode": "00178",
+    "lat": 41.841284,
+    "lng": 12.549133
+  },
+  {
+    "id": "10.05035",
+    "name": "PETS' HOUSE di DE LUCA MARIA",
+    "address": "Via Giovan Battista Vico, 7/9",
+    "city": "Acerra",
+    "postcode": "80011",
+    "lat": 40.945864,
+    "lng": 14.371184
+  },
+  {
+    "id": "10.05036",
+    "name": "ZOOGARDEN SNC DI GIULIANO PAOLA",
+    "address": "Via Garibaldi, 2",
+    "city": "Condove",
+    "postcode": "10055",
+    "lat": 45.117938,
+    "lng": 7.310122
+  },
+  {
+    "id": "10.05054",
+    "name": "DITTA DE MARIA MICHELE",
+    "address": "Via Vitt. Emanuele, 53/55",
+    "city": "Portomaggiore",
+    "postcode": "44015",
+    "lat": 44.697189,
+    "lng": 11.806206
+  },
+  {
+    "id": "10.05064",
+    "name": "CONSORZIO FERRAMENTA FERRARO DI FERRARO FAUSTO",
+    "address": "Via Concordia, 8",
+    "city": "Travettore di Rosà",
+    "postcode": "36027",
+    "lat": 45.730433,
+    "lng": 11.732607
+  },
+  {
+    "id": "10.05065",
+    "name": "AZIENDA AGRICOLA TIRABASSI REMO TONINO & OSCAR S.A.",
+    "address": "Via Felicità, 1",
+    "city": "Fosdondo di Correggio",
+    "postcode": "42015",
+    "lat": 44.775802,
+    "lng": 10.730916
+  },
+  {
+    "id": "10.05090",
+    "name": "ACQUAPET SABINO SNC DI POLIDORI DANIELE & C.",
+    "address": "Viale Giuseppe De Vito, 27",
+    "city": "Poggio Mirteto",
+    "postcode": "02047",
+    "lat": 42.265465,
+    "lng": 12.68771
+  },
+  {
+    "id": "10.05092",
+    "name": "PARADISO DEGLI ANIMALI DI NICOLETTI STANISLAO",
+    "address": "Via Salbertrand, 7/B",
+    "city": "Torino",
+    "postcode": "10146",
+    "lat": 45.075914,
+    "lng": 7.635549
+  },
+  {
+    "id": "10.05093",
+    "name": "ANIMALIA S.R.L.",
+    "address": "Via Pescia, 349",
+    "city": "Modena",
+    "postcode": "41121",
+    "lat": 44.611826,
+    "lng": 10.934842
+  },
+  {
+    "id": "10.05095",
+    "name": "PICICCI SRL - PASSIONE ANIMALI MEGASTORE",
+    "address": "Via Luigi Einaudi, 4 - Z.I. Bellocchi",
+    "city": "Fano",
+    "postcode": "61032",
+    "lat": 43.803012,
+    "lng": 13.015092
+  },
+  {
+    "id": "10.05103",
+    "name": "007 BAU PET SHOP DI DANIELE SEPE",
+    "address": "Via Salvador Dalì, 117",
+    "city": "Napoli",
+    "postcode": "80126",
+    "lat": 40.85733,
+    "lng": 14.167301
+  },
+  {
+    "id": "10.05114",
+    "name": "AQUARIUM DESIGN SRLS",
+    "address": "Viale Teracati, 51",
+    "city": "Siracusa",
+    "postcode": "96100",
+    "lat": 37.082123,
+    "lng": 15.279593
+  },
+  {
+    "id": "10.05140",
+    "name": "EN.PA.WAL. S.R.L. (IPER DOG)",
+    "address": "Corso Inghilterra, 12",
+    "city": "Susa",
+    "postcode": "10059",
+    "lat": 45.138441,
+    "lng": 7.049087
+  },
+  {
+    "id": "10.05142",
+    "name": "ITALY by Agrifarma Multiservices S.R.L.",
+    "address": "Zona PIP Lotto, 7",
+    "city": "Minervino di Lecce",
+    "postcode": "73027",
+    "lat": 40.092601,
+    "lng": 18.422371
+  },
+  {
+    "id": "10.05150",
+    "name": "MONDO ANIMALI DI CUPPONE DANILA",
+    "address": "Via Brindisi, 239",
+    "city": "San Pietro Vernotico",
+    "postcode": "72027",
+    "lat": 40.49261,
+    "lng": 17.995799
+  },
+  {
+    "id": "10.05153",
+    "name": "ACQUARI GIAPPONESI ZEN DI BELLOMONTE CLAUDIO",
+    "address": "Via Sampolo, 158",
+    "city": "Palermo",
+    "postcode": "90143",
+    "lat": 38.13736,
+    "lng": 13.354059
+  },
+  {
+    "id": "10.05161",
+    "name": "TROPICAL ACQUARIUM PET SHOP S.R.L.",
+    "address": "Viale Volontari della Libertà, 30",
+    "city": "Vittoria",
+    "postcode": "97019",
+    "lat": 36.956431,
+    "lng": 14.527632
+  },
+  {
+    "id": "10.05170",
+    "name": "CUSINATO S.R.L.",
+    "address": "Via Cà Morolazzaro, 27",
+    "city": "Pove del Grappa",
+    "postcode": "36020",
+    "lat": 45.798903,
+    "lng": 11.729051
+  },
+  {
+    "id": "10.05190",
+    "name": "IDEAL ZOO DI STEFANONI MASSIMO",
+    "address": "Via Angelo Messedaglia, 9",
+    "city": "Villafranca di Verona",
+    "postcode": "37069",
+    "lat": 45.352711,
+    "lng": 10.849854
+  },
+  {
+    "id": "10.05191",
+    "name": "REEF MANIA DI NAPPO OMAR",
+    "address": "Via Gobetti Piero, 24",
+    "city": "Leinì",
+    "postcode": "10040",
+    "lat": 45.186768,
+    "lng": 7.715059
+  },
+  {
+    "id": "10.05193",
+    "name": "ZOOTROPOLIS DI VINCENZO PARMICIANO",
+    "address": "Via Filippo Cavolino, 26",
+    "city": "Napoli",
+    "postcode": "80137",
+    "lat": 40.866225,
+    "lng": 14.266456
+  },
+  {
+    "id": "10.05196",
+    "name": "MEDGARDEN SRL SOCIETA' AGRICOLA",
+    "address": "Via Rocci Perrella, 5",
+    "city": "Alezio",
+    "postcode": "73011",
+    "lat": 40.057943,
+    "lng": 18.058148
+  },
+  {
+    "id": "10.05208",
+    "name": "PESCAQUARIUM DI CROCIANI TIZIANA & C. S.A.S.",
+    "address": "Via A. Volta, 2 - ang. Via Confalonieri",
+    "city": "Seveso",
+    "postcode": "20822",
+    "lat": 45.64141,
+    "lng": 9.140624
+  },
+  {
+    "id": "10.05217",
+    "name": "ROBINSON PLUS SRL",
+    "address": "Viale Schiaparelli, 21",
+    "city": "Forlì",
+    "postcode": "47122",
+    "lat": 44.237001,
+    "lng": 12.077996
+  },
+  {
+    "id": "10.05220",
+    "name": "CUCCIOLANDIA DI CUCINELLA MASSIMILIANO",
+    "address": "Via Vittorio Emanuele Orlando, 38/a",
+    "city": "Balestrate",
+    "postcode": "90041",
+    "lat": 38.048962,
+    "lng": 13.005368
+  },
+  {
+    "id": "10.05236",
+    "name": "AZ. AGR. FLOROVIVAISTICA F.LLI ZANET DI ZANET ENZO",
+    "address": "Via Valsesia, 8",
+    "city": "Prato Sesia",
+    "postcode": "28077",
+    "lat": 45.667723,
+    "lng": 8.353402
+  },
+  {
+    "id": "10.05238",
+    "name": "LA MAISON DE JOLIE SRLS",
+    "address": "Via Gelso Bianco, S.N.",
+    "city": "Catania",
+    "postcode": "95121",
+    "lat": 37.502878,
+    "lng": 15.087047
+  },
+  {
+    "id": "10.05247",
+    "name": "AGRIPETGARDEN S.R.L. UNIPERSONALE",
+    "address": "Via Matteotti, 89",
+    "city": "Conselve",
+    "postcode": "35026",
+    "lat": 45.231414,
+    "lng": 11.874482
+  },
+  {
+    "id": "10.05252",
+    "name": "ANIMAL'S HOUSE SRLS",
+    "address": "Viale Gramsci, 35",
+    "city": "Barberino di Mugello",
+    "postcode": "50031",
+    "lat": 43.996976,
+    "lng": 11.239351
+  },
+  {
+    "id": "10.05267",
+    "name": "L'ACQUARIO PET STORY SRL",
+    "address": "Via F. Cilea, 40",
+    "city": "Napoli",
+    "postcode": "80127",
+    "lat": 40.843366,
+    "lng": 14.225452
+  },
+  {
+    "id": "10.05291",
+    "name": "IL SUPERMERCATO DI KIRA S.R.L.",
+    "address": "Via Domitiana, 90",
+    "city": "Pozzuoli",
+    "postcode": "80078",
+    "lat": 40.840147,
+    "lng": 14.094376
+  },
+  {
+    "id": "10.05316",
+    "name": "FISH AND PET DI GIOVANNA MAGARIO",
+    "address": "Via Ricovero, 32",
+    "city": "Oristano",
+    "postcode": "09170",
+    "lat": 39.906507,
+    "lng": 8.597447
+  },
+  {
+    "id": "10.05318",
+    "name": "FEEL WATER ITALIA SRL",
+    "address": "Via Luccoli, 17 - INT.5",
+    "city": "Genova",
+    "postcode": "16123",
+    "lat": 44.409519,
+    "lng": 8.933212
+  },
+  {
+    "id": "10.05334",
+    "name": "PASSIONE NATURA DI RAMPADO MASSIMO & C. SNC",
+    "address": "Via Isonzo, 6/a",
+    "city": "Bra",
+    "postcode": "12042",
+    "lat": 44.692824,
+    "lng": 7.858401
+  },
+  {
+    "id": "10.05341",
+    "name": "AGRIZOO PUGLISI SRL",
+    "address": "Via Nazionale, 217",
+    "city": "Guardia",
+    "postcode": "95024",
+    "lat": 37.662803,
+    "lng": 15.164828
+  },
+  {
+    "id": "10.05344",
+    "name": "MOLINO MANNI DI MANNI PAOLO",
+    "address": "Via Monte Cengio, 3",
+    "city": "Cornedo Vicentino",
+    "postcode": "36073",
+    "lat": 45.60443,
+    "lng": 11.352959
+  },
+  {
+    "id": "10.05345",
+    "name": "CALLEGARI GIORGINA SNC DI CONFORTI STEFANO E LARA",
+    "address": "Via Mortara, 261/263/265",
+    "city": "Ferrara",
+    "postcode": "44121",
+    "lat": 44.839794,
+    "lng": 11.63234
+  },
+  {
+    "id": "10.05360",
+    "name": "NEW MADAGASCAR S.R.L.",
+    "address": "Via FF.SS., 277",
+    "city": "Ottaviano",
+    "postcode": "80044",
+    "lat": 40.848999,
+    "lng": 14.484604
+  },
+  {
+    "id": "10.05365",
+    "name": "ANIMAL FRIENDS DI FRANCESCA SCALETTA",
+    "address": "Viale delle Tribune Targa Florio, 19",
+    "city": "Campofelice di Roccella",
+    "postcode": "90010",
+    "lat": 37.987937,
+    "lng": 13.862554
+  },
+  {
+    "id": "10.05368",
+    "name": "ACQUARIOMANIA DI ANDREA FIORIO",
+    "address": "Via Negroli, 7",
+    "city": "Milano",
+    "postcode": "20133",
+    "lat": 45.464923,
+    "lng": 9.232508
+  },
+  {
+    "id": "10.05374",
+    "name": "BLU ACQUARI E NATURA DI RANUCCI ALEX",
+    "address": "Via Costantino, 75/77",
+    "city": "Roma",
+    "postcode": "00145",
+    "lat": 41.857308,
+    "lng": 12.484528
+  },
+  {
+    "id": "10.05375",
+    "name": "MONDOACQUA S.R.L.",
+    "address": "Via Lanico, 71",
+    "city": "Malegno",
+    "postcode": "25053",
+    "lat": 45.95394,
+    "lng": 10.279257
+  },
+  {
+    "id": "10.05387",
+    "name": "PIGNATTARI VELIA & C. S.N.C.",
+    "address": "Via Per Vignola, 178/3",
+    "city": "Maranello",
+    "postcode": "41053",
+    "lat": 44.527732,
+    "lng": 10.872633
+  },
+  {
+    "id": "10.05396",
+    "name": "LEADER PET'S SRLS - ARCA DI NOE' - ANAGNI",
+    "address": "Via Casilina km 62.8 snc",
+    "city": "Anagni",
+    "postcode": "03012",
+    "lat": 41.72563,
+    "lng": 13.156551
+  },
+  {
+    "id": "10.05398",
+    "name": "AGENZIA AGRICOLA SEDEZZARI ROMEO DI SEDEZZARI GABRIELE",
+    "address": "P.zza G. Verdi 4/a",
+    "city": "Finale Emilia",
+    "postcode": "41034",
+    "lat": 44.831761,
+    "lng": 11.295481
+  },
+  {
+    "id": "10.05419",
+    "name": "RE TRITONE ACQUARIO DI CORRADI JACOPO",
+    "address": "Via Nino Bixio, 48",
+    "city": "Ponte San Giovanni",
+    "postcode": "06135",
+    "lat": 43.091417,
+    "lng": 12.438409
+  },
+  {
+    "id": "10.05420",
+    "name": "PICCOLO ZOO DI LORENZO FARINA",
+    "address": "Via Benedetto Marcello, 29",
+    "city": "Lissone",
+    "postcode": "20851",
+    "lat": 45.607001,
+    "lng": 9.228534
+  },
+  {
+    "id": "10.05421",
+    "name": "AMICI MIEI DI ZIRONI IVAN",
+    "address": "Via Nazionale, 169/171",
+    "city": "Altedo",
+    "postcode": "40051",
+    "lat": 44.679071,
+    "lng": 11.494996
+  },
+  {
+    "id": "10.05425",
+    "name": "PICCOLO ZOO SRL",
+    "address": "Via Laurentina, 120",
+    "city": "Ardea",
+    "postcode": "00040",
+    "lat": 41.605969,
+    "lng": 12.543228
+  },
+  {
+    "id": "10.05427",
+    "name": "ANIMAL PLANET S.R.L.S.",
+    "address": "Via Avv. Pietro Borrometi 13C",
+    "city": "Modica",
+    "postcode": "97015",
+    "lat": 36.844241,
+    "lng": 14.771081
+  },
+  {
+    "id": "10.05432",
+    "name": "LA FERRATA DI CORDOVADO RUDY LUIGI",
+    "address": "Via Cesare Battisti, 1",
+    "city": "Codroipo",
+    "postcode": "33033",
+    "lat": 45.962543,
+    "lng": 12.977015
+  },
+  {
+    "id": "10.05438",
+    "name": "ZOO CENTER GROUP SRL",
+    "address": "Via A. Crisafi, 21",
+    "city": "Villafranca Tirrena",
+    "postcode": "98049",
+    "lat": 38.23608,
+    "lng": 15.432871
+  },
+  {
+    "id": "10.05439",
+    "name": "BIG AQUARIUM SRL",
+    "address": "Via Cesare Battisti, 269",
+    "city": "Messina",
+    "postcode": "98123",
+    "lat": 38.185022,
+    "lng": 15.551181
+  },
+  {
+    "id": "10.05446",
+    "name": "PRE-ZOO S.N.C. DI PREOSTI FELICE E LUIGI",
+    "address": "Via Circ. Maffei, 7",
+    "city": "Valeggio sul Mincio",
+    "postcode": "37067",
+    "lat": 45.356328,
+    "lng": 10.731531
+  },
+  {
+    "id": "10.05448",
+    "name": "T.A.F. TRANS AQUARIUM FISH SAS DI SPERANZA CARLO & C.",
+    "address": "Via Casale, 27",
+    "city": "Scalenghe",
+    "postcode": "10060",
+    "lat": 44.896658,
+    "lng": 7.451879
+  },
+  {
+    "id": "10.05449",
+    "name": "AQUARIUM S.R.L.",
+    "address": "Via Piersanti Mattarella, 8",
+    "city": "Termini Imerese",
+    "postcode": "90018",
+    "lat": 37.980205,
+    "lng": 13.691052
+  },
+  {
+    "id": "10.05460",
+    "name": "BEAUTY DOG AND CAT di VARUNI EMMA",
+    "address": "Via dell'Epomeo, 443",
+    "city": "Napoli",
+    "postcode": "80126",
+    "lat": 40.844349,
+    "lng": 14.206493
+  },
+  {
+    "id": "10.05461",
+    "name": "BIANCIOTTO MANGIMI SRLS",
+    "address": "Borgata Artero, 16",
+    "city": "Villar Perosa",
+    "postcode": "10069",
+    "lat": 44.920193,
+    "lng": 7.249269
+  },
+  {
+    "id": "10.05470",
+    "name": "HOMERY PET FOOD SRL",
+    "address": "Via Aurelia Nord, 25",
+    "city": "Pietrasanta",
+    "postcode": "55045",
+    "lat": 43.959555,
+    "lng": 10.227688
+  },
+  {
+    "id": "10.05471",
+    "name": "COCCOLIAMOLI PET SHOP DI DAVIDE GASPARDO",
+    "address": "Via Rosa, 1",
+    "city": "San Vito al Tagliamento",
+    "postcode": "33078",
+    "lat": 45.923712,
+    "lng": 12.873962
+  },
+  {
+    "id": "10.05475",
+    "name": "ARCA DI NOE' S.R.L.S.",
+    "address": "Via Lonato, 12",
+    "city": "Orzinuovi",
+    "postcode": "25034",
+    "lat": 45.400035,
+    "lng": 9.943904
+  },
+  {
+    "id": "10.05492",
+    "name": "FOR YOU DI MASSIMO ALABISO",
+    "address": "Via Perugia, 42",
+    "city": "Santa Marinella",
+    "postcode": "00058",
+    "lat": 42.051086,
+    "lng": 11.821065
+  },
+  {
+    "id": "10.05495",
+    "name": "ANIMALI IN CITTA' SRL",
+    "address": "Voc. Torre Squadrata, 202/B Fraz. Crocefisso",
+    "city": "Todi",
+    "postcode": "06059",
+    "lat": 42.782249,
+    "lng": 12.406897
+  },
+  {
+    "id": "10.05501",
+    "name": "MARINE LIFE SERVICE S.N.C",
+    "address": "Piazza della Chiesa, 20",
+    "city": "Zugliano",
+    "postcode": "33050",
+    "lat": 46.016553,
+    "lng": 13.208166
+  },
+  {
+    "id": "10.05504",
+    "name": "ANIMAL BEAUTY DI LIARDO ALESSANDRA",
+    "address": "Via Messina, 255/L-M",
+    "city": "Catania",
+    "postcode": "95127",
+    "lat": 37.523753,
+    "lng": 15.109884
+  },
+  {
+    "id": "10.05505",
+    "name": "ZOOTECNICA VENTURI di Venturi Tommaso",
+    "address": "Via XI Febbraio, 13",
+    "city": "San Giovanni Valdarno",
+    "postcode": "52027",
+    "lat": 43.560228,
+    "lng": 11.535293
+  },
+  {
+    "id": "10.05506",
+    "name": "PAVIN SRL",
+    "address": "Via Borgo Treviso, 49",
+    "city": "Cittadella",
+    "postcode": "35013",
+    "lat": 45.649194,
+    "lng": 11.786879
+  },
+  {
+    "id": "10.05509",
+    "name": "EMPATIA ACQUARI DI BUGLIO GIUSEPPE",
+    "address": "Via Giacomo Leopardi, 45",
+    "city": "Catania",
+    "postcode": "95127",
+    "lat": 37.518663,
+    "lng": 15.100133
+  },
+  {
+    "id": "10.05513",
+    "name": "SALVI DOTT. BORIS",
+    "address": "Dolina 400",
+    "city": "San Dorligo della Valle-Dolina",
+    "postcode": "34018",
+    "lat": 45.614539,
+    "lng": 13.856684
+  },
+  {
+    "id": "10.05522",
+    "name": "AQUARIUS PET SHOP SAS DI BUCULEI ELENA ALINA",
+    "address": "Via Aldo Moro, snc - c/o Centro Comm.le Top 16",
+    "city": "Tarquinia",
+    "postcode": "01016",
+    "lat": 42.244639,
+    "lng": 11.752748
+  },
+  {
+    "id": "10.05529",
+    "name": "NEMO DI SALVO MANUELE",
+    "address": "Via Cristoforo Colombo, 6",
+    "city": "Scordia",
+    "postcode": "95048",
+    "lat": 37.29318,
+    "lng": 14.840158
+  },
+  {
+    "id": "10.05533",
+    "name": "BALDI PIANTE ORNAMENTALI DI BALI F.E F. SNC AGRICOLA",
+    "address": "Via Montale, 25",
+    "city": "Solarolo",
+    "postcode": "48027",
+    "lat": 44.361502,
+    "lng": 11.843767
+  },
+  {
+    "id": "10.05537",
+    "name": "TERRAVIVA DESIGN S.R.L.",
+    "address": "Via Fratelli Gruppi, 20",
+    "city": "Bologna",
+    "postcode": "40129",
+    "lat": 44.519758,
+    "lng": 11.341511
+  },
+  {
+    "id": "10.05538",
+    "name": "ZERO DUE E QUATTRO ZAMPE S.R.L.S.",
+    "address": "Via A. De Curtis, 20",
+    "city": "Mugnano di Napoli",
+    "postcode": "80018",
+    "lat": 40.905625,
+    "lng": 14.210863
+  },
+  {
+    "id": "10.05541",
+    "name": "ACQUARIOMANIA di Di Carmine Cinzia",
+    "address": "Via Savonarola, 3/a",
+    "city": "Castel di Lama",
+    "postcode": "63082",
+    "lat": 42.869198,
+    "lng": 13.709937
+  },
+  {
+    "id": "10.05549",
+    "name": "NATURE AQUARIUM DESIGN S.R.L.",
+    "address": "Via Rocco Cocchia, 12/C",
+    "city": "Salerno",
+    "postcode": "84131",
+    "lat": 40.664392,
+    "lng": 14.799446
+  },
+  {
+    "id": "10.05550",
+    "name": "LAGUNACQUARI DI GIOVANNI IMERI",
+    "address": "Via Luca Corsale, 9",
+    "city": "Varazze",
+    "postcode": "17019",
+    "lat": 44.35699,
+    "lng": 8.568781
+  },
+  {
+    "id": "10.05551",
+    "name": "TOM & JERRY DI SAPONE FRANCESCO",
+    "address": "Via Nazionale, 181",
+    "city": "Rocca di Capri Leone",
+    "postcode": "98070",
+    "lat": 38.109785,
+    "lng": 14.709418
+  },
+  {
+    "id": "10.05557",
+    "name": "L'ACQUARIO DI SOFIA DI SOFIA STEFANIA CARIANNI",
+    "address": "Viale Medaglie d'Oro, 20",
+    "city": "Modena",
+    "postcode": "41124",
+    "lat": 44.639297,
+    "lng": 10.929124
+  },
+  {
+    "id": "10.05558",
+    "name": "VITANIMAL SAS DI M. ROSTIROLLA",
+    "address": "Via Don Orione, 9",
+    "city": "Paese",
+    "postcode": "31038",
+    "lat": 45.676794,
+    "lng": 12.153277
+  },
+  {
+    "id": "10.05561",
+    "name": "PRA'ZOO SAS DI TRENTIN ALESSIO & C.",
+    "address": "Via Padova, 21/B",
+    "city": "Cornuda",
+    "postcode": "31041",
+    "lat": 45.815317,
+    "lng": 12.013115
+  },
+  {
+    "id": "10.05564",
+    "name": "FOREST FLOR DI LOCHIS EMILIO & C. SNC",
+    "address": "Via San Giuseppe, 5",
+    "city": "Foresto Sparso",
+    "postcode": "24060",
+    "lat": 45.682296,
+    "lng": 9.920357
+  },
+  {
+    "id": "10.05577",
+    "name": "ANIMAL PARK DI SIMONE CHIRIVI",
+    "address": "Via Bosco, Ang. Via Duse",
+    "city": "Veglie",
+    "postcode": "73010",
+    "lat": 40.332532,
+    "lng": 17.955109
+  },
+  {
+    "id": "10.05578",
+    "name": "ZOOMARKET DI NASSO GIUSEPPE",
+    "address": "Via Reale, 286",
+    "city": "Mezzano",
+    "postcode": "48123",
+    "lat": 44.463718,
+    "lng": 12.091669
+  },
+  {
+    "id": "10.05582",
+    "name": "PET FASHION STORE Srls",
+    "address": "Via Salvatore Rosa, 19",
+    "city": "Napoli",
+    "postcode": "80135",
+    "lat": 40.839566,
+    "lng": 14.25085
+  },
+  {
+    "id": "10.05584",
+    "name": "ZOOQUARK S.R.L.",
+    "address": "Via Leonardo da Vinci, 58",
+    "city": "Portici",
+    "postcode": "80055",
+    "lat": 40.817786,
+    "lng": 14.341269
+  },
+  {
+    "id": "10.05587",
+    "name": "FLORARICI S.S. Società Agricola",
+    "address": "Via Labirinto, 243",
+    "city": "Brescia",
+    "postcode": "25125",
+    "lat": 45.505101,
+    "lng": 10.177305
+  },
+  {
+    "id": "10.05594",
+    "name": "BARDIN SRL",
+    "address": "Via Selghere, 10",
+    "city": "Lancenigo di Villorba",
+    "postcode": "31020",
+    "lat": 45.717653,
+    "lng": 12.26386
+  },
+  {
+    "id": "10.05596",
+    "name": "QUA LA ZAMPA DI MARRE' ANDREA",
+    "address": "Via G. Buffa, 18r",
+    "city": "Genova - Voltri",
+    "postcode": "16158",
+    "lat": 44.429262,
+    "lng": 8.758225
+  },
+  {
+    "id": "10.05597",
+    "name": "CORAL MARIO",
+    "address": "Via Filippi, 49",
+    "city": "Roma",
+    "postcode": "00146",
+    "lat": 41.855473,
+    "lng": 12.474669
+  },
+  {
+    "id": "10.05600",
+    "name": "ENODRINK DI FERRERO ALBERTO & C. SNC",
+    "address": "Via Ciriè, 120",
+    "city": "San Carlo Canavese",
+    "postcode": "10070",
+    "lat": 45.248153,
+    "lng": 7.610162
+  },
+  {
+    "id": "10.05604",
+    "name": "MIS S.R.L. - ANIMAL FRIENDS",
+    "address": "Via Bugnano, 32",
+    "city": "Orta di Atella",
+    "postcode": "81030",
+    "lat": 40.974482,
+    "lng": 14.26737
+  },
+  {
+    "id": "10.05606",
+    "name": "EMPORIO S.R.L.S.",
+    "address": "Via Provinciale, 47/a c/o C.C. La Locomotiva",
+    "city": "Campo San Martino",
+    "postcode": "35010",
+    "lat": 45.548578,
+    "lng": 11.819334
+  },
+  {
+    "id": "10.05608",
+    "name": "EREDI DI MARTONI RENZO sas di Gianni Agostina & C.",
+    "address": "Via Garibaldi 14/B",
+    "city": "Fusignano",
+    "postcode": "48034",
+    "lat": 44.468024,
+    "lng": 11.9593
+  },
+  {
+    "id": "10.05609",
+    "name": "CORAL DREAM DI MARZANO PARIDE",
+    "address": "Via Eugenio Curiel 1",
+    "city": "Bastia Umbra",
+    "postcode": "06083",
+    "lat": 43.068365,
+    "lng": 12.543034
+  },
+  {
+    "id": "10.05616",
+    "name": "ZOOLANDIA DI DARIO CASTELLANO",
+    "address": "Via Leonida, 8/C",
+    "city": "Taranto",
+    "postcode": "74121",
+    "lat": 40.469224,
+    "lng": 17.252093
+  },
+  {
+    "id": "10.05619",
+    "name": "ACQUARISTORE di GIUSEPPE TARANTINO",
+    "address": "Via 21 Aprile, 71",
+    "city": "Monteroni di Lecce",
+    "postcode": "73047",
+    "lat": 40.325683,
+    "lng": 18.101088
+  },
+  {
+    "id": "10.05620",
+    "name": "CARDINI S.N.C. di Cardini Bruno e Cardini Samuele",
+    "address": "Via Bolognese, 28/30",
+    "city": "Castiglione dei Pepoli",
+    "postcode": "40035",
+    "lat": 44.143196,
+    "lng": 11.159429
+  },
+  {
+    "id": "10.05621",
+    "name": "HOBBY PET srl",
+    "address": "Via Strada Nuova, 15",
+    "city": "Santa Maria di Negrar",
+    "postcode": "37024",
+    "lat": 45.502749,
+    "lng": 10.935398
+  },
+  {
+    "id": "10.05622",
+    "name": "QUA LA ZAMPA DI GARCIA MARIA LUISA",
+    "address": "Via Massimiliano Erasi, 2",
+    "city": "Rimini",
+    "postcode": "47921",
+    "lat": 44.030394,
+    "lng": 12.608
+  },
+  {
+    "id": "10.05628",
+    "name": "DITTA CAPOMAGI MARIO & C. s.n.c.",
+    "address": "Via Amendola, 5",
+    "city": "Osimo",
+    "postcode": "60027",
+    "lat": 43.486189,
+    "lng": 13.481907
+  },
+  {
+    "id": "10.05629",
+    "name": "BADIALI PET FOOD DI BENAZZI STEFANO & C. s.a.s.",
+    "address": "Via Cittadini, 2",
+    "city": "Faenza",
+    "postcode": "48018",
+    "lat": 44.296445,
+    "lng": 11.868386
+  },
+  {
+    "id": "10.05634",
+    "name": "ANIMALI E DINTORNI DI TONINELLI FRANCESCA",
+    "address": "Via Seradello, 1",
+    "city": "Sarezzo",
+    "postcode": "25068",
+    "lat": 45.670858,
+    "lng": 10.186499
+  },
+  {
+    "id": "10.05635",
+    "name": "TROPICALIA S.N.C. DI ROBERTO CHESSA E GIUSY ANASTASIO",
+    "address": "Via Vittorio Emanuele II, 63/R",
+    "city": "Firenze",
+    "postcode": "50134",
+    "lat": 43.788613,
+    "lng": 11.257304
+  },
+  {
+    "id": "10.05636",
+    "name": "ACQUARIO TROPICALE-ZOO ESOTICO di eredi BORSARI M.di ZANOTTI",
+    "address": "Via Bonacini, 294",
+    "city": "Modena",
+    "postcode": "41121",
+    "lat": 44.646887,
+    "lng": 10.943385
+  },
+  {
+    "id": "10.05640",
+    "name": "CANI GATTI DI MATTEUCCI FABIANA",
+    "address": "Via XXIV Maggio, 15/17/19",
+    "city": "Figline e Incisa Valdarno",
+    "postcode": "50063",
+    "lat": 43.6291,
+    "lng": 11.4449
+  },
+  {
+    "id": "10.05644",
+    "name": "PET MARKET Società a responsabilità limitata a socio unico",
+    "address": "Via Firenze, 134",
+    "city": "Livorno",
+    "postcode": "57121",
+    "lat": 43.576115,
+    "lng": 10.338441
+  },
+  {
+    "id": "10.05646",
+    "name": "QU&L S.A.S di Levante Vincenzo & C.",
+    "address": "Via Tevere, 6",
+    "city": "Squinzano",
+    "postcode": "73018",
+    "lat": 40.431017,
+    "lng": 18.051954
+  },
+  {
+    "id": "10.05650",
+    "name": "PROVINI snc",
+    "address": "Via Mario Tacca, 65",
+    "city": "Nizza Monferrato",
+    "postcode": "14049",
+    "lat": 44.779195,
+    "lng": 8.368654
+  },
+  {
+    "id": "10.05656",
+    "name": "AMICI DI ZAMPA di CARNIELLO ROBERTA",
+    "address": "Via Pinerolo Susa 76",
+    "city": "Sangano",
+    "postcode": "10090",
+    "lat": 45.021845,
+    "lng": 7.463949
+  },
+  {
+    "id": "10.05657",
+    "name": "BILANCIONI DAVIDE",
+    "address": "Via Serrata, 36/38",
+    "city": "Morciano di Romagna",
+    "postcode": "47833",
+    "lat": 43.909848,
+    "lng": 12.642805
+  },
+  {
+    "id": "10.05659",
+    "name": "FRESH WATERS AQUARIUM DI MARCO CALCATERRA",
+    "address": "Viale Suzzani, 276",
+    "city": "Milano",
+    "postcode": "20162",
+    "lat": 45.526157,
+    "lng": 9.209435
+  },
+  {
+    "id": "10.05668",
+    "name": "DALLA BAU ALLA ZETA DI PALISI LAURA",
+    "address": "Via Carà, 182",
+    "city": "Bagheria",
+    "postcode": "90011",
+    "lat": 38.078081,
+    "lng": 13.50376
+  },
+  {
+    "id": "10.05675",
+    "name": "MINI MAX SRL",
+    "address": "Ex S.S. 131 km 10, 5",
+    "city": "Sestu",
+    "postcode": "09028",
+    "lat": 39.283122,
+    "lng": 9.073822
+  },
+  {
+    "id": "10.05678",
+    "name": "FISHFUN DI DETALMO LINARI",
+    "address": "Via I Maggio, 14",
+    "city": "Toscanella di Dozza",
+    "postcode": "40060",
+    "lat": 44.383306,
+    "lng": 11.631485
+  },
+  {
+    "id": "10.05680",
+    "name": "DPE SRL",
+    "address": "Via della Volta, 37",
+    "city": "Brescia",
+    "postcode": "25124",
+    "lat": 45.514541,
+    "lng": 10.226267
+  },
+  {
+    "id": "10.05685",
+    "name": "ANIMAL WORLD PET HOUSE DI MORENA CAPPELLO",
+    "address": "Via Contarini, 2",
+    "city": "Porto Viro",
+    "postcode": "45014",
+    "lat": 45.019115,
+    "lng": 12.225449
+  },
+  {
+    "id": "10.05686",
+    "name": "TOM E JERRY DI CIVELLO DAVIDE",
+    "address": "Via A. Giunta 2",
+    "city": "Pozzallo",
+    "postcode": "97016",
+    "lat": 36.724403,
+    "lng": 14.843381
+  },
+  {
+    "id": "10.05687",
+    "name": "CAMPANIA PET Srls",
+    "address": "Via G. Di Vittorio, Z.I. Nord",
+    "city": "Marcianise",
+    "postcode": "81025",
+    "lat": 41.01853,
+    "lng": 14.329959
+  },
+  {
+    "id": "10.05690",
+    "name": "GRUPPO CAUCCI SRL",
+    "address": "Largo Manzoni, 11",
+    "city": "Marino",
+    "postcode": "00047",
+    "lat": 41.77001,
+    "lng": 12.603471
+  },
+  {
+    "id": "10.05694",
+    "name": "TROPICALE S.A.S. DI LASAGNI ALESSANDRO E C.",
+    "address": "Via San Francesco, 33",
+    "city": "Sassuolo",
+    "postcode": "41049",
+    "lat": 44.542645,
+    "lng": 10.780658
+  },
+  {
+    "id": "10.05695",
+    "name": "AMICO PESCE srls",
+    "address": "Via Messina, 255N/O",
+    "city": "Catania",
+    "postcode": "95127",
+    "lat": 37.523753,
+    "lng": 15.109884
+  },
+  {
+    "id": "10.05698",
+    "name": "GUERRA ALESSANDRA",
+    "address": "Via Ariosto, 4",
+    "city": "Cadorago",
+    "postcode": "22071",
+    "lat": 45.72336,
+    "lng": 9.031545
+  },
+  {
+    "id": "10.05703",
+    "name": "NATURA VIVA DI SOTTORIVA MANUEL",
+    "address": "Piazza Cesare Battisti, 4",
+    "city": "Cavalese",
+    "postcode": "38033",
+    "lat": 46.291547,
+    "lng": 11.460012
+  },
+  {
+    "id": "10.05706",
+    "name": "RALF-REEF DI BELLUSCIO ROCCO",
+    "address": "Via Kennedy, 12",
+    "city": "Cassano Magnago",
+    "postcode": "21012",
+    "lat": 45.679434,
+    "lng": 8.830043
+  },
+  {
+    "id": "10.05707",
+    "name": "AQUARIUM DI MUSSO LASZLO",
+    "address": "Corso Torino 174",
+    "city": "Asti",
+    "postcode": "14100",
+    "lat": 44.902251,
+    "lng": 8.191078
+  },
+  {
+    "id": "10.05708",
+    "name": "BIRD PET di DANIELE GUIETTI",
+    "address": "Via dei Garofani, 34",
+    "city": "Grottaglie",
+    "postcode": "74023",
+    "lat": 40.533455,
+    "lng": 17.426241
+  },
+  {
+    "id": "10.05709",
+    "name": "CUCCIOLI DI AMBRA DI CORRADO MEREU",
+    "address": "Via Roma, 89",
+    "city": "Lanusei",
+    "postcode": "08045",
+    "lat": 39.877225,
+    "lng": 9.542494
+  },
+  {
+    "id": "10.05710",
+    "name": "CAVALCANTI s.r.l.",
+    "address": "Via Giuseppe Donati 111/113",
+    "city": "Roma",
+    "postcode": "00159",
+    "lat": 41.907325,
+    "lng": 12.549774
+  },
+  {
+    "id": "10.05711",
+    "name": "PET REA srl",
+    "address": "Via Pomigliano, snc - c/o C.C.le Aquile",
+    "city": "Sant'Anastasia",
+    "postcode": "80048",
+    "lat": 40.892167,
+    "lng": 14.393842
+  },
+  {
+    "id": "10.05712",
+    "name": "IO STO CON GLI ANIMALI SAS DI MARINO BASSAN & C.",
+    "address": "Via Terradura, 42",
+    "city": "Maserà di Padova",
+    "postcode": "35020",
+    "lat": 45.320372,
+    "lng": 11.856791
+  },
+  {
+    "id": "10.05714",
+    "name": "ZOOMARINE DI ORDEGNO FRANCESCO",
+    "address": "Via G. Rossini 3",
+    "city": "Casoria",
+    "postcode": "80026",
+    "lat": 40.920191,
+    "lng": 14.300785
+  },
+  {
+    "id": "10.05716",
+    "name": "AMICIBAU SNC",
+    "address": "Via Vegri, 6",
+    "city": "Guastalla",
+    "postcode": "42016",
+    "lat": 44.92261,
+    "lng": 10.672113
+  },
+  {
+    "id": "10.05718",
+    "name": "LA SIRENETTA DI COTTONE LUNA",
+    "address": "Viale Regina Margherita, 19",
+    "city": "Orbessano",
+    "postcode": "10043",
+    "lat": 45.007454,
+    "lng": 7.534201
+  },
+  {
+    "id": "10.05719",
+    "name": "TROPICAL POINT SRL",
+    "address": "Viale Japigia, 19",
+    "city": "Lecce",
+    "postcode": "73100",
+    "lat": 40.356173,
+    "lng": 18.184371
+  },
+  {
+    "id": "10.05720",
+    "name": "SHORELINE SOC. COOP.",
+    "address": "Località Padriciano 99",
+    "city": "Trieste",
+    "postcode": "34149",
+    "lat": 45.660183,
+    "lng": 13.841102
+  },
+  {
+    "id": "10.05722",
+    "name": "DI LIBERTO STEFANO",
+    "address": "Via Wrzi 42",
+    "city": "Catania",
+    "postcode": "95126",
+    "lat": 37.522201,
+    "lng": 15.107275
+  },
+  {
+    "id": "10.05723",
+    "name": "UCCELLERIA LOPEZ DI BRANDI MARIANNA",
+    "address": "Supportico Lopez, 33",
+    "city": "Napoli",
+    "postcode": "80137",
+    "lat": 40.856989,
+    "lng": 14.255559
+  },
+  {
+    "id": "10.05724",
+    "name": "LA BOTTEGA DI NICK di VAUDAGNA NICOLA",
+    "address": "Discesa Bellavista 3",
+    "city": "Cuneo",
+    "postcode": "12100",
+    "lat": 44.393507,
+    "lng": 7.546604
+  },
+  {
+    "id": "10.05726",
+    "name": "OASI TROPICALE DI MARCONE MASSIMO",
+    "address": "Via S. Giuseppe Cottolengo, 41",
+    "city": "Biella",
+    "postcode": "13900",
+    "lat": 45.55239,
+    "lng": 8.065047
+  },
+  {
+    "id": "10.05727",
+    "name": "KORALLENRIFF DI MARINA MATIC",
+    "address": "Via Filippo Corridoni, 29",
+    "city": "Medicina",
+    "postcode": "40059",
+    "lat": 44.477754,
+    "lng": 11.640887
+  },
+  {
+    "id": "10.05728",
+    "name": "I'QUADRELLI di Quartani Giulio",
+    "address": "Piazzale del Mercato, 13",
+    "city": "Borgo San Lorenzo",
+    "postcode": "50032",
+    "lat": 43.952633,
+    "lng": 11.387236
+  },
+  {
+    "id": "10.05730",
+    "name": "ACQUARIOSHOP SRL",
+    "address": "Via Corriva, 14",
+    "city": "Vedelago",
+    "postcode": "31050",
+    "lat": 45.664485,
+    "lng": 12.021061
+  },
+  {
+    "id": "10.05731",
+    "name": "AZIENDA AGRICOLA NATURAVIVA DI STRADI DANIELA",
+    "address": "Via Due Ponti 17",
+    "city": "Bassano del Grappa",
+    "postcode": "36061",
+    "lat": 45.740474,
+    "lng": 11.709245
+  },
+  {
+    "id": "10.05732",
+    "name": "HAPPY PETS DI MORI SILVIA",
+    "address": "Via Sante Conti, 7/N c/o C.C. \"le Terrazze\"",
+    "city": "Montecchio Emilia",
+    "postcode": "42027",
+    "lat": 44.698797,
+    "lng": 10.443174
+  },
+  {
+    "id": "10.05734",
+    "name": "EMMECI SERVICE SRLS",
+    "address": "Via Carlo Rosini, 10",
+    "city": "Pozzuoli",
+    "postcode": "80078",
+    "lat": 40.823294,
+    "lng": 14.125169
+  },
+  {
+    "id": "10.05735",
+    "name": "EUROSPAR VALSAMOGGIA - BAMAR SRL",
+    "address": "Via Emilia, 71 Loc. Crespellano",
+    "city": "Valsamoggia",
+    "postcode": "40053",
+    "lat": 44.565635,
+    "lng": 11.135107
+  },
+  {
+    "id": "10.05736",
+    "name": "VM PET SHOP S.r.l.s.",
+    "address": "Via Brescia, 2",
+    "city": "Acerra",
+    "postcode": "80011",
+    "lat": 40.935008,
+    "lng": 14.371146
+  },
+  {
+    "id": "10.05737",
+    "name": "PIANETA BLU DI LA VOLPE MARCO",
+    "address": "Via di Scandicci, 79",
+    "city": "Scandicci",
+    "postcode": "50018",
+    "lat": 43.758289,
+    "lng": 11.20072
+  },
+  {
+    "id": "10.05740",
+    "name": "MAISON FOLLE DI VERONICA LA FERLA",
+    "address": "Corso Vittorio Emanuele 333",
+    "city": "Comiso",
+    "postcode": "97013",
+    "lat": 36.943985,
+    "lng": 14.603604
+  },
+  {
+    "id": "10.05742",
+    "name": "REEF FISH s.r.l.s",
+    "address": "Via Manzoni, 11",
+    "city": "Gorla Maggiore",
+    "postcode": "21050",
+    "lat": 45.666149,
+    "lng": 8.895552
+  },
+  {
+    "id": "10.05744",
+    "name": "SOC.AGR. MANFRON L'EVOLUZIONE DEL FIORE DI ROSO G. e F. SS",
+    "address": "Via Molin Maso, 10",
+    "city": "Valli del Pasubio",
+    "postcode": "36030",
+    "lat": 45.760721,
+    "lng": 11.233528
+  },
+  {
+    "id": "99.00065",
+    "name": "L'ORA DEGLI ANIMALI SRL",
+    "address": "Via Filippo Turati, 104",
+    "city": "Bologna",
+    "postcode": "40134",
+    "lat": 44.490284,
+    "lng": 11.321305
+  },
+  {
+    "id": "99.00072",
+    "name": "OCEANO 2 DI MINI STEFANIA",
+    "address": "Via Cavour, 80",
+    "city": "Sesto Calende",
+    "postcode": "21018",
+    "lat": 45.725415,
+    "lng": 8.638439
+  },
+  {
+    "id": "99.00080",
+    "name": "ROSETTI S.R.L.",
+    "address": "Via Tito Maccio Plauto, 636 - ang. Via Veneto 50",
+    "city": "Cesena",
+    "postcode": "47521",
+    "lat": 44.139577,
+    "lng": 12.25868
+  },
+  {
+    "id": "99.00134",
+    "name": "ZOO GARDEN 2",
+    "address": "Via Erasi, 2/4",
+    "city": "Rimini",
+    "postcode": "47900",
+    "lat": 44.030394,
+    "lng": 12.608
+  },
+  {
+    "id": "99.00165",
+    "name": "L'ORA DEGLI ANIMALI SRL",
+    "address": "Viale Berti Pichat, 1/H",
+    "city": "Bologna",
+    "postcode": "40127",
+    "lat": 44.501663,
+    "lng": 11.353684
+  },
+  {
+    "id": "99.00265",
+    "name": "L'ORA DEGLI ANIMALI SRL",
+    "address": "Via Montanara, 51/B",
+    "city": "Imola",
+    "postcode": "40026",
+    "lat": 44.340155,
+    "lng": 11.684853
+  },
+  {
+    "id": "99.00321",
+    "name": "INTERPET MARKET \"IL CUCCIOLO\"",
+    "address": "Viale Castracani, 295",
+    "city": "Lucca",
+    "postcode": "55100",
+    "lat": 43.848381,
+    "lng": 10.523839
+  },
+  {
+    "id": "99.00322",
+    "name": "ARCA DI NOE'",
+    "address": "Via Pucci, 88",
+    "city": "Viareggio",
+    "postcode": "55049",
+    "lat": 43.8711,
+    "lng": 10.250863
+  },
+  {
+    "id": "99.00323",
+    "name": "IPERZOO",
+    "address": "Via Empolese, 103",
+    "city": "Pieve a Nievole",
+    "postcode": "51018",
+    "lat": 43.873326,
+    "lng": 10.80567
+  },
+  {
+    "id": "99.00324",
+    "name": "IMSTORES",
+    "address": "Via Lippi Francesconi, 556",
+    "city": "Lucca",
+    "postcode": "55100",
+    "lat": 43.84293,
+    "lng": 10.532385
+  },
+  {
+    "id": "99.00395",
+    "name": "MOBY DICK - ANAGNINA",
+    "address": "Via Torre di Mezzavia - c/o C.C. Anagnina",
+    "city": "Roma",
+    "postcode": "00173",
+    "lat": 41.838398,
+    "lng": 12.595481
+  },
+  {
+    "id": "99.00527",
+    "name": "TUTTO ZOO MAGASIN DI CAMILLINI V. E L. SNC",
+    "address": "Via Oslo, 11",
+    "city": "Savignano sul Rubicone",
+    "postcode": "47039",
+    "lat": 44.152581,
+    "lng": 12.428119
+  },
+  {
+    "id": "99.00545",
+    "name": "LAGUNA BLU DI TIBERI DANIELE",
+    "address": "Via Murri, 20/B",
+    "city": "Castelfidardo",
+    "postcode": "60022",
+    "lat": 43.471449,
+    "lng": 13.566836
+  },
+  {
+    "id": "99.00716",
+    "name": "CENTER ZOO LARIANO",
+    "address": "Via Statale Briantea, 26",
+    "city": "Anzano del Parco",
+    "postcode": "22040",
+    "lat": 45.762795,
+    "lng": 9.203834
+  },
+  {
+    "id": "99.00761",
+    "name": "PASSIONE ACQUARIO DI ENRICO BORRIELLO",
+    "address": "Via E. De Nicola, 3/a",
+    "city": "Torre del Greco",
+    "postcode": "80059",
+    "lat": 40.799162,
+    "lng": 14.37881
+  },
+  {
+    "id": "99.00978",
+    "name": "SWEETLIFE DI LUSOLI A. & C. Snc",
+    "address": "Via Radici Sud, 45/a",
+    "city": "Castellarano",
+    "postcode": "42014",
+    "lat": 44.505901,
+    "lng": 10.726121
+  },
+  {
+    "id": "99.01139",
+    "name": "ZOOPLANET DI LACCHIARELLA C/O ZOLI TATIANA",
+    "address": "Via Falcone, 7",
+    "city": "Lacchiarella",
+    "postcode": "20084",
+    "lat": 45.321176,
+    "lng": 9.137374
+  },
+  {
+    "id": "99.01140",
+    "name": "ZOOPLANET C.COMM.LE TERRAZZE",
+    "address": "Piazza Odoardo Borrani, 7",
+    "city": "Orbetello Scalo",
+    "postcode": "58015",
+    "lat": 42.448269,
+    "lng": 11.24653
+  },
+  {
+    "id": "99.01518",
+    "name": "FLOVER Srl CA' DI DAVID",
+    "address": "Strada Rodigina, 94/B",
+    "city": "Cà di David",
+    "postcode": "37135",
+    "lat": 45.395914,
+    "lng": 11.007013
+  },
+  {
+    "id": "99.01545",
+    "name": "LAGUNA BLU DI TIBERI DANIELE",
+    "address": "Via Angelita, 9",
+    "city": "Recanati",
+    "postcode": "62019",
+    "lat": 43.396802,
+    "lng": 13.555925
+  },
+  {
+    "id": "99.01611",
+    "name": "VILLAGGIO NATURA SRL",
+    "address": "Via Acquacalda, 39",
+    "city": "Lugo",
+    "postcode": "48022",
+    "lat": 44.420173,
+    "lng": 11.916155
+  },
+  {
+    "id": "99.01612",
+    "name": "VILLAGGIO NATURA SRL",
+    "address": "Via Faentina, 125/5",
+    "city": "Russi",
+    "postcode": "48026",
+    "lat": 44.383455,
+    "lng": 12.037539
+  },
+  {
+    "id": "99.01613",
+    "name": "VILLAGGIO NATURA SRL - ARGENTA",
+    "address": "Via Celletta, 41",
+    "city": "Argenta",
+    "postcode": "44011",
+    "lat": 44.610121,
+    "lng": 11.838519
+  },
+  {
+    "id": "99.01614",
+    "name": "VILLAGGIO NATURA SRL - FERRARA",
+    "address": "Via Modena, 267",
+    "city": "Ferrara",
+    "postcode": "44122",
+    "lat": 44.847593,
+    "lng": 11.593509
+  },
+  {
+    "id": "99.01615",
+    "name": "VILLAGGIO NATURA SRL - MADONNA DELL'ALBERO",
+    "address": "Via Cella 84/86",
+    "city": "Madonna dell'Albero",
+    "postcode": "48124",
+    "lat": 44.380731,
+    "lng": 12.201634
+  },
+  {
+    "id": "99.01694",
+    "name": "AQUARIUM SYSTEM SNC",
+    "address": "Via Carducci, 147",
+    "city": "Massa",
+    "postcode": "54100",
+    "lat": 44.030216,
+    "lng": 10.128559
+  },
+  {
+    "id": "99.01801",
+    "name": "AGRIPO' DI MAFFEZZOLI MATTEO",
+    "address": "Via Mentana, 4/a",
+    "city": "Casalmaggiore",
+    "postcode": "26041",
+    "lat": 44.984724,
+    "lng": 10.414193
+  },
+  {
+    "id": "99.01878",
+    "name": "D.M.O. ISOLA DEI TESORI TRENTO 2",
+    "address": "Via Giovanni Battista Trener, 16",
+    "city": "Trento",
+    "postcode": "38121",
+    "lat": 46.093961,
+    "lng": 11.115202
+  },
+  {
+    "id": "99.01880",
+    "name": "D.M.O. ISOLA DEI TESORI PONTE N.ALPI",
+    "address": "Via Cima I Prà, 1/B",
+    "city": "Ponte Nelle Alpi",
+    "postcode": "32014",
+    "lat": 46.190105,
+    "lng": 12.286989
+  },
+  {
+    "id": "99.01883",
+    "name": "D.M.O. ISOLA DEI TESORI PRATO",
+    "address": "Via F. Ferrucci, 195/B",
+    "city": "Prato",
+    "postcode": "59100",
+    "lat": 43.870086,
+    "lng": 11.109145
+  },
+  {
+    "id": "99.01884",
+    "name": "D.M.O. ISOLA DEI TESORI TRIESTE",
+    "address": "Piazza Ospitale, 3/D",
+    "city": "Trieste",
+    "postcode": "34129",
+    "lat": 45.649391,
+    "lng": 13.780345
+  },
+  {
+    "id": "99.01885",
+    "name": "D.M.O. ISOLA DEI TESORI SPINEA (VE)",
+    "address": "Via della Costituzione, 119",
+    "city": "Spinea",
+    "postcode": "30038",
+    "lat": 45.503049,
+    "lng": 12.144171
+  },
+  {
+    "id": "99.01886",
+    "name": "D.M.O. ISOLA DEI TESORI SPILIMBERGO (PN)",
+    "address": "Via Ponte Roitero, 1",
+    "city": "Spilimbergo",
+    "postcode": "33097",
+    "lat": 46.103462,
+    "lng": 12.902695
+  },
+  {
+    "id": "99.01888",
+    "name": "D.M.O. ISOLA DEI TESORI ROVIGO",
+    "address": "Viale Porta Po, 90/H",
+    "city": "Rovigo",
+    "postcode": "45100",
+    "lat": 45.056169,
+    "lng": 11.790165
+  },
+  {
+    "id": "99.01889",
+    "name": "D.M.O. ISOLA DEI TESORI TAVAGNACCO",
+    "address": "Via Nazionale, 11",
+    "city": "Tavagnacco",
+    "postcode": "33010",
+    "lat": 46.103667,
+    "lng": 13.227837
+  },
+  {
+    "id": "99.01891",
+    "name": "D.M.O. ISOLA DEI TESORI VICENZA",
+    "address": "Via Lanza, 24/26",
+    "city": "Vicenza",
+    "postcode": "36100",
+    "lat": 45.546835,
+    "lng": 11.512791
+  },
+  {
+    "id": "99.01894",
+    "name": "D.M.O. ISOLA DEI TESORI TOLMEZZO (UD)",
+    "address": "Via Forame, 5",
+    "city": "Tolmezzo",
+    "postcode": "33028",
+    "lat": 46.404219,
+    "lng": 13.018209
+  },
+  {
+    "id": "99.01895",
+    "name": "D.M.O. ISOLA DEI TESORI FABRIANO",
+    "address": "Via Buozzi, 34",
+    "city": "Fabriano",
+    "postcode": "60044",
+    "lat": 43.349427,
+    "lng": 12.92002
+  },
+  {
+    "id": "99.01897",
+    "name": "D.M.O. ISOLA DEI TESORI SENIGALLIA",
+    "address": "Via R. Sanzio, 349",
+    "city": "Senigallia",
+    "postcode": "60019",
+    "lat": 43.718778,
+    "lng": 13.217507
+  },
+  {
+    "id": "99.01899",
+    "name": "D.M.O. ISOLA DEI TESORI PESARO",
+    "address": "Via Yuri Gagarin, 214",
+    "city": "Pesaro",
+    "postcode": "61122",
+    "lat": 43.90563,
+    "lng": 12.889316
+  },
+  {
+    "id": "99.01900",
+    "name": "D.M.O. ISOLA DEI TESORI BOLZANO 2",
+    "address": "Via Maso della Pieve, 64-66-68",
+    "city": "Bolzano",
+    "postcode": "39100",
+    "lat": 46.467908,
+    "lng": 11.334362
+  },
+  {
+    "id": "99.01901",
+    "name": "D.M.O. ISOLA DEI TESORI BRESSANONE 2",
+    "address": "Via Vittorio Veneto, 27/B",
+    "city": "Bressanone",
+    "postcode": "39042",
+    "lat": 46.710099,
+    "lng": 11.652154
+  },
+  {
+    "id": "99.01902",
+    "name": "D.M.O. ISOLA DEI TESORI IMOLA 3",
+    "address": "Via Fanin, 13",
+    "city": "Imola",
+    "postcode": "40026",
+    "lat": 44.367271,
+    "lng": 11.708688
+  },
+  {
+    "id": "99.01903",
+    "name": "D.M.O. ISOLA DEI TESORI BRUNICO 2",
+    "address": "Via Dante Alighieri, 10/C",
+    "city": "Brunico",
+    "postcode": "39031",
+    "lat": 46.797384,
+    "lng": 11.937298
+  },
+  {
+    "id": "99.01904",
+    "name": "D.M.O. ISOLA DEI TESORI FOLIGNO 2",
+    "address": "Viale Roma, 82/D",
+    "city": "Sant'Eraclio",
+    "postcode": "06034",
+    "lat": 42.947455,
+    "lng": 12.711176
+  },
+  {
+    "id": "99.01906",
+    "name": "D.M.O. ISOLA DEI TESORI S.GIOVANNI IN PERSICETO",
+    "address": "Via Crevalcore, 28",
+    "city": "San Giovanni in Persiceto",
+    "postcode": "40017",
+    "lat": 44.643723,
+    "lng": 11.184644
+  },
+  {
+    "id": "99.01907",
+    "name": "D.M.O. ISOLA DEI TESORI UDINE",
+    "address": "Viale Palmanova, 73/S",
+    "city": "Udine",
+    "postcode": "33100",
+    "lat": 46.053379,
+    "lng": 13.245694
+  },
+  {
+    "id": "99.01908",
+    "name": "D.M.O. ISOLA DEI TESORI PADOVA 2",
+    "address": "Via Bonaventura da Peraga, 3",
+    "city": "Padova",
+    "postcode": "35129",
+    "lat": 45.41007,
+    "lng": 11.904521
+  },
+  {
+    "id": "99.01909",
+    "name": "D.M.O. ISOLA DEI TESORI TORINO 3",
+    "address": "Via Pietro Cossa, 25",
+    "city": "Torino",
+    "postcode": "10146",
+    "lat": 45.09694,
+    "lng": 7.633207
+  },
+  {
+    "id": "99.01910",
+    "name": "D.M.O. ISOLA DEI TESORI PIANIGA-VE",
+    "address": "Via Po, 5",
+    "city": "Pianiga",
+    "postcode": "30030",
+    "lat": 45.4556,
+    "lng": 12.030045
+  },
+  {
+    "id": "99.01911",
+    "name": "D.M.O. ISOLA DEI TESORI PERUGIA",
+    "address": "Via Madonna Alta, 144",
+    "city": "Perugia",
+    "postcode": "06128",
+    "lat": 43.099199,
+    "lng": 12.365006
+  },
+  {
+    "id": "99.01912",
+    "name": "D.M.O. ISOLA DEI TESORI MONTEMURLO",
+    "address": "Via Giuseppe di Vittorio, 2",
+    "city": "Montemurlo",
+    "postcode": "59013",
+    "lat": 43.9122,
+    "lng": 11.060568
+  },
+  {
+    "id": "99.01913",
+    "name": "D.M.O. ISOLA DEI TESORI BIG FIRENZE",
+    "address": "Via Francesco Baracca, 1/I-L",
+    "city": "Firenze",
+    "postcode": "50127",
+    "lat": 43.791855,
+    "lng": 11.216463
+  },
+  {
+    "id": "99.01914",
+    "name": "D.M.O. ISOLA DEI TESORI TERNI",
+    "address": "Strada di Cardeto, 63 - Viale Bramante",
+    "city": "Terni",
+    "postcode": "05100",
+    "lat": 42.570669,
+    "lng": 12.638784
+  },
+  {
+    "id": "99.01915",
+    "name": "D.M.O. ISOLA DEI TESORI BIG FERRARA",
+    "address": "Via Padova, 187/D",
+    "city": "Ferrara",
+    "postcode": "44122",
+    "lat": 44.873345,
+    "lng": 11.601352
+  },
+  {
+    "id": "99.01916",
+    "name": "D.M.O. ISOLA DEI TESORI ROVERETO 2",
+    "address": "Via del Garda, 44",
+    "city": "Rovereto",
+    "postcode": "38068",
+    "lat": 45.867554,
+    "lng": 11.012988
+  },
+  {
+    "id": "99.01918",
+    "name": "D.M.O. ISOLA DEI TESORI MERANO 2",
+    "address": "Via Goethe 41/B c/o C.C. Laurin-Center",
+    "city": "Merano",
+    "postcode": "39012",
+    "lat": 46.676065,
+    "lng": 11.149881
+  },
+  {
+    "id": "99.01919",
+    "name": "D.M.O. ISOLA DEI TESORI SIENA",
+    "address": "Via Guccio di Mannaia, 13",
+    "city": "Siena",
+    "postcode": "53100",
+    "lat": 43.323044,
+    "lng": 11.346238
+  },
+  {
+    "id": "99.01920",
+    "name": "D.M.O. ISOLA DEI TESORI BORGO A BUGGIANO",
+    "address": "Via Pietro Linari 33",
+    "city": "Borgo a Buggiano",
+    "postcode": "51011",
+    "lat": 43.877846,
+    "lng": 10.738445
+  },
+  {
+    "id": "99.01922",
+    "name": "D.M.O. ISOLA DEI TESORI RIVA DEL GARDA",
+    "address": "Via S. Nazzaro, 2 - Loc. San Nazzaro",
+    "city": "Riva del Garda",
+    "postcode": "38066",
+    "lat": 45.896493,
+    "lng": 10.8519
+  },
+  {
+    "id": "99.01923",
+    "name": "D.M.O. ISOLA DEI TESORI CORCIANO",
+    "address": "Via Aldo Capitini, 8 - c/o Quasar Village",
+    "city": "Corciano",
+    "postcode": "06073",
+    "lat": 43.099278,
+    "lng": 12.30997
+  },
+  {
+    "id": "99.01924",
+    "name": "D.M.O. ISOLA DEI TESORI S.MARTINO SICCOMARIO",
+    "address": "Via Turati, snc",
+    "city": "San Martino Siccomario",
+    "postcode": "27028",
+    "lat": 45.158846,
+    "lng": 9.12978
+  },
+  {
+    "id": "99.01925",
+    "name": "D.M.O. ISOLA DEI TESORI FORLI'",
+    "address": "Via Baldassari snc",
+    "city": "Forlì",
+    "postcode": "47121",
+    "lat": 44.232491,
+    "lng": 12.015994
+  },
+  {
+    "id": "99.01926",
+    "name": "D.M.O. ISOLA DEI TESORI CAPENA-ROMA",
+    "address": "Via Tiberina, 34 - km.16.2",
+    "city": "Capena",
+    "postcode": "00060",
+    "lat": 42.115189,
+    "lng": 12.587002
+  },
+  {
+    "id": "99.01927",
+    "name": "D.M.O. ISOLA DEI TESORI TORTONA",
+    "address": "Via Postumia, 34",
+    "city": "Tortona",
+    "postcode": "15057",
+    "lat": 44.876992,
+    "lng": 8.853972
+  },
+  {
+    "id": "99.01928",
+    "name": "D.M.O. ISOLA DEI TESORI MESTRE",
+    "address": "Via Torino, 106",
+    "city": "Mestre",
+    "postcode": "30171",
+    "lat": 45.480831,
+    "lng": 12.248987
+  },
+  {
+    "id": "99.01929",
+    "name": "D.M.O. ISOLA DEI TESORI PISTOIA",
+    "address": "Viale Adua, 32",
+    "city": "Pistoia",
+    "postcode": "51100",
+    "lat": 43.935187,
+    "lng": 10.900541
+  },
+  {
+    "id": "99.01930",
+    "name": "D.M.O. ISOLA DEI TESORI CECINA 2",
+    "address": "Via Raffaello Sanzio, 56 c/o C.C. Vallescaia",
+    "city": "Cecina",
+    "postcode": "57023",
+    "lat": 43.297371,
+    "lng": 10.522721
+  },
+  {
+    "id": "99.01931",
+    "name": "D.M.O. ISOLA DEI TESORI ROZZANO",
+    "address": "Via Boccaccio Ang. Via Grandi",
+    "city": "Rozzano",
+    "postcode": "20089",
+    "lat": 45.380115,
+    "lng": 9.170074
+  },
+  {
+    "id": "99.01932",
+    "name": "D.M.O. ISOLA DEI TESORI RAVENNA",
+    "address": "Via Romea Sud, 120",
+    "city": "Ravenna",
+    "postcode": "48124",
+    "lat": 44.395498,
+    "lng": 12.216303
+  },
+  {
+    "id": "99.01934",
+    "name": "D.M.O. ISOLA DEI TESORI LAINATE",
+    "address": "Via Ex Prove Pirelli",
+    "city": "Lainate",
+    "postcode": "20020",
+    "lat": 45.562605,
+    "lng": 9.029214
+  },
+  {
+    "id": "99.01935",
+    "name": "D.M.O. ISOLA DEI TESORI MODENA",
+    "address": "Via Pietro Giardini, 37/41",
+    "city": "Modena",
+    "postcode": "41124",
+    "lat": 44.64241,
+    "lng": 10.918005
+  },
+  {
+    "id": "99.01936",
+    "name": "D.M.O. ISOLA DEI TESORI CURNO",
+    "address": "Via Bergamo, 5",
+    "city": "Curno",
+    "postcode": "24035",
+    "lat": 45.691237,
+    "lng": 9.625822
+  },
+  {
+    "id": "99.01937",
+    "name": "D.M.O. ISOLA DEI TESORI ROVATO",
+    "address": "Via XXV Aprile, 129",
+    "city": "Rovato",
+    "postcode": "25038",
+    "lat": 45.560779,
+    "lng": 10.004404
+  },
+  {
+    "id": "99.01938",
+    "name": "D.M.O. ISOLA DEI TESORI MANTOVA 2",
+    "address": "Via Cremona, 36",
+    "city": "Mantova",
+    "postcode": "46100",
+    "lat": 45.154533,
+    "lng": 10.765418
+  },
+  {
+    "id": "99.01939",
+    "name": "D.M.O. ISOLA DEI TESORI CALENZANO",
+    "address": "Via Vittorio Emanuele, 14",
+    "city": "Calenzano",
+    "postcode": "50041",
+    "lat": 43.848579,
+    "lng": 11.171458
+  },
+  {
+    "id": "99.01940",
+    "name": "D.M.O. ISOLA DEI TESORI SOLARO",
+    "address": "Via Varese, 175/L",
+    "city": "Solaro",
+    "postcode": "20020",
+    "lat": 45.617431,
+    "lng": 9.065715
+  },
+  {
+    "id": "99.01941",
+    "name": "D.M.O. ISOLA DEI TESORI PORDENONE 3",
+    "address": "Viale Venezia, 111",
+    "city": "Pordenone",
+    "postcode": "33170",
+    "lat": 45.974935,
+    "lng": 12.660335
+  },
+  {
+    "id": "99.01942",
+    "name": "D.M.O. ISOLA DEI TESORI PIACENZA 3",
+    "address": "Corso Europa, 60",
+    "city": "Piacenza",
+    "postcode": "29122",
+    "lat": 45.040513,
+    "lng": 9.700483
+  },
+  {
+    "id": "99.01943",
+    "name": "D.M.O. ISOLA DEI TESORI CARPI LAMA",
+    "address": "Via Lama di Quartirolo Interna, 24",
+    "city": "Carpi",
+    "postcode": "41012",
+    "lat": 44.768637,
+    "lng": 10.883585
+  },
+  {
+    "id": "99.01944",
+    "name": "D.M.O. ISOLA DEI TESORI ANCONA",
+    "address": "Via di Pontelungo, 159/B",
+    "city": "Ancona",
+    "postcode": "60131",
+    "lat": 43.590002,
+    "lng": 13.493551
+  },
+  {
+    "id": "99.01945",
+    "name": "D.M.O. ISOLA DEI TESORI BUCCINASCO",
+    "address": "Via Lomellina, 16",
+    "city": "Buccinasco",
+    "postcode": "20090",
+    "lat": 45.415869,
+    "lng": 9.122715
+  },
+  {
+    "id": "99.01946",
+    "name": "D.M.O. ISOLA DEI TESORI VITERBO",
+    "address": "Piazzale Africa, 5/6",
+    "city": "Viterbo",
+    "postcode": "01100",
+    "lat": 42.410984,
+    "lng": 12.109434
+  },
+  {
+    "id": "99.01947",
+    "name": "D.M.O. ISOLA DEI TESORI SERIATE (BG)",
+    "address": "Via Nazionale, 89/a",
+    "city": "Seriate",
+    "postcode": "24068",
+    "lat": 45.685268,
+    "lng": 9.730358
+  },
+  {
+    "id": "99.01948",
+    "name": "D.M.O. ISOLA DEI TESORI MILANO",
+    "address": "Viale Vincenzo Lancetti, 17",
+    "city": "Milano",
+    "postcode": "20158",
+    "lat": 45.495348,
+    "lng": 9.179416
+  },
+  {
+    "id": "99.01949",
+    "name": "D.M.O. ISOLA DEI TESORI PORTOGRUARO",
+    "address": "Viale Venezia, 29",
+    "city": "Portogruaro",
+    "postcode": "30026",
+    "lat": 45.769617,
+    "lng": 12.836571
+  },
+  {
+    "id": "99.01950",
+    "name": "D.M.O. ISOLA DEI TESORI S.GIULIANO MILANESE",
+    "address": "Via L. Tolstoj, 63",
+    "city": "San Giuliano Milanese",
+    "postcode": "20098",
+    "lat": 45.381799,
+    "lng": 9.303004
+  },
+  {
+    "id": "99.01952",
+    "name": "D.M.O. ISOLA DEI TESORI S.VITTORE OLONA",
+    "address": "Piazza Fratelli Mocchetti, 7 c/o La Carbonaia",
+    "city": "San Vittore Olona",
+    "postcode": "20028",
+    "lat": 45.587604,
+    "lng": 8.943824
+  },
+  {
+    "id": "99.01953",
+    "name": "D.M.O. ISOLA DEI TESORI BUSTO ARSIZIO-VA",
+    "address": "Corso Sempione, 194",
+    "city": "Busto Arsizio",
+    "postcode": "21052",
+    "lat": 45.634303,
+    "lng": 8.833098
+  },
+  {
+    "id": "99.01954",
+    "name": "D.M.O. ISOLA DEI TESORI L'AQUILA",
+    "address": "Via Carlo Confalonieri, 1-Parco C.le S. Sisto",
+    "city": "L'Aquila",
+    "postcode": "67100",
+    "lat": 42.364105,
+    "lng": 13.388635
+  },
+  {
+    "id": "99.01955",
+    "name": "D.M.O. ISOLA DEI TESORI NOVARA",
+    "address": "Via XXIII Marzo 1849, 360",
+    "city": "Novara",
+    "postcode": "28100",
+    "lat": 45.439369,
+    "lng": 8.625209
+  },
+  {
+    "id": "99.01956",
+    "name": "D.M.O. ISOLA DEI TESORI MONTECASSIANO - MC",
+    "address": "Via Giuseppe Mainini-Loc. Piane di Potenza",
+    "city": "Montecassiano",
+    "postcode": "62010",
+    "lat": 43.33938,
+    "lng": 13.437241
+  },
+  {
+    "id": "99.01957",
+    "name": "D.M.O. ISOLA DEI TESORI CERIALE - SV",
+    "address": "Via Aurelia, 280/a",
+    "city": "Ceriale",
+    "postcode": "17023",
+    "lat": 44.09908,
+    "lng": 8.234137
+  },
+  {
+    "id": "99.01958",
+    "name": "D.M.O. ISOLA DEI TESORI VIGNOLA",
+    "address": "Via Per Spilamberto, 1079",
+    "city": "Vignola",
+    "postcode": "41058",
+    "lat": 44.495602,
+    "lng": 11.018554
+  },
+  {
+    "id": "99.01959",
+    "name": "D.M.O. ISOLA DEI TESORI GUIDONIA",
+    "address": "Via Lago dei Tartari, 2",
+    "city": "Guidonia Montecelio",
+    "postcode": "00012",
+    "lat": 41.959232,
+    "lng": 12.704918
+  },
+  {
+    "id": "99.01960",
+    "name": "D.M.O. ISOLA DEI TESORI TORINO",
+    "address": "Via Vincenzo Lancia 8",
+    "city": "Torino",
+    "postcode": "10141",
+    "lat": 45.060982,
+    "lng": 7.643876
+  },
+  {
+    "id": "99.01961",
+    "name": "D.M.O. ISOLA DEI TESORI RUBANO",
+    "address": "Via della Provvidenza, 212 - Sarmeola",
+    "city": "Rubano",
+    "postcode": "35030",
+    "lat": 45.421451,
+    "lng": 11.808285
+  },
+  {
+    "id": "99.01962",
+    "name": "D.M.O. ISOLA DEI TESORI VERONA",
+    "address": "Via Unità d'Italia, 382",
+    "city": "Verona",
+    "postcode": "37132",
+    "lat": 45.429442,
+    "lng": 11.061088
+  },
+  {
+    "id": "99.01963",
+    "name": "JOE ZAMPETTI SRL - CERIGNOLA",
+    "address": "Corso Scuola Agraria, snc",
+    "city": "Cerignola",
+    "postcode": "71042",
+    "lat": 41.262266,
+    "lng": 15.917395
+  },
+  {
+    "id": "99.01964",
+    "name": "JOE ZAMPETTI SRL - LECCE",
+    "address": "Viale Marche, 22",
+    "city": "Lecce",
+    "postcode": "73100",
+    "lat": 40.343238,
+    "lng": 18.173102
+  },
+  {
+    "id": "99.01965",
+    "name": "D.M.O. ISOLA DEI TESORI BORGARO TORINESE",
+    "address": "Via Garibaldi, 18E",
+    "city": "Borgaro Torinese",
+    "postcode": "10071",
+    "lat": 45.148282,
+    "lng": 7.658038
+  },
+  {
+    "id": "99.01966",
+    "name": "JOE ZAMPETTI SRL - TARANTO",
+    "address": "Viale Liguria, 95C",
+    "city": "Taranto",
+    "postcode": "74121",
+    "lat": 40.457508,
+    "lng": 17.262687
+  },
+  {
+    "id": "99.01967",
+    "name": "JOE ZAMPETTI SRL - FRANCAVILLA F.",
+    "address": "Via Cavour 134",
+    "city": "Francavilla Fontana",
+    "postcode": "72021",
+    "lat": 40.535135,
+    "lng": 17.584863
+  },
+  {
+    "id": "99.01968",
+    "name": "JOE ZAMPETTI SRL - FOGGIA",
+    "address": "Via Ignazio d'Addedda, 2/C",
+    "city": "Foggia",
+    "postcode": "71122",
+    "lat": 41.443332,
+    "lng": 15.555451
+  },
+  {
+    "id": "99.01969",
+    "name": "JOE ZAMPETTI SRL - BARI",
+    "address": "Via Amendola 112/B",
+    "city": "Bari",
+    "postcode": "70126",
+    "lat": 41.115461,
+    "lng": 16.88022
+  },
+  {
+    "id": "99.01970",
+    "name": "JOE ZAMPETTI SRL - ANDRIA",
+    "address": "Via Barletta 115",
+    "city": "Andria",
+    "postcode": "76123",
+    "lat": 41.23628,
+    "lng": 16.294951
+  },
+  {
+    "id": "99.01971",
+    "name": "D.M.O. ISOLA DEI TESORI VITERBO 2",
+    "address": "Via Cassia Nord 22 R/P/Q",
+    "city": "Viterbo",
+    "postcode": "01100",
+    "lat": 42.43388,
+    "lng": 12.095346
+  },
+  {
+    "id": "99.01972",
+    "name": "JOE ZAMPETTI SRL - MARTINA FRANCA",
+    "address": "Via Giuseppe Toniolo, 2/C",
+    "city": "Martina Franca",
+    "postcode": "74015",
+    "lat": 40.698536,
+    "lng": 17.341854
+  },
+  {
+    "id": "99.01973",
+    "name": "JOE ZAMPETTI SRL - CAMPOBASSO",
+    "address": "Contrada Colle delle Api (CC Monforte)",
+    "city": "Campobasso",
+    "postcode": "86100",
+    "lat": 41.573776,
+    "lng": 14.656873
+  },
+  {
+    "id": "99.01974",
+    "name": "D.M.O. ISOLA DEI TESORI ANCONA VALENTI GHINO",
+    "address": "Via Valenti Ghino, 4/a",
+    "city": "Ancona",
+    "postcode": "60131",
+    "lat": 43.573008,
+    "lng": 13.506381
+  },
+  {
+    "id": "99.01975",
+    "name": "D.M.O. ISOLA DEI TESORI VITERBO SAN LAZZARO",
+    "address": "Strada San Lazzaro, snc",
+    "city": "Viterbo",
+    "postcode": "01100",
+    "lat": 42.433643,
+    "lng": 12.092086
+  },
+  {
+    "id": "99.01976",
+    "name": "JOE ZAMPETTI SRL - TRANI",
+    "address": "Piazza Albanese, 27",
+    "city": "Trani",
+    "postcode": "76125",
+    "lat": 41.267518,
+    "lng": 16.432028
+  },
+  {
+    "id": "99.01977",
+    "name": "JOE ZAMPETTI SRL - BISCEGLIE",
+    "address": "Via Salvemini, 12",
+    "city": "Bisceglie",
+    "postcode": "76011",
+    "lat": 41.237,
+    "lng": 16.492796
+  },
+  {
+    "id": "99.01978",
+    "name": "JOE ZAMPETTI SRL - BARLETTA",
+    "address": "Via Vitrani, 50F",
+    "city": "Barletta",
+    "postcode": "76121",
+    "lat": 41.316702,
+    "lng": 16.287077
+  },
+  {
+    "id": "99.01980",
+    "name": "JOE ZAMPETTI SRL - TERMOLI",
+    "address": "Via Tremiti 36/40",
+    "city": "Termoli",
+    "postcode": "86039",
+    "lat": 41.993103,
+    "lng": 14.996928
+  },
+  {
+    "id": "99.01982",
+    "name": "D.M.O. ISOLA DEI TESORI SAVIGLIANO",
+    "address": "Via Alba, snc",
+    "city": "Savigliano",
+    "postcode": "12038",
+    "lat": 44.648086,
+    "lng": 7.670362
+  },
+  {
+    "id": "99.01983",
+    "name": "D.M.O. ISOLA DEI TESORI REGGIO EMILIA",
+    "address": "Via Fratelli Cervi, 89",
+    "city": "Reggio Emilia",
+    "postcode": "42124",
+    "lat": 44.713534,
+    "lng": 10.589782
+  },
+  {
+    "id": "99.01984",
+    "name": "D.M.O. ISOLA DEI TESORI ZOLA PREDOSA",
+    "address": "Via Roma, 28",
+    "city": "Zola Predosa",
+    "postcode": "40069",
+    "lat": 44.491359,
+    "lng": 11.229571
+  },
+  {
+    "id": "99.01985",
+    "name": "D.M.O. ISOLA DEI TESORI TRANI (BT)",
+    "address": "Via 126esima Strada da Denominarsi",
+    "city": "Trani",
+    "postcode": "76125",
+    "lat": 41.274087,
+    "lng": 16.417219
+  },
+  {
+    "id": "99.01986",
+    "name": "D.M.O. ISOLA DEI TESORI ROVIGO",
+    "address": "Strada Statale 16, 193 c/o C.C. La Fattoria",
+    "city": "Rovigo",
+    "postcode": "45100",
+    "lat": 45.026016,
+    "lng": 11.771791
+  },
+  {
+    "id": "99.01987",
+    "name": "D.M.O. ISOLA DEI TESORI SANSEPOLCRO",
+    "address": "Via Maestri del Lavoro, 31/a",
+    "city": "Sansepolcro",
+    "postcode": "52037",
+    "lat": 43.561081,
+    "lng": 12.112946
+  },
+  {
+    "id": "99.01988",
+    "name": "JOE ZAMPETTI SRL - CASERTA",
+    "address": "Via Paolo Borsellino snc",
+    "city": "Caserta",
+    "postcode": "81100",
+    "lat": 41.076718,
+    "lng": 14.352241
+  },
+  {
+    "id": "99.02004",
+    "name": "ACQUARI E COLORI Sas DI TADEI",
+    "address": "Via C. Battisti, 3",
+    "city": "Castiglione Olona",
+    "postcode": "21043",
+    "lat": 45.746961,
+    "lng": 8.879593
+  },
+  {
+    "id": "99.02013",
+    "name": "GIARDINERIA - OLGIATE",
+    "address": "Via Per Fagnano, 52",
+    "city": "Olgiate Olona",
+    "postcode": "21050",
+    "lat": 45.640532,
+    "lng": 8.861128
+  },
+  {
+    "id": "99.02053",
+    "name": "CUCCIOLO SRL VIA PIAVE",
+    "address": "Viale Piave, 5",
+    "city": "Brescia",
+    "postcode": "25124",
+    "lat": 45.531348,
+    "lng": 10.237419
+  },
+  {
+    "id": "99.02104",
+    "name": "PET PIEVE FISSIRAGA - LO",
+    "address": "Via Leonardo da Vinci, 6",
+    "city": "Pieve Fissiraga",
+    "postcode": "26854",
+    "lat": 45.278441,
+    "lng": 9.456568
+  },
+  {
+    "id": "99.02114",
+    "name": "BARRIERA CORALLINA SRL",
+    "address": "Via San Rocco, 83",
+    "city": "Lissone",
+    "postcode": "20035",
+    "lat": 45.607959,
+    "lng": 9.244042
+  },
+  {
+    "id": "99.02163",
+    "name": "NETTUNO DI BORRONI MARILENA",
+    "address": "Via Varese, 164",
+    "city": "Garbagnate Milanese",
+    "postcode": "20024",
+    "lat": 45.57544,
+    "lng": 9.071368
+  },
+  {
+    "id": "99.02181",
+    "name": "ZOO CENTER DI CROTTI GIANCARLO",
+    "address": "Piazza Galileo Galilei, 10",
+    "city": "Besana in Brianza",
+    "postcode": "20045",
+    "lat": 45.702364,
+    "lng": 9.282789
+  },
+  {
+    "id": "99.02289",
+    "name": "MARIN GARDEN SAS DI RUSCONI ROBERTO E FABIO & C.",
+    "address": "Viale Edoardo Jenner, 67",
+    "city": "Milano",
+    "postcode": "20159",
+    "lat": 45.497448,
+    "lng": 9.183802
+  },
+  {
+    "id": "99.02293",
+    "name": "IL PUNTO NATURALE 2",
+    "address": "Via Gandhi 3",
+    "city": "San Martino in Strada",
+    "postcode": "26817",
+    "lat": 45.284106,
+    "lng": 9.53685
+  },
+  {
+    "id": "99.02299",
+    "name": "CENTRO GIARDINAGGIO S.FRUTTUOSO AZIENDA AGRICOLA S.R.L.",
+    "address": "Viale Lombardia, 237",
+    "city": "Monza",
+    "postcode": "20900",
+    "lat": 45.565686,
+    "lng": 9.245047
+  },
+  {
+    "id": "99.02331",
+    "name": "DPL DI DAVIDE DELLA CORTE & C. SNC",
+    "address": "Via Dante, 51",
+    "city": "Abbiategrasso",
+    "postcode": "20081",
+    "lat": 45.397754,
+    "lng": 8.927708
+  },
+  {
+    "id": "99.02685",
+    "name": "ZOOING - TERRICCIOLA",
+    "address": "Via Salaiola Sud",
+    "city": "La Rosa di Terricciola",
+    "postcode": "56030",
+    "lat": 43.524639,
+    "lng": 10.676038
+  },
+  {
+    "id": "99.02686",
+    "name": "ZOOING - PONTEDERA",
+    "address": "Via Tosco-Romagnola, 33",
+    "city": "Pontedera",
+    "postcode": "56012",
+    "lat": 43.666698,
+    "lng": 10.641694
+  },
+  {
+    "id": "99.02779",
+    "name": "F.LLI RICHIARDI C/O GARDEN CENTER PERAGA",
+    "address": "Via Nazionale, 9",
+    "city": "Mercenasco",
+    "postcode": "10010",
+    "lat": 45.365654,
+    "lng": 7.876425
+  },
+  {
+    "id": "99.02841",
+    "name": "AB58 C/O PLANET PET Via BOCCEA",
+    "address": "Via Boccea, 472",
+    "city": "Roma",
+    "postcode": "00166",
+    "lat": 41.904841,
+    "lng": 12.409454
+  },
+  {
+    "id": "99.02927",
+    "name": "DOLCE VITA . . . DA CANI Snc",
+    "address": "Via Stupinigi, 29",
+    "city": "Vinovo",
+    "postcode": "10048",
+    "lat": 44.957414,
+    "lng": 7.625349
+  },
+  {
+    "id": "99.03034",
+    "name": "LAUDI s.r.l.",
+    "address": "Via Verdi, 16/a",
+    "city": "Ternate",
+    "postcode": "21020",
+    "lat": 45.782082,
+    "lng": 8.700213
+  },
+  {
+    "id": "99.03176",
+    "name": "ZINNI CATERINA",
+    "address": "Via S. Cannizzaro C.le D2, 4",
+    "city": "Cefalù",
+    "postcode": "90015",
+    "lat": 38.033804,
+    "lng": 14.016125
+  },
+  {
+    "id": "99.03209",
+    "name": "AGRIFARMA SPA C/O DOGAT SRL-BOLZANO",
+    "address": "Via G. Galilei, 20 - c/o C.C. Twenty",
+    "city": "Bolzano",
+    "postcode": "39100",
+    "lat": 46.486463,
+    "lng": 11.336921
+  },
+  {
+    "id": "99.03219",
+    "name": "AGRIFARMA SPA C/O DOGAT SRL - MERANO",
+    "address": "Via Roma, 30/a",
+    "city": "Merano",
+    "postcode": "39012",
+    "lat": 46.667874,
+    "lng": 11.162685
+  },
+  {
+    "id": "99.03309",
+    "name": "LA BOTTEGA DI PERDIPU",
+    "address": "Via Dante, 32",
+    "city": "Oleggio",
+    "postcode": "28047",
+    "lat": 45.596481,
+    "lng": 8.636429
+  },
+  {
+    "id": "99.03384",
+    "name": "ROSETTI S.R.L.",
+    "address": "Viale dell'Appennino, 136",
+    "city": "Forlì",
+    "postcode": "47121",
+    "lat": 44.206892,
+    "lng": 12.029927
+  },
+  {
+    "id": "99.03388",
+    "name": "ZOOING - PISA",
+    "address": "Via Ippolito Pindemonte, 3 INT.13/15",
+    "city": "Pisa",
+    "postcode": "56127",
+    "lat": 43.724658,
+    "lng": 10.416962
+  },
+  {
+    "id": "99.03437",
+    "name": "ZOOLANDIA AGRICOLA C/O MAGAZZINO",
+    "address": "Località Trivio, 7",
+    "city": "Piobesi d'Alba",
+    "postcode": "12040",
+    "lat": 44.734909,
+    "lng": 7.978513
+  },
+  {
+    "id": "99.03483",
+    "name": "MOLINO GALLI srl",
+    "address": "Via delle Industrie, 2/B",
+    "city": "Romanengo",
+    "postcode": "26014",
+    "lat": 45.375701,
+    "lng": 9.795785
+  },
+  {
+    "id": "99.03499",
+    "name": "VANILLE SRL",
+    "address": "Via Sandro Pertini, 52",
+    "city": "Vergato",
+    "postcode": "40038",
+    "lat": 44.27979,
+    "lng": 11.111618
+  },
+  {
+    "id": "99.03502",
+    "name": "GRIPPA MASSIMO",
+    "address": "Via Ing. Balduzzi, 76/78",
+    "city": "Clusone",
+    "postcode": "24023",
+    "lat": 45.883635,
+    "lng": 9.953004
+  },
+  {
+    "id": "99.03511",
+    "name": "AGRIJONICA DI PANGARO ANNA T.",
+    "address": "Via Fiume, 25",
+    "city": "Scanzano Jonico",
+    "postcode": "75020",
+    "lat": 40.270642,
+    "lng": 16.70102
+  },
+  {
+    "id": "99.03563",
+    "name": "GIARDINO CARNIVORO di ANDREA FONTANA",
+    "address": "Via Molinetto, 43/C",
+    "city": "Borso del Grappa",
+    "postcode": "31030",
+    "lat": 45.814801,
+    "lng": 11.798341
+  },
+  {
+    "id": "99.03618",
+    "name": "AQUARIUM STYLE DI LUSKAVAC JELENA SNC & C.",
+    "address": "Via Macchiavelli, 2",
+    "city": "Piacenza",
+    "postcode": "29121",
+    "lat": 45.051935,
+    "lng": 9.692633
+  },
+  {
+    "id": "99.03634",
+    "name": "FIDOMANIA",
+    "address": "Via Luca della Robbia 20",
+    "city": "Pesaro",
+    "postcode": "61121",
+    "lat": 43.913986,
+    "lng": 12.908868
+  },
+  {
+    "id": "99.03648",
+    "name": "M.D. DOGS srl - (MOBY DICK)",
+    "address": "Viale Pier Luigi Nervi c/o C.C. Latina Fiori",
+    "city": "Latina",
+    "postcode": "04100",
+    "lat": 41.454205,
+    "lng": 12.886328
+  },
+  {
+    "id": "99.03660",
+    "name": "MOLINO PONTALTI / ANIMAL STORE",
+    "address": "Località Mochena, 5",
+    "city": "Civezzano",
+    "postcode": "38045",
+    "lat": 46.082446,
+    "lng": 11.195973
+  },
+  {
+    "id": "99.03684",
+    "name": "AQUARIUM DI CALARESE AMELIA",
+    "address": "Viale Riccardo da Lentini, 8/a",
+    "city": "Lentini",
+    "postcode": "96016",
+    "lat": 37.296065,
+    "lng": 14.997927
+  },
+  {
+    "id": "99.03720",
+    "name": "MISTER DOG SHOW ROOM SRL",
+    "address": "Via Beato Escrivà, 8/12",
+    "city": "Bari",
+    "postcode": "70124",
+    "lat": 41.100821,
+    "lng": 16.852576
+  },
+  {
+    "id": "99.03744",
+    "name": "M.D. PETS SRL - (MOBY DICK)",
+    "address": "Via Tiburtina km 20,500 - c/o C.C. Tiburtino",
+    "city": "Guidonia",
+    "postcode": "00012",
+    "lat": 41.947166,
+    "lng": 12.671466
+  },
+  {
+    "id": "99.03761",
+    "name": "PASSIONE ACQUARIO DI ENRICO BORIELLO",
+    "address": "Via Domenico Mondo, Int. Traversa 67",
+    "city": "Caserta",
+    "postcode": "81100",
+    "lat": 41.068404,
+    "lng": 14.325889
+  },
+  {
+    "id": "99.03870",
+    "name": "ZOOMIGUANA - QUALIANO",
+    "address": "Via S. Maria a Cubito, 28",
+    "city": "Qualiano",
+    "postcode": "80019",
+    "lat": 40.920009,
+    "lng": 14.151963
+  },
+  {
+    "id": "99.03871",
+    "name": "ZOOMIGUANA - C.C.LE JAMBO",
+    "address": "Strada Prov.le Trentola Parete - C.C. Jambo",
+    "city": "Trentola-Ducenta",
+    "postcode": "81038",
+    "lat": 40.976202,
+    "lng": 14.176976
+  },
+  {
+    "id": "99.03872",
+    "name": "ZOOMIGUANA - CASORIA",
+    "address": "Via Circumvallazione Esterna, 98",
+    "city": "Casoria",
+    "postcode": "80026",
+    "lat": 40.905661,
+    "lng": 14.29026
+  },
+  {
+    "id": "99.03874",
+    "name": "ZOOMIGUANA - NAPOLI CARELLI",
+    "address": "Via Consalvo Carelli, 4",
+    "city": "Napoli",
+    "postcode": "80128",
+    "lat": 40.84614,
+    "lng": 14.227058
+  },
+  {
+    "id": "99.03875",
+    "name": "ZOOMIGUANA - SAN MARCELLINO",
+    "address": "Via Cupa snc",
+    "city": "San Marcellino",
+    "postcode": "81030",
+    "lat": 40.982442,
+    "lng": 14.16956
+  },
+  {
+    "id": "99.03876",
+    "name": "ZOOMIGUANA - MIRABELLA ECLANO-AV",
+    "address": "Via San Michele snc - c/o C.C. \"Il Carro\"",
+    "city": "Mirabella Eclano",
+    "postcode": "83036",
+    "lat": 41.054601,
+    "lng": 15.022056
+  },
+  {
+    "id": "99.03877",
+    "name": "ZOOMIGUANA - TRANI",
+    "address": "Via Barletta, 62",
+    "city": "Trani",
+    "postcode": "76125",
+    "lat": 41.291897,
+    "lng": 16.359474
+  },
+  {
+    "id": "99.03902",
+    "name": "IL MULINO PET & GARDEN",
+    "address": "Via Rovigo, 1",
+    "city": "Vigonza",
+    "postcode": "35010",
+    "lat": 45.424321,
+    "lng": 11.969505
+  },
+  {
+    "id": "99.03951",
+    "name": "MOBY DICK - FIUMICINO",
+    "address": "Via Portuense, 2000 - c/o C.C. Parco Leonardo",
+    "city": "Fiumicino",
+    "postcode": "00054",
+    "lat": 41.796354,
+    "lng": 12.298546
+  },
+  {
+    "id": "99.03952",
+    "name": "M.D. DOGS srl - (MOBY DICK)",
+    "address": "Località Bosco Fangone - c/o C.C. Vulcano Buono",
+    "city": "Nola",
+    "postcode": "80035",
+    "lat": 40.926328,
+    "lng": 14.526833
+  },
+  {
+    "id": "99.04004",
+    "name": "G.D.D. S.R.L. C/O ZOO QUARK",
+    "address": "Via Nazionale, 443",
+    "city": "Nocera Superiore",
+    "postcode": "84015",
+    "lat": 40.738282,
+    "lng": 14.672542
+  },
+  {
+    "id": "99.04040",
+    "name": "PET HOUSE DI ILLIANO GENNARO",
+    "address": "Via Cuma, 125",
+    "city": "Bacoli",
+    "postcode": "80070",
+    "lat": 40.830275,
+    "lng": 14.055788
+  },
+  {
+    "id": "99.04067",
+    "name": "IL NUOVO CUCCIOLO SRL",
+    "address": "Via Nikolajewka, 59",
+    "city": "Concesio",
+    "postcode": "25062",
+    "lat": 45.594949,
+    "lng": 10.225663
+  },
+  {
+    "id": "99.04070",
+    "name": "ROBERTO AMATI C/O ANGOLI DI NATURA",
+    "address": "Via Martiri della Resistenza, 16",
+    "city": "Ancona",
+    "postcode": "60125",
+    "lat": 43.606995,
+    "lng": 13.511686
+  },
+  {
+    "id": "99.04076",
+    "name": "GLOBAL PET s.a.s. di BARBATO LAZZARO & C.",
+    "address": "S.S. Sannitica 87 km 19",
+    "city": "Marcianise",
+    "postcode": "81025",
+    "lat": 41.00356,
+    "lng": 14.326511
+  },
+  {
+    "id": "99.04098",
+    "name": "CUCCIOLANDIA SOCIETA' COOPERATIVA",
+    "address": "Via Statale Fiorentina, 179/181",
+    "city": "Quarrata",
+    "postcode": "51039",
+    "lat": 43.846981,
+    "lng": 10.982591
+  },
+  {
+    "id": "99.04104",
+    "name": "GIULIA SRL - AGRI PET",
+    "address": "Piazza Papa Giovanni XXIII, 3",
+    "city": "San Vincenzo",
+    "postcode": "57027",
+    "lat": 43.094306,
+    "lng": 10.545665
+  },
+  {
+    "id": "99.05053",
+    "name": "CUCCIOLANDIA DI SEPE MARCO",
+    "address": "Via Dante, 50/a-50/B",
+    "city": "Laterza",
+    "postcode": "74014",
+    "lat": 40.625243,
+    "lng": 16.795446
+  },
+  {
+    "id": "99.05060",
+    "name": "CORALS & FISH S.R.L.",
+    "address": "Via Salvo d'Acquisto, 17",
+    "city": "Concorezzo",
+    "postcode": "20863",
+    "lat": 45.578449,
+    "lng": 9.330752
+  },
+  {
+    "id": "99.05067",
+    "name": "ZOO CENTER GROUP SRL",
+    "address": "Via Arno snc - c/o Parco Corolla",
+    "city": "Milazzo",
+    "postcode": "98057",
+    "lat": 38.183928,
+    "lng": 15.258307
+  },
+  {
+    "id": "99.05075",
+    "name": "ADRIATIC SEA INTERNATIONAL S.R.L.",
+    "address": "Via Tavoleto, 93/P",
+    "city": "San Clemente",
+    "postcode": "47832",
+    "lat": 43.938843,
+    "lng": 12.661084
+  },
+  {
+    "id": "99.05086",
+    "name": "ZOO GARDEN CENTER SRLS",
+    "address": "Via Crema, 23/A",
+    "city": "Zanica",
+    "postcode": "24050",
+    "lat": 45.628684,
+    "lng": 9.68796
+  },
+  {
+    "id": "99.05110",
+    "name": "ZERO DUE E QUATTRO ZAMPE S.R.L.S.",
+    "address": "Corso Vittorio Emanuele, 214",
+    "city": "Napoli",
+    "postcode": "80121",
+    "lat": 40.844319,
+    "lng": 14.243915
+  },
+  {
+    "id": "99.05124",
+    "name": "PET FASHION S.R.L.S",
+    "address": "Via Enrico Pessina, 22",
+    "city": "Napoli",
+    "postcode": "80135",
+    "lat": 40.851502,
+    "lng": 14.249981
+  },
+  {
+    "id": "99.05182",
+    "name": "ZOOMARK",
+    "address": "Via Candelo, 60",
+    "city": "Biella",
+    "postcode": "13900",
+    "lat": 45.55348,
+    "lng": 8.071821
+  },
+  {
+    "id": "99.05184",
+    "name": "PETMARK SESTRI",
+    "address": "Via dei Costo, 9R",
+    "city": "Sestri Ponente",
+    "postcode": "16154",
+    "lat": 44.425339,
+    "lng": 8.842367
+  },
+  {
+    "id": "99.05191",
+    "name": "REEF MANIA DI NAPPO OMAR",
+    "address": "Via Volpiano, 60",
+    "city": "Leinì",
+    "postcode": "10040",
+    "lat": 45.184907,
+    "lng": 7.719496
+  },
+  {
+    "id": "99.05193",
+    "name": "ZOOTROPOLIS DI VINCENZO PARMICIANO",
+    "address": "Via A. d'Auria, 173",
+    "city": "Sant'Anastasia",
+    "postcode": "80048",
+    "lat": 40.869398,
+    "lng": 14.399671
+  },
+  {
+    "id": "99.05201",
+    "name": "TRI.GIA.PET SRLS",
+    "address": "Via Kennedy, 443",
+    "city": "Barcellona Pozzo di Gotto",
+    "postcode": "98051",
+    "lat": 38.150999,
+    "lng": 15.22306
+  },
+  {
+    "id": "99.05203",
+    "name": "BAD PET SHOP S.R.L.S.",
+    "address": "Via Filadelfia, 219",
+    "city": "Torino",
+    "postcode": "10137",
+    "lat": 45.045138,
+    "lng": 7.635653
+  },
+  {
+    "id": "99.05216",
+    "name": "LINEA ACQUARIO C/O MYPET CENTRO COMM.LE PORTE DI ROMA",
+    "address": "Via Alberto Lionello, 201",
+    "city": "Roma",
+    "postcode": "00139",
+    "lat": 41.970114,
+    "lng": 12.538678
+  },
+  {
+    "id": "99.05220",
+    "name": "CUCCIOLANDIA DI CUCINELLA MASSIMILIANO",
+    "address": "Via Isernia, 17",
+    "city": "Partinico",
+    "postcode": "90047",
+    "lat": 38.051283,
+    "lng": 13.122267
+  },
+  {
+    "id": "99.05267",
+    "name": "L'ACQUARIO PET STORY SRL",
+    "address": "Via Giulio Cesare, 49/57",
+    "city": "Napoli",
+    "postcode": "80125",
+    "lat": 40.825469,
+    "lng": 14.204012
+  },
+  {
+    "id": "99.05291",
+    "name": "IL SUPERMERCATO DI KIRA S.R.L.",
+    "address": "Via Campi Flegrei, 32",
+    "city": "Pozzuoli",
+    "postcode": "80078",
+    "lat": 40.83486,
+    "lng": 14.099341
+  },
+  {
+    "id": "99.05292",
+    "name": "PLUTO'S & CO. S.A.S. DI D'APRILE TIZIANA",
+    "address": "Via Imperatore Augusto, 30/32",
+    "city": "Brindisi",
+    "postcode": "72100",
+    "lat": 40.631487,
+    "lng": 17.933382
+  },
+  {
+    "id": "99.05351",
+    "name": "PARAFARMACIA E FARMACIA VETERINARIA SRL",
+    "address": "V.le A. Moro, 86",
+    "city": "Monopoli",
+    "postcode": "70043",
+    "lat": 40.949698,
+    "lng": 17.288937
+  },
+  {
+    "id": "99.05354",
+    "name": "BOLIVAR PET DI HENRIQUEZ YUDITH MARIA",
+    "address": "Via S. Antonio Abate, 68",
+    "city": "Napoli",
+    "postcode": "80139",
+    "lat": 40.85482,
+    "lng": 14.262693
+  },
+  {
+    "id": "99.05360",
+    "name": "NEW MADAGASCAR S.R.L.",
+    "address": "Via Aielli, 6/12",
+    "city": "San Giuseppe Vesuviano",
+    "postcode": "80047",
+    "lat": 40.832054,
+    "lng": 14.50068
+  },
+  {
+    "id": "99.05365",
+    "name": "ANIMAL FRIENDS DI FRANCESCA SCALETTA",
+    "address": "Via De Spuches, 42",
+    "city": "Carini",
+    "postcode": "90044",
+    "lat": 38.152751,
+    "lng": 13.198053
+  },
+  {
+    "id": "99.05420",
+    "name": "PICCOLO ZOO DI LORENZO FARINA",
+    "address": "Via San Rocco, 79",
+    "city": "Lissone",
+    "postcode": "20851",
+    "lat": 45.607907,
+    "lng": 9.243835
+  },
+  {
+    "id": "99.05426",
+    "name": "GREEN FLOR S.S. DI LOCHIS E FRETI",
+    "address": "Via Garibaldi, 44",
+    "city": "Paratico",
+    "postcode": "25030",
+    "lat": 45.655594,
+    "lng": 9.959039
+  },
+  {
+    "id": "99.05470",
+    "name": "HOMERY PET FOOD SRL",
+    "address": "Via Aurelia, 60",
+    "city": "Lido di Camaiore",
+    "postcode": "55041",
+    "lat": 43.905081,
+    "lng": 10.227586
+  },
+  {
+    "id": "99.05495",
+    "name": "ANIMALI IN CITTA' SRL",
+    "address": "Via Fiamenga, 68",
+    "city": "Foligno",
+    "postcode": "06034",
+    "lat": 42.964632,
+    "lng": 12.689376
+  },
+  {
+    "id": "99.05506",
+    "name": "PAVIN SRL",
+    "address": "Via dell'Olmo, 42",
+    "city": "Cittadella",
+    "postcode": "35013",
+    "lat": 45.64687,
+    "lng": 11.807643
+  },
+  {
+    "id": "99.05537",
+    "name": "TERRAVIVA DESIGN LAB",
+    "address": "Via Alessandro Volta, 3",
+    "city": "Maserà di Padova",
+    "postcode": "35020",
+    "lat": 45.313156,
+    "lng": 11.86444
+  },
+  {
+    "id": "99.05539",
+    "name": "AMICI A QUATTRO ZAMPE DI COPPOLA VINCENZO",
+    "address": "Via Antonino d'Antona, 28/a",
+    "city": "Napoli",
+    "postcode": "80131",
+    "lat": 40.862122,
+    "lng": 14.225315
+  },
+  {
+    "id": "99.05541",
+    "name": "ACQUARIOMANIA di Di Carmine Cinzia",
+    "address": "Via Salaria, 180 - Villa S. Antonio",
+    "city": "Ascoli Piceno",
+    "postcode": "63100",
+    "lat": 42.86506,
+    "lng": 13.72418
+  },
+  {
+    "id": "99.05545",
+    "name": "PETSERVICE SRL C/O LILLO E I VAGABONDI",
+    "address": "Via Mediterraneo, 35",
+    "city": "Taranto",
+    "postcode": "74122",
+    "lat": 40.41831,
+    "lng": 17.260654
+  },
+  {
+    "id": "99.05549",
+    "name": "NATURE AQUARIUM DESIGN S.R.L.",
+    "address": "Via Parmenide, 9",
+    "city": "Salerno",
+    "postcode": "84131",
+    "lat": 40.654957,
+    "lng": 14.809785
+  },
+  {
+    "id": "99.05558",
+    "name": "VITANIMAL SAS DI M. ROSTIROLLA",
+    "address": "Via Galleria Piave, 26 - Box 32",
+    "city": "San Donà di Piave",
+    "postcode": "30027",
+    "lat": 45.628417,
+    "lng": 12.564341
+  },
+  {
+    "id": "99.05582",
+    "name": "PET FASHION STORE Srls",
+    "address": "Via Broggia, 5",
+    "city": "Napoli",
+    "postcode": "80135",
+    "lat": 40.851979,
+    "lng": 14.250794
+  },
+  {
+    "id": "99.05590",
+    "name": "MADAGASCAR S.R.L.S.",
+    "address": "Via Alcide De Gasperi, 9",
+    "city": "Mentana",
+    "postcode": "00013",
+    "lat": 42.053015,
+    "lng": 12.697736
+  },
+  {
+    "id": "99.05592",
+    "name": "LEOLANDIA S.P.A.",
+    "address": "Via Vittorio Veneto, 52",
+    "city": "Capriate San Gervasio",
+    "postcode": "24042",
+    "lat": 45.606992,
+    "lng": 9.535656
+  },
+  {
+    "id": "99.05600",
+    "name": "ENODRINK DI FERRERO ALBERTO & C. SNC",
+    "address": "Via Torino, 168 - c/o Gambino Garden",
+    "city": "San Francesco al Campo",
+    "postcode": "10070",
+    "lat": 45.234559,
+    "lng": 7.652491
+  },
+  {
+    "id": "99.05604",
+    "name": "MIS S.R.L. - ANIMAL FRIENDS",
+    "address": "Via A. Sciesa, 1",
+    "city": "Giugliano in Campania",
+    "postcode": "80014",
+    "lat": 40.933818,
+    "lng": 14.20737
+  },
+  {
+    "id": "99.05614",
+    "name": "AQR ACQUARIUM SRL",
+    "address": "Via San Donato, 14/C",
+    "city": "Torino",
+    "postcode": "10144",
+    "lat": 45.079001,
+    "lng": 7.667077
+  },
+  {
+    "id": "99.05628",
+    "name": "TROPIX - TUTTO PER I TUOI AMICI ANIMALI",
+    "address": "Via Marco Polo, 124",
+    "city": "Osimo",
+    "postcode": "60027",
+    "lat": 43.491205,
+    "lng": 13.500528
+  },
+  {
+    "id": "99.05643",
+    "name": "IL TUO PET STORE DI MARCONE CARMINE",
+    "address": "Via Nazionale, 165/167/169",
+    "city": "Villa d'Agri",
+    "postcode": "85050",
+    "lat": 40.3557,
+    "lng": 15.8222
+  },
+  {
+    "id": "99.05645",
+    "name": "JB PET SRL c/o PET CENTER",
+    "address": "Via Antoniana 218/C",
+    "city": "Campodarsego",
+    "postcode": "35011",
+    "lat": 45.504673,
+    "lng": 11.908016
+  },
+  {
+    "id": "99.05651",
+    "name": "BIOSPHERA SRL",
+    "address": "Circonvallazione Appia, 97/a",
+    "city": "Roma",
+    "postcode": "00179",
+    "lat": 41.874998,
+    "lng": 12.513417
+  },
+  {
+    "id": "99.05653",
+    "name": "GIA.SER. DI GIANMARCO PITZALIS E C. SNC",
+    "address": "Via Francesco Petrarca, 3",
+    "city": "Isili",
+    "postcode": "09056",
+    "lat": 39.743083,
+    "lng": 9.109457
+  },
+  {
+    "id": "99.05656",
+    "name": "AMICI DI ZAMPA di CARNIELLO ROBERTA",
+    "address": "Via Chiantore, 1",
+    "city": "Cumiana",
+    "postcode": "10040",
+    "lat": 44.982796,
+    "lng": 7.374377
+  },
+  {
+    "id": "99.05658",
+    "name": "R & W PETS S.R.L.S.",
+    "address": "Via Simone Martini, 45",
+    "city": "Napoli",
+    "postcode": "80128",
+    "lat": 40.850462,
+    "lng": 14.223213
+  },
+  {
+    "id": "99.05659",
+    "name": "FRESH WATERS AQUARIUM DI MARCO CALCATERRA",
+    "address": "Viale Fulvio Testi, 89",
+    "city": "Milano",
+    "postcode": "20162",
+    "lat": 45.50981,
+    "lng": 9.202136
+  },
+  {
+    "id": "99.05661",
+    "name": "STEFANO ANTONIELLI",
+    "address": "Via Amendola, 2",
+    "city": "Montevarchi",
+    "postcode": "52025",
+    "lat": 43.531041,
+    "lng": 11.574207
+  },
+  {
+    "id": "99.05683",
+    "name": "PUNTO VERDE SNC DI BIUNNO A. & C.",
+    "address": "Zona Ind. Piano Grande",
+    "city": "Torricella Sicura",
+    "postcode": "64010",
+    "lat": 42.656906,
+    "lng": 13.655084
+  },
+  {
+    "id": "99.05684",
+    "name": "AS.TEC.SISTEMI s.r.l.",
+    "address": "Via Walter Tobagi 6/B",
+    "city": "Castelbellino",
+    "postcode": "60030",
+    "lat": 43.501901,
+    "lng": 13.146632
+  },
+  {
+    "id": "99.05690",
+    "name": "ZOOPLANET - MARINO (ROMA)",
+    "address": "Piazzale dello Sport, 6",
+    "city": "Marino",
+    "postcode": "00047",
+    "lat": 41.775188,
+    "lng": 12.610634
+  },
+  {
+    "id": "99.05693",
+    "name": "ANIMAL PLANET",
+    "address": "Via Renato Guttuso 15/17",
+    "city": "Bagheria",
+    "postcode": "90011",
+    "lat": 38.079575,
+    "lng": 13.501366
+  },
+  {
+    "id": "99.05697",
+    "name": "REFROM ITALIA SRL",
+    "address": "Via Pionieri del Commercio Barese, 7/a",
+    "city": "Bari",
+    "postcode": "70132",
+    "lat": 41.105676,
+    "lng": 16.804718
+  },
+  {
+    "id": "99.05700",
+    "name": "RED FISH S.R.L.S.",
+    "address": "Via Hertz, 1/5",
+    "city": "Pesche",
+    "postcode": "86090",
+    "lat": 41.605934,
+    "lng": 14.273982
+  },
+  {
+    "id": "99.05701",
+    "name": "IL REGNO ANIMALE",
+    "address": "Via Agnini, 41",
+    "city": "Mirandola",
+    "postcode": "41037",
+    "lat": 44.891482,
+    "lng": 11.052465
+  },
+  {
+    "id": "99.05708",
+    "name": "BIRD PET di DANIELE GUIETTI",
+    "address": "Viale di Vittorio, 50",
+    "city": "Grottaglie",
+    "postcode": "74023",
+    "lat": 40.534731,
+    "lng": 17.439404
+  },
+  {
+    "id": "99.05722",
+    "name": "DI LIBERTO STEFANO",
+    "address": "Via Messina 395 a-B",
+    "city": "Catania",
+    "postcode": "95126",
+    "lat": 37.521704,
+    "lng": 15.1074
+  },
+  {
+    "id": "99.05734",
+    "name": "EMMECI SERVICE SRLS",
+    "address": "Via Allodi, 9",
+    "city": "Pozzuoli",
+    "postcode": "80078",
+    "lat": 40.85882,
+    "lng": 14.078653
+  },
+  {
+    "id": "99.05744",
+    "name": "SOC.AGR. MANFRON L'EVOLUZIONE DEL FIORE DI ROSO G. e F. SS",
+    "address": "Viale dell'Industria, 23",
+    "city": "Schio",
+    "postcode": "36015",
+    "lat": 45.707777,
+    "lng": 11.370005
+  },
+  {
+    "id": "99.07141",
+    "name": "AGROMARKET-DIVISIONE MILLE AMICI",
+    "address": "Loc. Torre Squadrata, 164/a",
+    "city": "Todi",
+    "postcode": "06059",
+    "lat": 42.782249,
+    "lng": 12.406897
+  },
+  {
+    "id": "99.07321",
+    "name": "ROBINSON PLUS - CESENA",
+    "address": "Via Madonna dello Schioppo, 265",
+    "city": "Cesena",
+    "postcode": "47521",
+    "lat": 44.151484,
+    "lng": 12.245765
+  },
+  {
+    "id": "99.07322",
+    "name": "ROBINSON PLUS - FORLI'",
+    "address": "Via E. Bertini, 94/96",
+    "city": "Forlì",
+    "postcode": "47122",
+    "lat": 44.226191,
+    "lng": 12.065829
+  },
+  {
+    "id": "99.07323",
+    "name": "ROBINSON PLUS - CESENATICO",
+    "address": "Via A. Saffi, 73/75",
+    "city": "Cesenatico",
+    "postcode": "47042",
+    "lat": 44.195513,
+    "lng": 12.399145
+  },
+  {
+    "id": "99.07324",
+    "name": "ROBINSON PLUS - FORLIMPOPOLI",
+    "address": "Via Stanghellini, 1",
+    "city": "Forlimpopoli",
+    "postcode": "47034",
+    "lat": 44.186531,
+    "lng": 12.124652
+  },
+  {
+    "id": "99.07341",
+    "name": "PIUBELLO S.R.L.",
+    "address": "Via Manzoni, 16",
+    "city": "San Bonifacio",
+    "postcode": "37047",
+    "lat": 45.396198,
+    "lng": 11.276633
+  },
+  {
+    "id": "99.07611",
+    "name": "PASSIONE ACQUARIO",
+    "address": "Via E. De Nicola, 3/a",
+    "city": "Torre del Greco",
+    "postcode": "80059",
+    "lat": 40.799162,
+    "lng": 14.37881
+  },
+  {
+    "id": "99.10526",
+    "name": "D.M.O. ISOLA DEI TESORI CESANO BOSCONE",
+    "address": "Via De Nicola, 12",
+    "city": "Cesano Boscone",
+    "postcode": "20090",
+    "lat": 45.429522,
+    "lng": 9.085707
+  },
+  {
+    "id": "99.10991",
+    "name": "AQUARIUM DI TARTABINI CILIO",
+    "address": "Via dell'Industria, 164",
+    "city": "Corridonia",
+    "postcode": "62014",
+    "lat": 43.265427,
+    "lng": 13.487817
+  },
+  {
+    "id": "99.11139",
+    "name": "ZOOPLANET LIMENA",
+    "address": "Via V.S. Breda, 28",
+    "city": "Limena",
+    "postcode": "35010",
+    "lat": 45.464861,
+    "lng": 11.851128
+  },
+  {
+    "id": "99.11140",
+    "name": "ZOOPLANET - FRESCADA",
+    "address": "Via Aldo Moro, 2",
+    "city": "Frescada di Preganziol",
+    "postcode": "31022",
+    "lat": 45.633265,
+    "lng": 12.242631
+  },
+  {
+    "id": "99.11141",
+    "name": "ZOOPLANET - AMAE SRL",
+    "address": "Via Daniele da Torricella, 56",
+    "city": "Reggio Emilia",
+    "postcode": "42122",
+    "lat": 44.670398,
+    "lng": 10.641787
+  },
+  {
+    "id": "99.11142",
+    "name": "ZOOPLANET - CORTE FRANCA",
+    "address": "Via Roma, 78 C.C.le Torbiere di Franciacorta",
+    "city": "Timoline - Corte Franca",
+    "postcode": "25040",
+    "lat": 45.642429,
+    "lng": 10.01306
+  },
+  {
+    "id": "99.11143",
+    "name": "ZOOPLANET C/O GIRPAV SRL",
+    "address": "Viale Conte Crotti, 29",
+    "city": "Aosta",
+    "postcode": "11100",
+    "lat": 45.734081,
+    "lng": 7.301395
+  },
+  {
+    "id": "99.11145",
+    "name": "ZOOPLANET MILANO C/O B.R.B. di ARDEMAGNI F. & C.",
+    "address": "Corso Plebisciti, 12",
+    "city": "Milano",
+    "postcode": "20129",
+    "lat": 45.468106,
+    "lng": 9.217904
+  },
+  {
+    "id": "99.11518",
+    "name": "FLOVER Srl BUSSOLENGO",
+    "address": "Via Pastrengo, 16",
+    "city": "Bussolengo",
+    "postcode": "37012",
+    "lat": 45.483215,
+    "lng": 10.815203
+  },
+  {
+    "id": "99.12053",
+    "name": "CUCCIOLO SRL VIA VOLTA",
+    "address": "Via Volta, 35",
+    "city": "Brescia",
+    "postcode": "25124",
+    "lat": 45.514496,
+    "lng": 10.226342
+  },
+  {
+    "id": "99.12104",
+    "name": "PET BREMBATE - BG",
+    "address": "Via Vittorio Veneto, 31",
+    "city": "Brembate",
+    "postcode": "24041",
+    "lat": 45.604664,
+    "lng": 9.552671
+  },
+  {
+    "id": "99.12139",
+    "name": "ZOOPLANET PIOVE DI SACCO - ZULIAN GIUSEPPE",
+    "address": "Via F.lli Sanguinazzi, 1 C.C. Piazzagrande",
+    "city": "Piove di Sacco",
+    "postcode": "35028",
+    "lat": 45.304422,
+    "lng": 12.021612
+  },
+  {
+    "id": "99.12861",
+    "name": "ACQUARIO SNC DI AVETTI MARIO & C.",
+    "address": "Via Porta Sant'Angelo, 23",
+    "city": "Terni",
+    "postcode": "05100",
+    "lat": 42.563416,
+    "lng": 12.643627
+  },
+  {
+    "id": "99.13104",
+    "name": "PET GIUSSANO - MB",
+    "address": "Via Prealpi, 9",
+    "city": "Giussano",
+    "postcode": "20833",
+    "lat": 45.695063,
+    "lng": 9.214628
+  },
+  {
+    "id": "99.13139",
+    "name": "ZOOPLANET - PORTO MANTOVANO",
+    "address": "Via Virgilio, 37",
+    "city": "Porto Mantovano",
+    "postcode": "46047",
+    "lat": 45.198471,
+    "lng": 10.792253
+  },
+  {
+    "id": "99.13648",
+    "name": "M.D. DOGS srl - (MOBY DICK)",
+    "address": "Viale Antium, 6 - c/o C.C. Anteo",
+    "city": "Anzio",
+    "postcode": "00042",
+    "lat": 41.462128,
+    "lng": 12.626777
+  },
+  {
+    "id": "99.13720",
+    "name": "MISTER DOG SHOW ROOM SRL",
+    "address": "Via G. Fanelli, 207",
+    "city": "Bari",
+    "postcode": "70124",
+    "lat": 41.10586,
+    "lng": 16.878294
+  },
+  {
+    "id": "99.13744",
+    "name": "M.D. PETS SRL - (MOBY DICK)",
+    "address": "Via Mario Rigamonti, 100 - C.C.I Granai",
+    "city": "Roma",
+    "postcode": "00142",
+    "lat": 41.837425,
+    "lng": 12.501577
+  },
+  {
+    "id": "99.14076",
+    "name": "GLOBAL PET s.a.s. di BARBATO LAZZARO",
+    "address": "Strada Provinciale 335 KM, 19-Z.I.",
+    "city": "Marcianise",
+    "postcode": "81025",
+    "lat": 41.017601,
+    "lng": 14.339713
+  },
+  {
+    "id": "99.14104",
+    "name": "PET CODOGNO - LO",
+    "address": "Via Gianni Ferrari, 6/D",
+    "city": "Codogno",
+    "postcode": "26845",
+    "lat": 45.164087,
+    "lng": 9.694646
+  },
+  {
+    "id": "99.14139",
+    "name": "ZOOPLANET ENDINE C/O LA CASA DI PEDRO",
+    "address": "Via del Tonale e della Mendola, 182/a",
+    "city": "Endine Gaiano",
+    "postcode": "24060",
+    "lat": 45.788087,
+    "lng": 9.994586
+  },
+  {
+    "id": "99.14771",
+    "name": "A.Z. Srl COCORICO' CASALECCHIO",
+    "address": "Via Porrettana, 522",
+    "city": "Casalecchio di Reno",
+    "postcode": "40033",
+    "lat": 44.465457,
+    "lng": 11.268641
+  },
+  {
+    "id": "99.14772",
+    "name": "A.Z. Srl COCORICO' CENTO",
+    "address": "Via Ferrarese, 41/D",
+    "city": "Cento",
+    "postcode": "44042",
+    "lat": 44.745903,
+    "lng": 11.298113
+  },
+  {
+    "id": "99.14773",
+    "name": "A.Z. Srl COCORICO' VILLANOVA CASTENASO",
+    "address": "Via Tosarelli, 171",
+    "city": "Villanova di Castenaso",
+    "postcode": "40050",
+    "lat": 44.498007,
+    "lng": 11.42526
+  },
+  {
+    "id": "99.14774",
+    "name": "A.Z. Srl GALLO",
+    "address": "Via Sabin, 1",
+    "city": "Gallo di Poggiorenatico",
+    "postcode": "44028",
+    "lat": 44.727636,
+    "lng": 11.548859
+  },
+  {
+    "id": "99.14775",
+    "name": "A.Z. Srl COCORICO' IMOLA",
+    "address": "Via Bentivoglio, 25",
+    "city": "Imola",
+    "postcode": "40026",
+    "lat": 44.369535,
+    "lng": 11.720212
+  },
+  {
+    "id": "99.15056",
+    "name": "ZOOMIGUANA - BARI",
+    "address": "Traversa Martiri delle Foibe-C.C. S. Caterina",
+    "city": "Bari",
+    "postcode": "70124",
+    "lat": 41.095765,
+    "lng": 16.835279
+  },
+  {
+    "id": "99.15067",
+    "name": "ZOO CENTER GROUP SRL",
+    "address": "Strada Statale 114 - c/o Tremestieri",
+    "city": "Messina",
+    "postcode": "98128",
+    "lat": 38.151642,
+    "lng": 15.529854
+  },
+  {
+    "id": "99.15139",
+    "name": "ZOOPLANET - MONDO ANIMALE MARTIGNACCO",
+    "address": "Via Bardelli, 4 - Torreano",
+    "city": "Martignacco",
+    "postcode": "33035",
+    "lat": 46.08653,
+    "lng": 13.179793
+  },
+  {
+    "id": "99.15360",
+    "name": "NEW MADAGASCAR S.R.L.",
+    "address": "Via Isernia, 2/a",
+    "city": "Palma Campania",
+    "postcode": "80036",
+    "lat": 40.867032,
+    "lng": 14.556337
+  },
+  {
+    "id": "99.15470",
+    "name": "HOMERY PET FOOD SRL - MAGAZZINO",
+    "address": "Via Ciocche, 1459/a",
+    "city": "Seravezza Loc. Querceta",
+    "postcode": "55047",
+    "lat": 43.976449,
+    "lng": 10.179855
+  },
+  {
+    "id": "99.15545",
+    "name": "LILLO E I VAGABONDI",
+    "address": "Viale Magna Grecia, 3",
+    "city": "Bari",
+    "postcode": "70126",
+    "lat": 41.113992,
+    "lng": 16.893309
+  },
+  {
+    "id": "99.15582",
+    "name": "PET FASHION STORE Srls",
+    "address": "Via Enrico Pessina, 22",
+    "city": "Napoli",
+    "postcode": "80135",
+    "lat": 40.851502,
+    "lng": 14.249981
+  },
+  {
+    "id": "99.15584",
+    "name": "ZOOQUARK SRL - VOLLA",
+    "address": "Via Edoardo De Filippo, snc",
+    "city": "Volla",
+    "postcode": "80040",
+    "lat": 40.879509,
+    "lng": 14.346322
+  },
+  {
+    "id": "99.16104",
+    "name": "PET CREMONA CITY - CR",
+    "address": "Via Decia, 10",
+    "city": "Cremona",
+    "postcode": "26100",
+    "lat": 45.136285,
+    "lng": 10.032046
+  },
+  {
+    "id": "99.16139",
+    "name": "ZOOPLANET - BOING GIORGIA",
+    "address": "Via Malcanton, 40 C. Comm.le Emisfero",
+    "city": "Trebaseleghe",
+    "postcode": "35010",
+    "lat": 45.580053,
+    "lng": 12.06405
+  },
+  {
+    "id": "99.17104",
+    "name": "PET TREZZANO SUL NAVIGLIO - MI",
+    "address": "Via Cristoforo Colombo, 11",
+    "city": "Trezzano sul Naviglio",
+    "postcode": "20090",
+    "lat": 45.424031,
+    "lng": 9.066527
+  },
+  {
+    "id": "99.17139",
+    "name": "ZOOPLANET - SHOPPING CENTER PRADAMANO",
+    "address": "Via Nazionale, 108",
+    "city": "Pradamano",
+    "postcode": "33040",
+    "lat": 46.022273,
+    "lng": 13.27466
+  },
+  {
+    "id": "99.18104",
+    "name": "PET CREMA - CR",
+    "address": "Via Capergnanica, 3/R",
+    "city": "Crema",
+    "postcode": "26013",
+    "lat": 45.357594,
+    "lng": 9.680162
+  },
+  {
+    "id": "99.18139",
+    "name": "ZOOPLANET - ZOLI TATIANA - LACCHIARELLA",
+    "address": "Via Falcone, 7",
+    "city": "Lacchiarella",
+    "postcode": "20084",
+    "lat": 45.321176,
+    "lng": 9.137374
+  },
+  {
+    "id": "99.21139",
+    "name": "ZOOPLANET - MARCON",
+    "address": "Via Matei, 1/B INT.20",
+    "city": "Marcon",
+    "postcode": "30020",
+    "lat": 45.554467,
+    "lng": 12.29937
+  },
+  {
+    "id": "99.22021",
+    "name": "GIARDINERIA - TRAVAGLIATO",
+    "address": "S.S. 235 km 91",
+    "city": "Travagliato",
+    "postcode": "25039",
+    "lat": 45.517883,
+    "lng": 10.085228
+  },
+  {
+    "id": "99.22053",
+    "name": "CUCCIOLO SRL VIA TRIUMPLINA",
+    "address": "Via Triumplina, 153",
+    "city": "Brescia",
+    "postcode": "25124",
+    "lat": 45.574119,
+    "lng": 10.230831
+  },
+  {
+    "id": "99.22104",
+    "name": "PET LISSONE - MB",
+    "address": "Via Guareschi, 16",
+    "city": "Lissone",
+    "postcode": "20851",
+    "lat": 45.608086,
+    "lng": 9.226775
+  },
+  {
+    "id": "99.23744",
+    "name": "M.D. PETS SRL - (MOBY DICK)",
+    "address": "Via Dario Niccodemi, 99 C.C. Dima Shopping Bufalotta",
+    "city": "Roma",
+    "postcode": "00137",
+    "lat": 41.957575,
+    "lng": 12.549061
+  },
+  {
+    "id": "99.25056",
+    "name": "ZOOMIGUANA - NAPOLI S.BRIGIDA",
+    "address": "Via Santa Brigida, 34/35",
+    "city": "Napoli",
+    "postcode": "80133",
+    "lat": 40.839124,
+    "lng": 14.250808
+  },
+  {
+    "id": "99.25067",
+    "name": "ZOO CENTER GROUP SRL",
+    "address": "Via Nazionale, 431",
+    "city": "Rometta",
+    "postcode": "98043",
+    "lat": 38.229984,
+    "lng": 15.407121
+  },
+  {
+    "id": "99.25216",
+    "name": "LINEA ACQUARIO C/O MYPET CENTRO COMM.LE LA ROMANINA",
+    "address": "Via Enrico Ferri, 8",
+    "city": "Roma",
+    "postcode": "00173",
+    "lat": 41.85117,
+    "lng": 12.59935
+  },
+  {
+    "id": "99.25360",
+    "name": "NEW MADAGASCAR S.R.L.",
+    "address": "Via Marconi 13",
+    "city": "Mariglianella",
+    "postcode": "80030",
+    "lat": 40.924355,
+    "lng": 14.437983
+  },
+  {
+    "id": "99.25545",
+    "name": "EXOTIC PET DI LOSURDO MASSIMO",
+    "address": "Via Magna Grecia 5",
+    "city": "Bari",
+    "postcode": "70126",
+    "lat": 41.112971,
+    "lng": 16.892549
+  },
+  {
+    "id": "99.31139",
+    "name": "ZOOPLANET - FGS GROUP SAS DI GAROFOLI SERGIO & C.",
+    "address": "Contrade Piane S. Angelo snc - C.C. Insieme",
+    "city": "San Salvo",
+    "postcode": "66050",
+    "lat": 42.045556,
+    "lng": 14.731406
+  },
+  {
+    "id": "99.33744",
+    "name": "M.D. PETS SRL - (MOBY DICK)",
+    "address": "SS 148 Pontina Via Riserva Nuova km 44",
+    "city": "Aprilia",
+    "postcode": "04011",
+    "lat": 41.591541,
+    "lng": 12.635985
+  },
+  {
+    "id": "99.35056",
+    "name": "ZOOMIGUANA - QUARTO",
+    "address": "Via Dante Alighieri, 4/a",
+    "city": "Quarto",
+    "postcode": "80010",
+    "lat": 40.875276,
+    "lng": 14.129803
+  },
+  {
+    "id": "99.35216",
+    "name": "LINEA ACQUARIO C/O MYPET CENTRO COMM.LE MAXIMO",
+    "address": "Via Laurentina, 865",
+    "city": "Roma",
+    "postcode": "00143",
+    "lat": 41.807588,
+    "lng": 12.485939
+  },
+  {
+    "id": "99.42104",
+    "name": "PET CREMONA (CR)",
+    "address": "Via Artigianato, 5",
+    "city": "Cremona",
+    "postcode": "26100",
+    "lat": 45.151155,
+    "lng": 9.997107
+  },
+  {
+    "id": "99.44004",
+    "name": "ZOOQUARK Srl - SALERNO",
+    "address": "Via San Leonardo, 60",
+    "city": "Salerno",
+    "postcode": "84131",
+    "lat": 40.654364,
+    "lng": 14.814597
+  },
+  {
+    "id": "99.45056",
+    "name": "ZOOMIGUANA - NAPOLI CRISPI",
+    "address": "Via Crispi, 130",
+    "city": "Napoli",
+    "postcode": "80122",
+    "lat": 40.839566,
+    "lng": 14.25085
+  },
+  {
+    "id": "99.47705",
+    "name": "D.M.O. ISOLA DEI TESORI ZOLA PREDOSA",
+    "address": "Via Risorgimento, 155",
+    "city": "Zola Predosa",
+    "postcode": "40069",
+    "lat": 44.492258,
+    "lng": 11.214974
+  },
+  {
+    "id": "99.51139",
+    "name": "ZOOPLANET - ANIMAL PLANET SRL SEMPLIFICATA",
+    "address": "Via Baccio da Montelupo, 20",
+    "city": "Scandicci",
+    "postcode": "50018",
+    "lat": 43.764799,
+    "lng": 11.176051
+  },
+  {
+    "id": "99.52104",
+    "name": "PET CASTELLETTO TICINO - NO",
+    "address": "Via Sempione, 163",
+    "city": "Castelletto sopra Ticino",
+    "postcode": "28053",
+    "lat": 45.718981,
+    "lng": 8.601634
+  },
+  {
+    "id": "99.55056",
+    "name": "ZOOMIGUANA - SALERNO",
+    "address": "Via Rescigno Bonaventura 2/a",
+    "city": "Salerno",
+    "postcode": "84133",
+    "lat": 40.670804,
+    "lng": 14.79659
+  },
+  {
+    "id": "99.61139",
+    "name": "ZOOPLANET - SHOPPING CENTER ANTEGNATE",
+    "address": "Via del Commercio, 3",
+    "city": "Antegnate",
+    "postcode": "24051",
+    "lat": 45.482681,
+    "lng": 9.783106
+  },
+  {
+    "id": "99.62104",
+    "name": "PET PESSANO CON BORNAGO - MI",
+    "address": "Via Angelo Vassallo, 46",
+    "city": "Pessano con Bornago",
+    "postcode": "20060",
+    "lat": 45.549182,
+    "lng": 9.392568
+  },
+  {
+    "id": "99.65056",
+    "name": "ZOOMIGUANA - VARCATURO",
+    "address": "Via Ripuaria 12",
+    "city": "Giugliano in Campania",
+    "postcode": "80014",
+    "lat": 40.917761,
+    "lng": 14.10643
+  },
+  {
+    "id": "99.71139",
+    "name": "ZOOPLANET PISOGNE - BERETTA MASSIMO",
+    "address": "Via Repubblica, 5 c/o Centro Italmark Pisogne",
+    "city": "Pisogne",
+    "postcode": "25055",
+    "lat": 45.807555,
+    "lng": 10.108972
+  },
+  {
+    "id": "99.72104",
+    "name": "PET ARSAGO SEPRIO - VA",
+    "address": "Via Sempione, 26",
+    "city": "Arsago Seprio",
+    "postcode": "21010",
+    "lat": 45.679608,
+    "lng": 8.728005
+  },
+  {
+    "id": "99.81139",
+    "name": "ZOOPLANET - FRANCESCON A. C/O C.C. LA FATTORIA",
+    "address": "Viale Porta Po, 193",
+    "city": "Rovigo",
+    "postcode": "45100",
+    "lat": 45.030279,
+    "lng": 11.778645
+  },
+  {
+    "id": "99.82104",
+    "name": "PET BESOZZO - VA",
+    "address": "Via Roncari, 64",
+    "city": "Besozzo",
+    "postcode": "21023",
+    "lat": 45.844695,
+    "lng": 8.668496
+  },
+  {
+    "id": "99.91139",
+    "name": "ZOOPLANET - PANTIGLIATE",
+    "address": "Via dei Rioni, 10 c/o C.C. Paullese Center",
+    "city": "Pantigliate",
+    "postcode": "20048",
+    "lat": 45.428781,
+    "lng": 9.36952
+  },
+  {
+    "id": "99.92104",
+    "name": "PET BUSNAGO - MB",
+    "address": "Viale Italia, 215 c/o Parco Comm.le Globo",
+    "city": "Busnago",
+    "postcode": "20874",
+    "lat": 45.613208,
+    "lng": 9.470689
+  },
+  {
+    "id": "99.92106",
+    "name": "ZOOMIGUANA - MARCIANISE",
+    "address": "Strada Provinciale 335, km 27,700",
+    "city": "Marcianise",
+    "postcode": "81025",
+    "lat": 41.027546,
+    "lng": 14.312228
+  },
+  {
+    "id": "99.95186",
+    "name": "ZOOQUARK SRL - CASERTA",
+    "address": "Via Paolo Borsellino - c/o C. Comm.le MD",
+    "city": "Caserta",
+    "postcode": "81100",
+    "lat": 41.076718,
+    "lng": 14.352241
+  },
+  {
+    "id": "99.95187",
+    "name": "ZOOCENTER DI GOVERNALI FRANCESCO",
+    "address": "Via della Resurrezione, 75",
+    "city": "Palermo",
+    "postcode": "90146",
+    "lat": 38.168779,
+    "lng": 13.322407
+  }
+]
